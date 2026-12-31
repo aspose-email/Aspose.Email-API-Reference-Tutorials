@@ -14,7 +14,7 @@ jobs:
   deploy:
     strategy:
       matrix:
-        environment: [production, staging]
+        environment: [staging]
     uses: Aspose/aspose-tutorials-workflows/.github/workflows/deploy-product.yml@main
     with:
       product: email
