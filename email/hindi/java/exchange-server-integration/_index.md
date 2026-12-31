@@ -263,4 +263,4 @@ A: Java 8 या बाद का; लाइब्रेरी Java 11, 17, 
 
 - [Aspose.Email for Java का उपयोग करके Exchange Server से कनेक्ट करें: एक व्यापक गाइड](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Aspose.Email का उपयोग करके Java में Exchange मेलबॉक्स तक पहुँच: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
-- [Aspose.Email for Java के साथ Exchange फ़ोल्डर को आसानी से बैकअप करें: एक व्यापक गाइड](/email/java/exchange-server-integration/backup-exchange-folds-aspose-email-java/)
+- Aspose.Email for Java के साथ Exchange फ़ोल्डर को आसानी से बैकअप करें: एक व्यापक गाइड
