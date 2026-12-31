@@ -237,7 +237,7 @@ A: 각 `MailMessage`를 EML, JSON 또는 XML 형식으로 `SaveOptions`를 사�
 
 - [Aspose.Email Java용 이메일 파싱 및 분석 튜토리얼](/email/java/email-parsing-analysis/)
 - [Aspose.Email for Java를 사용한 이메일 첨부 파일 추출](/email/java/advanced-email-attachments/)
-- [Aspose.Email for Java로 EML 이메일을 효율적으로 로드 및 표시](/email/java/email-message-operations/load-display-emml-emails-aspose-java/)
+- Aspose.Email for Java로 EML 이메일을 효율적으로 로드 및 표시
 
 ```xml
 <dependency>

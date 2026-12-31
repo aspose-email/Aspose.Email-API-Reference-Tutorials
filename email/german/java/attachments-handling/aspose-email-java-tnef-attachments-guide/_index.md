@@ -261,7 +261,7 @@ A8: Absolut. Durchlaufen Sie die Dateien, wenden Sie die oben gezeigten Konverti
 
 - [Maven Aspose Email: TNEF‑Anhänge in EML erhalten (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Wie man Aspose.Email Maven‑Abhängigkeit hinzufügt und E‑Mail‑Anhang‑Inhaltsbeschreibungen abruft (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
-- [E‑Mail‑Anhänge in Java mit Aspose.Email extrahieren – Komplett‑Leitfaden](/email/java/attachments-handling/extract-email-attachments-java/)
+- E‑Mail‑Anhänge in Java mit Aspose.Email extrahieren – Komplett‑Leitfaden
 
 ```xml
 <dependency>

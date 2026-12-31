@@ -262,7 +262,7 @@ A8: 当然。遍历文件，应用上面展示的转换步骤，并保存每个�
 
 - [Maven Aspose Email: Preserve TNEF Attachments in EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [How to Add Aspose.Email Maven Dependency and Retrieve Email Attachment Content Descriptions (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
-- [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/extract-email-attachments-java-with-aspose-email-complete-guide/)
+- Extract Email Attachments Java with Aspose.Email – Complete Guide
 
 ```xml
 <dependency>
