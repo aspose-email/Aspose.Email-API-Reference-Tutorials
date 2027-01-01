@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan implementálhat és küldhet DKIM-aláírt e-maileket az Aspose.Email for Java használatával. Fokozza az e-mail biztonságát ezzel a lépésről lépésre szóló útmutatóval."
 "title": "DKIM-aláírt e-mailek létrehozása az Aspose.Email for Java használatával – Átfogó útmutató"

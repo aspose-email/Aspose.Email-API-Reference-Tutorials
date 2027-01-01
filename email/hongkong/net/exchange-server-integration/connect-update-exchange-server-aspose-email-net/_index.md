@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 連線和更新 Microsoft Exchange Server 上的使用者配置，從而增強應用程式的電子郵件管理功能。"
 "title": "如何使用 Aspose.Email for .NET 連線和更新 Exchange 伺服器設定－綜合指南"

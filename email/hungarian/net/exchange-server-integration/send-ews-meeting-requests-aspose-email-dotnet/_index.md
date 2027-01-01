@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan automatizálhatja a találkozókéréseket az Aspose.Email segítségével .NET és EWS rendszerhez. Egyszerűsítse az ütemezést, definiálja az ismétlődési mintákat és optimalizálja a teljesítményt."
 "title": "EWS értekezlet-összehívások küldése az Aspose.Email .NET használatával; Teljes körű útmutató az Exchange Server integrációjához"

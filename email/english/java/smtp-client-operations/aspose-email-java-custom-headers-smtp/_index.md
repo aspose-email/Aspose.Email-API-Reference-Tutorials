@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP"
 description: "Learn how to set custom email headers and send emails using SMTP with Aspose.Email for Java. Enhance your email functionality and deliverability."
 date: "2025-05-29"

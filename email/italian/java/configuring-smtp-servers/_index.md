@@ -177,4 +177,4 @@ A: La libreria non impone limiti di dimensione intrinseci; devi rispettare la di
 
 - [Invia Email Java - Scegli il Server SMTP Giusto con Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Come Configurare un Client SMTP con Aspose.Email per Java: Guida Passo‑Passo](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Padroneggiare Aspose.Email Java: Impostare Intestazioni Email Personalizzate e Inviare Email Tramite SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Padroneggiare Aspose.Email Java: Impostare Intestazioni Email Personalizzate e Inviare Email Tramite SMTP

@@ -216,7 +216,7 @@ R: Procesa los contactos en lotes, usa E/S asíncrona y reutiliza el objeto `Lic
 
 - [Convertir EML a MHT/MHTML usando Aspose.Email para Java: Guía completa](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Cómo cargar y guardar correos electrónicos como MHTML usando Aspose.Email para Java: Guía completa](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Gestionar contactos de Exchange Server con Aspose.Email para Java: Guía completa](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Gestionar contactos de Exchange Server con Aspose.Email para Java: Guía completa
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

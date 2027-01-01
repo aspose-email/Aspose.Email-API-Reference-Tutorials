@@ -150,5 +150,5 @@ A: `mailMessage.getAttachments().add(new Attachment("filePath"))`를 사용하�
 ## 관련 튜토리얼
 
 - [Aspose.Email와 함께 Java에서 이메일 헤더 맞춤 설정 마스터: 완전 가이드](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송
 - [Aspose.Email for Java: SMTP를 통한 이메일 생성 및 전송 종합 가이드](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

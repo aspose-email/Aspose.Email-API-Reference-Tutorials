@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して IMAP クライアントを効率的に初期化および設定する方法を学びます。最適なメール処理を実現するページ区切りテクニックを学びます。"
 "title": "Aspose.Email™ を使用した Java での IMAP クライアント初期化のマスター 包括的なガイド"

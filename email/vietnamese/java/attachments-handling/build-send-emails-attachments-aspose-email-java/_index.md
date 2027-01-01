@@ -279,6 +279,6 @@ Bạn hiện đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trư�
 
 ## Hướng dẫn liên quan
 
-- [Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động Khách Hàng SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Làm Chủ Aspose.Email Java: Đặt Header Email Tùy Chỉnh và Gửi Email Sử Dụng SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động Khách Hàng SMTP
+- Làm Chủ Aspose.Email Java: Đặt Header Email Tùy Chỉnh và Gửi Email Sử Dụng SMTP
 - [Cách Trích Xuất Tệp Đính Kèm Từ Tin Nhắn Email Sử Dụng Aspose.Email cho Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

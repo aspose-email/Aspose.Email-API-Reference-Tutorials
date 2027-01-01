@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": ".NET을 사용하여 Aspose.Email을 Microsoft Exchange 서버와 통합하여 이메일을 효율적으로 연결하고 나열하는 방법을 알아보고, 애플리케이션의 이메일 관리 기능을 향상시켜 보세요."
 "title": "Aspose.Email for .NET을 사용하여 Exchange Server에서 메시지를 연결하고 나열하는 방법"

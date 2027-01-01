@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Bu kapsamlı kılavuzla Java'da Aspose.Email kullanarak e-posta göndermeyi öğrenin. Verimli e-posta otomasyonu için kurulum, bağlantı ve entegrasyon adımlarını keşfedin."
 "title": "Java'da Aspose.Email Kullanarak E-postalar Nasıl Gönderilir? SMTP İstemci İşlemleri İçin Kapsamlı Bir Kılavuz"

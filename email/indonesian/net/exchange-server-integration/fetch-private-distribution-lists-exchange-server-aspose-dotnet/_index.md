@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil daftar distribusi pribadi dan anggotanya secara efisien dari server Exchange menggunakan Aspose.Email untuk .NET. Sederhanakan pengelolaan email di aplikasi Anda dengan panduan langkah demi langkah ini."
 "title": "Cara Mengambil Daftar Distribusi Pribadi dari Exchange Server Menggunakan Aspose.Email untuk .NET: Panduan Lengkap"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 MAPI 메시지를 로드하고 관리하는 방법을 알아보세요. 이 종합 가이드에서는 MAPI 메시지 로드, 메모 작성, PST 파일 관리에 대해 다룹니다."
 "title": "Aspose.Email for .NET을 사용하여 MAPI 메시지를 로드하고 관리하기: 포괄적인 가이드"

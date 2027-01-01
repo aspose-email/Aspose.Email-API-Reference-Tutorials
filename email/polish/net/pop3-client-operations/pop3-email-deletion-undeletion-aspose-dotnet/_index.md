@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zarządzać usuwaniem i przywracaniem wiadomości e-mail POP3 za pomocą Aspose.Email dla .NET. Ten przewodnik obejmuje wydajne łączenie, usuwanie i odzyskiwanie wiadomości e-mail."
 "title": "Jak usunąć i cofnąć usunięcie wiadomości e-mail POP3 za pomocą Aspose.Email dla .NET"

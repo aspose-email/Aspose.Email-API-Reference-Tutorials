@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tanuld meg, hogyan csatlakozhatsz biztonságosan egy POP3 szerverhez, hogyan jelentkezhetsz be SSL/TLS használatával, és hogyan kérheted le a szerver funkcióit az Aspose.Email for .NET segítségével. Ideális e-mail-kezeléshez C# alkalmazásokban."
 "title": "POP3 szerver képességeinek elérése és lekérése az Aspose.Email használatával .NET-hez C#-ban"

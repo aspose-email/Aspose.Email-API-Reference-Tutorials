@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně odesílat e-maily přímo do soukromých distribučních seznamů pomocí Aspose.Email pro .NET, včetně konfigurace a nastavení zabezpečených síťových přihlašovacích údajů."
 "title": "Jak odesílat e-maily do soukromých distribučních seznamů pomocí Aspose.Email pro .NET (operace SMTP klienta)"

@@ -288,4 +288,4 @@ A: Τα όρια επιβάλλονται από τη ρύθμιση του δι
 
 - [Οδηγός σύνδεσης ημερολογίου Exchange με Aspose.Email για Java | Ενσωμάτωση διακομιστή Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Διαχείριση ραντεβού Exchange Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Διαχείριση δικαιωμάτων φακέλου Exchange με Aspose.Email για Java: Οδηγός βήμα‑βήμα](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Διαχείριση δικαιωμάτων φακέλου Exchange με Aspose.Email για Java: Οδηγός βήμα‑βήμα

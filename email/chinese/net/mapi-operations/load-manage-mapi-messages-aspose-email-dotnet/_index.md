@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 加载和管理 MAPI 邮件。本指南内容全面，涵盖加载 MAPI 邮件、创建笔记以及管理 PST 文件。"
 "title": "使用 Aspose.Email for .NET 加载和管理 MAPI 消息——综合指南"

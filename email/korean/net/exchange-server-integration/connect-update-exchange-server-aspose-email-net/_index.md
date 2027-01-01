@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 Microsoft Exchange Server에서 사용자 구성을 연결하고 업데이트하는 방법을 알아보고 애플리케이션의 이메일 관리 기능을 향상시켜 보세요."
 "title": "Aspose.Email for .NET을 사용하여 Exchange Server 구성을 연결하고 업데이트하는 방법: 종합 가이드"

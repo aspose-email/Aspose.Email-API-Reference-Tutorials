@@ -267,6 +267,6 @@ message.save(outputDir + "AddAttachmentToANewEmailMessage_out.msg", SaveOptions.
 **المؤلف:** Aspose
 
 ## دروس ذات صلة
-- [كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java: دليل شامل لعمليات عميل SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل عبر SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java: دليل شامل لعمليات عميل SMTP
+- إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل عبر SMTP
 - [كيفية استخراج مرفقات البريد من رسائل البريد باستخدام Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

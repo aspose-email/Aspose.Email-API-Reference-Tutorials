@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "セキュリティを強化したAspose.Email IMAPクライアントをC#で設定する方法を学びましょう。この包括的なガイドでは、初期化、設定、トラブルシューティングについて解説しています。"
 "title": "C# で Aspose.Email IMAP クライアントを設定する - .NET 開発者向け完全ガイド"

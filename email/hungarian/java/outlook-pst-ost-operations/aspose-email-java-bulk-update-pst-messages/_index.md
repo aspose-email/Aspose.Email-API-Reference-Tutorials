@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan frissítheti hatékonyan tömegesen az Outlook PST üzeneteket az Aspose.Email for Java használatával. Ez az útmutató a tárgy, a fontossági szint és az egyéni tulajdonságok frissítését ismerteti."
 "title": "PST üzenetek tömeges frissítése az Aspose.Email segítségével Java rendszerhez – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NETとPOP3プロトコルを使用して、メール数を効率的に取得する方法を学びましょう。ワークフローを自動化し、メール管理を効率化します。"
 "title": "Aspose.Email .NET で POP3 を使用してメール数を取得する方法 - 総合ガイド"

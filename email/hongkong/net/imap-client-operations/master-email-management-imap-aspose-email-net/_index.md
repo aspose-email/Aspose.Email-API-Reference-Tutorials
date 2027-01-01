@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "學習如何使用 Aspose.Email for .NET 連接到 IMAP 伺服器並使用區分大小寫的搜尋過濾郵件。本逐步指南將協助您提升電子郵件管理技能。"
 "title": "掌握電子郵件管理:使用 Aspose.Email for .NET 連線並篩選 IMAP 電子郵件"

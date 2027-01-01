@@ -151,5 +151,5 @@ client.send(message);
 ## Σχετικές Οδηγίες
 
 - [Οδηγός Προσαρμογής Κεφαλίδων Email σε Java με Aspose.Email: Πλήρης Εγχειρίδιο](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Κατακτώντας το Aspose.Email Java: Ορίστε Προσαρμοσμένες Κεφαλίδες Email και Στείλτε Emails Χρησιμοποιώντας SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Κατακτώντας το Aspose.Email Java: Ορίστε Προσαρμοσμένες Κεφαλίδες Email και Στείλτε Emails Χρησιμοποιώντας SMTP
 - [Aspose.Email για Java: Πλήρης Οδηγός Δημιουργίας και Αποστολής Emails μέσω SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

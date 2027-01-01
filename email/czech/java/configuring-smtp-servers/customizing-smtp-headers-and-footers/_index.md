@@ -211,5 +211,5 @@ A: Použijte SMTP nastavení poskytnutá vaším poskytovatelem e‑mailových s
 ## Související tutoriály
 
 - [Jak přidat hlavičky v Java e‑mailu pomocí Aspose.Email](/email/java/customizing-email-headers/)
-- [Jak odesílat e‑maily pomocí Aspose.Email v Javě: Kompletní průvodce operacemi SMTP klienta](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Jak odesílat e‑maily pomocí Aspose.Email v Javě: Kompletní průvodce operacemi SMTP klienta
 - [Vytvoření a konfigurace e‑mailové zprávy Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

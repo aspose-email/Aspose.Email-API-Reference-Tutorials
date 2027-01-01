@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan kérhet le hatékonyan privát terjesztési listákat és azok tagjait egy Exchange szerverről az Aspose.Email for .NET használatával. Egyszerűsítse az e-mail-kezelést alkalmazásaiban ezzel a lépésről lépésre szóló útmutatóval."
 "title": "Privát terjesztési listák lekérése az Exchange Serverről az Aspose.Email for .NET használatával – Átfogó útmutató"

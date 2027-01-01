@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": ".NET ortamında Aspose.Email kütüphanesini kullanarak Exchange sunucunuza güvenli bir SSL bağlantısı kurmayı ve güvenli e-posta iletişimini sağlamayı öğrenin."
 "title": "Aspose.Email for .NET Kullanarak Exchange Server'a Güvenli Şekilde Nasıl Bağlanılır"

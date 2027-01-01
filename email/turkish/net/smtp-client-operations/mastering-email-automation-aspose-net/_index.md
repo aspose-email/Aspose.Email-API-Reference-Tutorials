@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange sunucusunda e-posta yönetimini nasıl otomatikleştireceğinizi öğrenin. Bu kılavuz, başlatma, mesaj listeleme ve e-postaları bellek akışlarına kaydetmeyi kapsar."
 "title": "Aspose.Email for .NET: SMTP İstemci İşlemleri Kılavuzu ile E-posta Otomasyonunda Ustalaşma"

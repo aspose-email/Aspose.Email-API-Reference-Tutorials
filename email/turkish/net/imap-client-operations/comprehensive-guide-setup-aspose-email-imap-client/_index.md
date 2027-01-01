@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Gelişmiş güvenlikle C# dilinde bir Aspose.Email IMAP istemcisinin nasıl kurulacağını öğrenin. Bu kapsamlı kılavuz başlatma, yapılandırma ve sorun gidermeyi kapsar."
 "title": "Aspose.Email IMAP İstemcisini C#:te Kurma .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz"

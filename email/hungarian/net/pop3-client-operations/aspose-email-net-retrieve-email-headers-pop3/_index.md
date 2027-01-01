@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Sajátítsa el az e-mail fejlécek lekérését az Aspose.Email segítségével a .NET POP3 protokolljának használatával. Ez az útmutató lépésről lépésre bemutatja a fejlesztők munkáját."
 "title": "Hogyan lehet e-mail fejléceket lekérni az Aspose.Email és a POP3 használatával .NET-ben? Átfogó útmutató"

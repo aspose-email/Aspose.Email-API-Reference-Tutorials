@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aprenda a administrar los permisos de carpetas en Microsoft Exchange Server con Aspose.Email para Java. Esta guía paso a paso explica la configuración, el listado de carpetas y la administración de permisos."
 "title": "Administrar permisos de carpetas de Exchange con Aspose.Email para Java: guía paso a paso"

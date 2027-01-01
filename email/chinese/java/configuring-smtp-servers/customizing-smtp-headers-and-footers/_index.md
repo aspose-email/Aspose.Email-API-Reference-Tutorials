@@ -207,5 +207,5 @@ client.send(message);
 ## 相关教程
 
 - [如何在 Java 邮件中使用 Aspose.Email 添加标头](/email/java/customizing-email-headers/)
-- [如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作的综合指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- 如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作的综合指南
 - [创建并配置邮件消息（Aspose Email Java）](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

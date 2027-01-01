@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Create MAPI Calendar Appointments and Add Them to PST Files Using Aspose.Email for .NET"
 description: "Learn how to create and manage MAPI calendar appointments in PST files using Aspose.Email for .NET. This guide covers setup, implementation, and optimization tips."
 date: "2025-05-30"

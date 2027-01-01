@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Outlook PST mesajlarını toplu olarak nasıl etkili bir şekilde güncelleyeceğinizi öğrenin. Bu kılavuz, konuları, önem düzeylerini ve özel özellikleri güncellemeyi kapsar."
 "title": "Aspose.Email for Java ile PST Mesajlarını Toplu Olarak Güncelleyin - Kapsamlı Bir Kılavuz"

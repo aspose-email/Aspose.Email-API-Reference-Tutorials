@@ -211,5 +211,5 @@ J: Gunakan pengaturan SMTP yang disediakan oleh penyedia layanan email Anda atau
 ## Tutorial Terkait
 
 - [Cara Menambahkan Header di Email Java dengan Aspose.Email](/email/java/customizing-email-headers/)
-- [Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP
 - [Buat dan Konfigurasi Mail Message Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

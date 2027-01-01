@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Send Emails Programmatically in .NET using Aspose.Email: A Comprehensive Guide"
 description: "Learn how to send emails programmatically with Aspose.Email for .NET. This guide covers creating email messages, configuring SMTP clients, and handling exceptions effectively."
 date: "2025-05-30"

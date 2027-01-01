@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie Ordnerberechtigungen auf Microsoft Exchange Server mit Aspose.Email für Java verwalten. Diese Schritt-für-Schritt-Anleitung behandelt die Einrichtung, das Auflisten von Ordnern und die Verwaltung von Berechtigungen."
 "title": "Verwalten von Exchange-Ordnerberechtigungen mit Aspose.Email für Java – Eine Schritt-für-Schritt-Anleitung"

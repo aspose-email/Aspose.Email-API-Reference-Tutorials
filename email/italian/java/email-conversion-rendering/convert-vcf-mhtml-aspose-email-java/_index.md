@@ -214,7 +214,7 @@ R: Processa i contatti in batch, utilizza I/O asincrono e riutilizza l'oggetto `
 
 - [Conversione da EML a MHT/MHTML usando Aspose.Email per Java: Guida completa](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Come caricare e salvare email come MHTML usando Aspose.Email per Java: Guida completa](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Gestire i contatti Exchange Server con Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Gestire i contatti Exchange Server con Aspose.Email per Java: Guida completa
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

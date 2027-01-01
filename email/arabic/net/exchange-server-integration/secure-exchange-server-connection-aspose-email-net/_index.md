@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "تعرف على كيفية إنشاء اتصال SSL آمن بخادم Exchange الخاص بك باستخدام مكتبة Aspose.Email في بيئة .NET، مما يضمن اتصالات بريد إلكتروني آمنة."
 "title": "كيفية الاتصال بشكل آمن بخادم Exchange باستخدام Aspose.Email لـ .NET"

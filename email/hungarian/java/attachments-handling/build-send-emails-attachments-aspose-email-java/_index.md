@@ -277,6 +277,6 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyammal a **HTML e-ma
 
 ## Kapcsolódó oktatóanyagok
 
-- [Hogyan küldjünk e-maileket az Aspose.Email Java-ban: Átfogó útmutató az SMTP kliens műveletekhez](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Az Aspose.Email Java mesterfokon: Egyéni e-mail fejlécek beállítása és e-mailek küldése SMTP használatával](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Hogyan küldjünk e-maileket az Aspose.Email Java-ban: Átfogó útmutató az SMTP kliens műveletekhez
+- Az Aspose.Email Java mesterfokon: Egyéni e-mail fejlécek beállítása és e-mailek küldése SMTP használatával
 - [Hogyan nyerjünk ki e-mail mellékleteket e-mail üzenetekből az Aspose.Email for Java segítségével](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

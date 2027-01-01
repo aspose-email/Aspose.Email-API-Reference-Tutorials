@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "學習如何使用 Aspose.Email for Java 設定 SMTP 用戶端並有效率地轉送郵件。非常適合企業應用程式開發人員。"
 "title": "使用 Aspose.Email for Java 進行 SMTP 電子郵件轉發－綜合指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du ansluter och uppdaterar användarkonfigurationer på Microsoft Exchange-servrar med Aspose.Email för .NET, vilket förbättrar ditt programs e-posthanteringsfunktioner."
 "title": "Så här ansluter du och uppdaterar Exchange Server-konfigurationen med Aspose.Email för .NET - En omfattande guide"

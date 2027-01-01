@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan automatizálhatja hatékonyan az e-mail feladatokat .NET alkalmazásaiban az Aspose.Email EWS kliens segítségével. Ez az útmutató az Exchange-kiszolgálóhoz való csatlakozást, a feladatok programozott küldését és a teljesítmény optimalizálását ismerteti."
 "title": "E-mail feladatok automatizálásának mesteri elsajátítása .NET-ben az Aspose.Email EWS klienssel; Lépésről lépésre útmutató az Exchange Server integrációjához"

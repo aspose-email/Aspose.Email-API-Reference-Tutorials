@@ -176,4 +176,4 @@ A: ไลบรารีไม่มีขีดจำกัดขนาดไ�
 
 - [ส่งอีเมล Java - เลือกเซิร์ฟเวอร์ SMTP ที่เหมาะสมกับ Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [วิธีตั้งค่า SMTP Client ด้วย Aspose.Email for Java: คู่มือขั้นตอนโดยละเอียด](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP

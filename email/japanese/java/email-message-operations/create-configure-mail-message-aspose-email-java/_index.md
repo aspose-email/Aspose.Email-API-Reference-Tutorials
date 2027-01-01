@@ -232,4 +232,4 @@ A: コミュニティの専門家や Aspose スタッフが参加する [Aspose 
 
 - [Configure SMTP Server Java with Aspose.Email for Java](/email/java/configuring-smtp-servers/)
 - [How to Configure Multiple SMTP Servers with Aspose.Email for Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP

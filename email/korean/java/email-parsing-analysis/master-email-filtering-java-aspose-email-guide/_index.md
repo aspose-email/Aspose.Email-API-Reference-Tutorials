@@ -345,5 +345,5 @@ A: A temporary license removes the evaluation watermark and limits; a full licen
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java를 사용하여 IMAP 서버에서 이메일 가져오기: 단계별 가이드](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Aspose.Email와 함께 Java에서 IMAP 클라이언트 초기화 마스터: 포괄적인 가이드](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Aspose.Email와 함께 Java에서 IMAP 클라이언트 초기화 마스터: 포괄적인 가이드
 - [Aspose.Email for Java로 IMAP 이메일 백업하기: 단계별 가이드](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email を Microsoft Exchange サーバーと統合し、.NET を使用して電子メールを効率的に接続して一覧表示し、アプリケーションの電子メール管理機能を強化する方法を学習します。"
 "title": "Aspose.Email for .NET を使用して Exchange Server に接続し、メッセージを一覧表示する方法"

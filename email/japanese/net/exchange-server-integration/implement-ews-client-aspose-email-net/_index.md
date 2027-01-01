@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用してメールタスクを効率的に管理する方法を学びましょう。このガイドでは、EWS クライアントの設定、Exchange タスクの作成、ワークフローの最適化について説明します。"
 "title": "Aspose.Email .NET を使用した Exchange Server 統合のための EWS クライアントの実装と構成方法"

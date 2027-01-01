@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan tölthet be hatékonyan egy EML fájlt egy MailMessage objektumba az Aspose.Email for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a gyakorlati alkalmazásokat ismerteti."
 "title": "EML betöltése a MailMessage-be az Aspose.Email for .NET használatával – lépésről lépésre útmutató"

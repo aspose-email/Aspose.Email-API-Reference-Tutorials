@@ -279,6 +279,6 @@ A: Πρακτικά, το όριο καθορίζεται από τη μνήμη
 
 ## Σχετικά Μαθήματα
 
-- [Πώς να Στέλνετε Emails Χρησιμοποιώντας το Aspose.Email σε Java: Ολοκληρωμένος Οδηγός για Λειτουργίες Πελάτη SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Κατακτώντας το Aspose.Email Java: Ορισμός Προσαρμοσμένων Κεφαλίδων Email και Αποστολή Emails Χρησιμοποιώντας SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Πώς να Στέλνετε Emails Χρησιμοποιώντας το Aspose.Email σε Java: Ολοκληρωμένος Οδηγός για Λειτουργίες Πελάτη SMTP
+- Κατακτώντας το Aspose.Email Java: Ορισμός Προσαρμοσμένων Κεφαλίδων Email και Αποστολή Emails Χρησιμοποιώντας SMTP
 - [Πώς να Εξάγετε Συνημμένα Email από Μηνύματα Email Χρησιμοποιώντας το Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

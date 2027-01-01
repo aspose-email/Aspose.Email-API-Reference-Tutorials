@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Découvrez comment gérer les autorisations des dossiers sur Microsoft Exchange Server avec Aspose.Email pour Java. Ce guide étape par étape couvre la configuration, la liste des dossiers et la gestion des autorisations."
 "title": "Gérer les autorisations des dossiers Exchange avec Aspose.Email pour Java: un guide étape par étape"

@@ -218,7 +218,7 @@ J: Proses kontak dalam batch, gunakan I/O asynchronous, dan gunakan kembali obje
 
 - [Mengonversi EML ke MHT/MHTML Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Cara Memuat dan Menyimpan Email sebagai MHTML Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Kelola Kontak Server Exchange dengan Aspose.Email untuk Java: Panduan Lengkap](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Kelola Kontak Server Exchange dengan Aspose.Email untuk Java: Panduan Lengkap
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

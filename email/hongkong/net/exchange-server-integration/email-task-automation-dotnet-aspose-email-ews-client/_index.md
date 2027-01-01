@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email EWS 用戶端在 .NET 應用程式中有效率地自動執行電子郵件任務。本指南涵蓋如何連接到 Exchange 伺服器、以程式設計方式傳送任務以及如何最佳化效能。"
 "title": "使用 Aspose.Email EWS Client 掌握 .NET 中的電子郵件任務自動化 — Exchange Server 整合的逐步指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola tugas email secara efisien menggunakan Aspose.Email untuk .NET. Panduan ini mencakup pengaturan klien EWS, pembuatan tugas Exchange, dan pengoptimalan alur kerja."
 "title": "Cara Menerapkan dan Mengonfigurasi Klien EWS dengan Integrasi Aspose.Email .NET untuk Exchange Server"

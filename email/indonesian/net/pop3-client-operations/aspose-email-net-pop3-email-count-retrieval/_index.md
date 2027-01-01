@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengambil jumlah email secara efisien menggunakan Aspose.Email untuk .NET dan protokol POP3. Otomatiskan alur kerja dan sederhanakan pengelolaan email Anda."
 "title": "Mengambil Jumlah Email dengan Aspose.Email .NET Menggunakan POP3™ Panduan Lengkap"

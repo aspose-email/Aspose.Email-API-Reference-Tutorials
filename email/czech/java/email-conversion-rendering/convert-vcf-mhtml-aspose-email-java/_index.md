@@ -216,7 +216,7 @@ A: Zpracovávejte kontakty po dávkách, používejte asynchronní I/O a znovu p
 
 - [Převod EML na MHT/MHTML pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Jak načíst a uložit e‑maily jako MHTML pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Správa kontaktů Exchange Serveru s Aspose.Email pro Java: Kompletní průvodce](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Správa kontaktů Exchange Serveru s Aspose.Email pro Java: Kompletní průvodce
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

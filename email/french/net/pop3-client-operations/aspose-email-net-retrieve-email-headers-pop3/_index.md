@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Maîtrisez la récupération des en-têtes d'e-mails avec Aspose.Email en utilisant le protocole POP3 dans .NET. Ce guide propose un tutoriel étape par étape pour les développeurs."
 "title": "Comment récupérer les en-têtes des e-mails à l'aide d'Aspose.Email et POP3 dans .NET ? Un guide complet"

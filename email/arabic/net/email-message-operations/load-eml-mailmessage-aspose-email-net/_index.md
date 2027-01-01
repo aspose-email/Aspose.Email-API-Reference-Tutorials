@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "تعرّف على كيفية تحميل ملف EML بكفاءة إلى كائن MailMessage باستخدام Aspose.Email لـ .NET. يغطي هذا الدليل الإعداد والتنفيذ والتطبيقات العملية."
 "title": "تحميل EML في MailMessage باستخدام Aspose.Email لـ .NET - دليل خطوة بخطوة"

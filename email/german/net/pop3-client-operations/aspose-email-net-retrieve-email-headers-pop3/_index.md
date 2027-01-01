@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie E-Mail-Header mit Aspose.Email über das POP3-Protokoll in .NET abrufen. Diese Anleitung bietet Entwicklern eine Schritt-für-Schritt-Anleitung."
 "title": "So rufen Sie E-Mail-Header mit Aspose.Email und POP3 in .NET ab – Ein umfassender Leitfaden"

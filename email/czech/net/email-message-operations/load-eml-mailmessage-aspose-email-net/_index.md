@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně načíst soubor EML do objektu MailMessage pomocí Aspose.Email pro .NET. Tato příručka se zabývá nastavením, implementací a praktickými aplikacemi."
 "title": "Načítání EML do MailMessage pomocí Aspose.Email pro .NET – Podrobný návod"

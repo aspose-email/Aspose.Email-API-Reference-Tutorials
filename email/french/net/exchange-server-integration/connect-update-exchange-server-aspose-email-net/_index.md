@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment connecter et mettre à jour les configurations utilisateur sur les serveurs Microsoft Exchange à l'aide d'Aspose.Email pour .NET, améliorant ainsi les capacités de gestion des e-mails de votre application."
 "title": "Comment se connecter et mettre à jour la configuration d'Exchange Server à l'aide d'Aspose.Email pour .NET ? Un guide complet"

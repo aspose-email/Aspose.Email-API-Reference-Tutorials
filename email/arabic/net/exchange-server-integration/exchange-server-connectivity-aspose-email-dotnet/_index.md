@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "تعرّف على كيفية الاتصال، وعرض المجلدات، وإدارة رسائل البريد الإلكتروني على Microsoft Exchange Server باستخدام Aspose.Email لـ .NET. يتضمن هذا الدليل تعليمات خطوة بخطوة، وأمثلة برمجية، وأفضل الممارسات."
 "title": "الاتصال بخادم Exchange Server باستخدام Aspose.Email لـ .NET - دليل كامل"

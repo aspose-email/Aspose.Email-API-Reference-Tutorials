@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailtaken efficiënt kunt beheren met Aspose.Email voor .NET. Deze handleiding behandelt het instellen van de EWS-client, het maken van Exchange-taken en het optimaliseren van workflows."
 "title": "Hoe u een EWS-client implementeert en configureert met Aspose.Email .NET voor Exchange Server-integratie"

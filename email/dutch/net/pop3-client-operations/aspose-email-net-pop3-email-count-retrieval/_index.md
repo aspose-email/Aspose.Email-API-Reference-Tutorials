@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mailaantallen kunt ophalen met Aspose.Email voor .NET en het POP3-protocol. Automatiseer workflows en stroomlijn uw e-mailbeheer."
 "title": "E-mailtelling ophalen met Aspose.Email .NET met behulp van POP3: een uitgebreide handleiding"

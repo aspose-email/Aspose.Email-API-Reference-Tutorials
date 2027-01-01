@@ -288,4 +288,4 @@ Anda kini memiliki contoh lengkap end‑to‑end tentang cara **create calendar 
 
 - [Panduan Menghubungkan Kalender Exchange dengan Aspose.Email untuk Java | Integrasi Server Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Manajemen Appointment Exchange Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Kelola Izin Folder Exchange dengan Aspose.Email untuk Java: Panduan Langkah demi Langkah](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Kelola Izin Folder Exchange dengan Aspose.Email untuk Java: Panduan Langkah demi Langkah

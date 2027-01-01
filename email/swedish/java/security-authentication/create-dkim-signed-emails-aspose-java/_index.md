@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du implementerar och skickar DKIM-signerade e-postmeddelanden med Aspose.Email för Java. Förbättra e-postsäkerheten med den här steg-för-steg-guiden."
 "title": "Hur man skapar DKIM-signerade e-postmeddelanden med Aspose.Email för Java – en omfattande guide"

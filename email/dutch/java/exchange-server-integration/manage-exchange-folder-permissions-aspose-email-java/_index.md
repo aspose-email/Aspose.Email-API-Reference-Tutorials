@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Leer hoe u mapmachtigingen op Microsoft Exchange Server beheert met Aspose.Email voor Java. Deze stapsgewijze handleiding behandelt de installatie, het weergeven van mappen en het beheren van machtigingen."
 "title": "Beheer Exchange-mapmachtigingen met Aspose.Email voor Java: een stapsgewijze handleiding"

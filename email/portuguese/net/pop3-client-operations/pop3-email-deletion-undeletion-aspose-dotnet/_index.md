@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a gerenciar exclusões e recuperações de e-mails POP3 com o Aspose.Email para .NET. Este guia aborda como conectar, excluir e recuperar e-mails com eficiência."
 "title": "Como excluir e desfazer a exclusão de e-mails POP3 usando Aspose.Email para .NET"

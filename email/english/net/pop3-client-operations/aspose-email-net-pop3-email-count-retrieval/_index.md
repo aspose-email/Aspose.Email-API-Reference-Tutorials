@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Retrieve Email Count with Aspose.Email .NET Using POP3: A Comprehensive Guide"
 description: "Learn how to efficiently retrieve email counts using Aspose.Email for .NET and the POP3 protocol. Automate workflows and streamline your email management."
 date: "2025-05-30"

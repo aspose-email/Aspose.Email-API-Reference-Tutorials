@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara terhubung ke server IMAP dan memfilter email dengan pencarian peka huruf besar/kecil menggunakan Aspose.Email untuk .NET. Tingkatkan keterampilan pengelolaan email Anda dengan panduan langkah demi langkah ini."
 "title": "Manajemen Email Utama: Hubungkan dan Filter Email IMAP Menggunakan Aspose.Email untuk .NET"

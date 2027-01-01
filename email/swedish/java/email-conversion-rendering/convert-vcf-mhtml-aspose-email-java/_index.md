@@ -206,7 +206,7 @@ A: Bearbeta kontakter i batcher, använd asynkron I/O och återanvänd `License`
 
 - [Konvertera EML till MHT/MHTML med Aspose.Email för Java: En omfattande guide](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Hur man laddar och sparar e‑post som MHTML med Aspose.Email för Java: En omfattande guide](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Hantera Exchange Server‑kontakter med Aspose.Email för Java: En komplett guide](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Hantera Exchange Server‑kontakter med Aspose.Email för Java: En komplett guide
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

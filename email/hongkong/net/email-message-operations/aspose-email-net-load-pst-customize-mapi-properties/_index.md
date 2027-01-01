@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 載入 PST 檔案並自訂 MAPI 屬性以高效管理電子郵件資料。立即增強您的 .NET 應用程式。"
 "title": "掌握電子郵件管理:使用 Aspose.Email .NET 載入 PST 檔案並自訂 MAPI 屬性"

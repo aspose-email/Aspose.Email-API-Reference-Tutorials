@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET private Verteilerlisten und deren Mitglieder effizient von einem Exchange-Server abrufen. Optimieren Sie die E-Mail-Verwaltung in Ihren Anwendungen mit dieser Schritt-für-Schritt-Anleitung."
 "title": "So rufen Sie private Verteilerlisten vom Exchange-Server mit Aspose.Email für .NET ab – Ein umfassender Leitfaden"

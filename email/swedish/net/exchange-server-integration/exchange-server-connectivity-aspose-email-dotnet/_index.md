@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du ansluter, listar mappar och hanterar e-postmeddelanden på Microsoft Exchange Server med hjälp av Aspose.Email för .NET. Den här guiden innehåller steg-för-steg-instruktioner, kodexempel och bästa praxis."
 "title": "Exchange Server-anslutning med Aspose.Email för .NET – en komplett guide"

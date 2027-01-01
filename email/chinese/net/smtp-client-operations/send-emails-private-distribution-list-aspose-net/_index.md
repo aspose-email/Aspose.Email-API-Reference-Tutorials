@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 高效地将电子邮件直接发送到私人分发列表，包括配置和安全网络凭证设置。"
 "title": "如何使用 Aspose.Email for .NET 将电子邮件发送到私人通讯组列表（SMTP 客户端操作）"

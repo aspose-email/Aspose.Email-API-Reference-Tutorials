@@ -211,5 +211,5 @@ R: Use as configurações SMTP fornecidas pelo seu provedor de serviço de email
 ## Tutoriais relacionados
 
 - [Como adicionar cabeçalhos em email Java com Aspose.Email](/email/java/customizing-email-headers/)
-- [Como enviar emails usando Aspose.Email em Java: Um guia abrangente para operações do cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Como enviar emails usando Aspose.Email em Java: Um guia abrangente para operações do cliente SMTP
 - [Criar e configurar mensagem de email Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

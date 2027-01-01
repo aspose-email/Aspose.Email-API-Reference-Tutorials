@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Scopri come gestire le autorizzazioni delle cartelle su Microsoft Exchange Server utilizzando Aspose.Email per Java. Questa guida dettagliata illustra la configurazione, l'elenco delle cartelle e la gestione delle autorizzazioni."
 "title": "Gestire le autorizzazioni delle cartelle di Exchange con Aspose.Email per Java: una guida passo passo"

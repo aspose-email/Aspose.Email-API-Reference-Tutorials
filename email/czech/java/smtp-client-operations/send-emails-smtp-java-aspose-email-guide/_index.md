@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak odesílat e-maily pomocí SMTP v Javě s Aspose.Email. Tato příručka se zabývá nastavením, konfigurací a odesíláním zabezpečených e-mailů."
 "title": "Jak odesílat e-maily přes SMTP v Javě pomocí Aspose.Email – kompletní průvodce"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie Outlook-PST-Nachrichten mit Aspose.Email für Java effizient aktualisieren. Diese Anleitung behandelt die Aktualisierung von Betreffzeilen, Wichtigkeitsstufen und benutzerdefinierten Eigenschaften."
 "title": "Massenaktualisierung von PST-Nachrichten mit Aspose.Email für Java – Ein umfassender Leitfaden"

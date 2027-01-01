@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "掌握使用 Aspose.Email for .NET 以编程方式管理电子邮件。本指南内容全面，涵盖了如何连接、列出和保存来自 IMAP 服务器的邮件。"
 "title": "使用 Aspose.Email for .NET 进行 IMAP 服务器管理的完整指南"

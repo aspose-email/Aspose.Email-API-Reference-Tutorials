@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 기존 연락처를 비공개로 유지하면서 Exchange 메일링 목록에 구성원을 추가하는 방법을 알아보세요. 이메일 관리를 간편하게 간소화하세요."
 "title": "Aspose.Email .NET을 사용하여 Exchange 메일링 목록에 효율적으로 멤버 추가"

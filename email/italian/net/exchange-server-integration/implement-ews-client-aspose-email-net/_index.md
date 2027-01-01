@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come gestire in modo efficiente le attività di posta elettronica utilizzando Aspose.Email per .NET. Questa guida illustra la configurazione del client EWS, la creazione di attività di Exchange e l'ottimizzazione dei flussi di lavoro."
 "title": "Come implementare e configurare il client EWS con Aspose.Email .NET per l'integrazione con Exchange Server"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara membuat dan mengelola janji temu kalender MAPI dalam file PST menggunakan Aspose.Email untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan pengoptimalan."
 "title": "Cara Membuat Janji Kalender MAPI dan Menambahkannya ke File PST Menggunakan Aspose.Email untuk .NET"

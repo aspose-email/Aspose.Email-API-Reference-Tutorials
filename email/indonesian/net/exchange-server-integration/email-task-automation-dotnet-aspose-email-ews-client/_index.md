@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan tugas email secara efisien di aplikasi .NET Anda menggunakan klien EWS Aspose.Email. Panduan ini mencakup cara menghubungkan ke server Exchange, mengirim tugas secara terprogram, dan mengoptimalkan kinerja."
 "title": "Menguasai Otomatisasi Tugas Email di .NET dengan Klien EWS Aspose.Email; Panduan Langkah demi Langkah untuk Integrasi Exchange Server"

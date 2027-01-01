@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailtaken efficiënt kunt automatiseren in uw .NET-applicaties met behulp van de Aspose.Email EWS-client. Deze handleiding behandelt het verbinden met een Exchange-server, het programmatisch verzenden van taken en het optimaliseren van de prestaties."
 "title": "Beheers e-mailtaakautomatisering in .NET met Aspose.Email EWS-client: een stapsgewijze handleiding voor Exchange Server-integratie"

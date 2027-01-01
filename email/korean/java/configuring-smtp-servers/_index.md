@@ -174,4 +174,4 @@ A: 라이브러리 자체에 크기 제한은 없으며, SMTP 제공자의 최�
 
 - [Java 이메일 보내기 - Aspose.Email와 적합한 SMTP 서버 선택](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Aspose.Email for Java로 SMTP 클라이언트 설정 방법: 단계별 가이드](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 통한 이메일 전송](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 통한 이메일 전송

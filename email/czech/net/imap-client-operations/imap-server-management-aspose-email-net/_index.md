@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Zvládněte programovou správu e-mailů pomocí Aspose.Email pro .NET. Tato komplexní příručka se zabývá připojováním, zobrazováním a ukládáním zpráv ze serveru IMAP."
 "title": "Kompletní průvodce správou serveru IMAP pomocí Aspose.Email pro .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Làm chủ việc quản lý email theo chương trình bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm kết nối, liệt kê và lưu tin nhắn từ máy chủ IMAP."
 "title": "Hướng dẫn đầy đủ về quản lý máy chủ IMAP với Aspose.Email cho .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tìm hiểu cách sử dụng Aspose.Email cho .NET để thêm thành viên vào danh sách phân phối Exchange trong khi vẫn giữ bí mật các liên hệ hiện có. Đơn giản hóa việc quản lý email của bạn."
 "title": "Thêm thành viên vào danh sách phân phối Exchange hiệu quả bằng Aspose.Email .NET"

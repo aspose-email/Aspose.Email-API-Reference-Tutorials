@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: تعرف على كيفية نقل مجلدات PST والرسائل باستخدام Aspose.Email for Java
   – دليل step‑by‑step حول كيفية نقل PST بكفاءة.

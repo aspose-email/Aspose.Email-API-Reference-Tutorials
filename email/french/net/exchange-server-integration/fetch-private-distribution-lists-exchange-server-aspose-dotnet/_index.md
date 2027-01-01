@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment récupérer efficacement des listes de distribution privées et leurs membres depuis un serveur Exchange avec Aspose.Email pour .NET. Simplifiez la gestion des e-mails dans vos applications grâce à ce guide étape par étape."
 "title": "Comment récupérer des listes de distribution privées à partir d'Exchange Server à l'aide d'Aspose.Email pour .NET ? Un guide complet"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie MAPI-Nachrichten mit Aspose.Email für .NET laden und verwalten. Diese umfassende Anleitung behandelt das Laden von MAPI-Nachrichten, das Erstellen von Notizen und die Verwaltung von PST-Dateien."
 "title": "Laden und Verwalten von MAPI-Nachrichten mit Aspose.Email für .NET – Ein umfassender Leitfaden"

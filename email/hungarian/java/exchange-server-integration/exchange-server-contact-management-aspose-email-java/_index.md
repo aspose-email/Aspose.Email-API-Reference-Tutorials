@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tanulja meg az Exchange szerver kapcsolattartási rendszerének egyszerűsítését az Aspose.Email for Java használatával. Hatékonyan létesíthet, kérhet le és törölhet kapcsolattartókat."
 "title": "Exchange Server-kapcsolatok kezelése az Aspose.Email for Java segítségével – Teljes körű útmutató"

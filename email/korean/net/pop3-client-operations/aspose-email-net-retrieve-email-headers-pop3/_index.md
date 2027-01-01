@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": ".NET에서 POP3 프로토콜을 사용하여 Aspose.Email로 이메일 헤더를 가져오는 방법을 익혀보세요. 이 가이드는 개발자를 위한 단계별 튜토리얼을 제공합니다."
 "title": ".NET에서 Aspose.Email과 POP3를 사용하여 이메일 헤더를 검색하는 방법: 종합 가이드"

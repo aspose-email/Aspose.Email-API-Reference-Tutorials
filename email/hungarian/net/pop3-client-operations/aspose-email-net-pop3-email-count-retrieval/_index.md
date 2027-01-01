@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan kérheti le hatékonyan az e-mailek számát az Aspose.Email for .NET és a POP3 protokoll használatával. Automatizálja a munkafolyamatokat és egyszerűsítse az e-mail-kezelést."
 "title": "E-mail számláló lekérése az Aspose.Email .NET segítségével POP3 használatával – Átfogó útmutató"

@@ -178,4 +178,4 @@ A: Η βιβλιοθήκη δεν επιβάλλει ενσωματωμένο ό
 
 - [Αποστολή Email Java - Επιλογή του κατάλληλου διακομιστή SMTP με Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Πώς να ρυθμίσετε έναν πελάτη SMTP με Aspose.Email for Java: Οδηγός βήμα‑βήμα](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Κατάκτηση Aspose.Email Java: Ορισμός προσαρμοσμένων κεφαλίδων email και αποστολή email μέσω SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Κατάκτηση Aspose.Email Java: Ορισμός προσαρμοσμένων κεφαλίδων email και αποστολή email μέσω SMTP

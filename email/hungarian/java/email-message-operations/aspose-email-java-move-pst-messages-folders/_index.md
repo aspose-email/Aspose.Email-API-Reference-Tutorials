@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Ismerje meg, hogyan mozgathatja a pst mappákat és üzeneteket az Aspose.Email
   for Java segítségével – egy step‑by‑step útmutató a pst hatékony áthelyezéséhez.

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET PST-Dateien effizient erstellen, verwalten und durchsuchen. Automatisieren Sie Ihre E-Mail-Workflows nahtlos."
 "title": "Meistern Sie die .NET PST-Dateiverwaltung mit Aspose.Email – Ein umfassender Leitfaden"

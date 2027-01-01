@@ -212,5 +212,5 @@ A: Használja az e‑mail szolgáltatója vagy a szervezete IT osztálya által 
 ## Kapcsolódó útmutatók
 
 - [Hogyan adjon hozzá fejléceket Java e‑mailben az Aspose.Email segítségével](/email/java/customizing-email-headers/)
-- [Hogyan küldjön e‑mailt az Aspose.Email használatával Java‑ban&#58; Átfogó útmutató az SMTP kliens műveletekhez](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Hogyan küldjön e‑mailt az Aspose.Email használatával Java‑ban&#58; Átfogó útmutató az SMTP kliens műveletekhez
 - [Mail üzenet létrehozása és konfigurálása Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

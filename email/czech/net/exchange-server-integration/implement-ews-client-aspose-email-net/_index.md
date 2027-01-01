@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně spravovat e-mailové úlohy pomocí Aspose.Email pro .NET. Tato příručka popisuje nastavení klienta EWS, vytváření úloh Exchange a optimalizaci pracovních postupů."
 "title": "Jak implementovat a konfigurovat klienta EWS s Aspose.Email .NET pro integraci s Exchange Serverem"

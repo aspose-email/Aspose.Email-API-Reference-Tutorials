@@ -149,5 +149,5 @@ A: Use `mailMessage.getAttachments().add(new Attachment("filePath"))`. The libra
 ## Tutoriales relacionados
 
 - [Domina la personalización de encabezados de correo en Java con Aspose.Email: Guía completa](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP
 - [Aspose.Email para Java: Guía completa para crear y enviar correos vía SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

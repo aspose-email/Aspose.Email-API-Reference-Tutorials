@@ -179,4 +179,4 @@ A: Knihovna neklade žádné inherentní omezení velikosti; musíte respektovat
 
 - [Odeslat e‑mail v Javě – Vybrat správný SMTP server s Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Jak nastavit SMTP klienta s Aspose.Email pro Java: Krok za krokem průvodce](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Mistrovství v Aspose.Email Java: Nastavit vlastní e‑mailové hlavičky a odesílat e‑maily pomocí SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mistrovství v Aspose.Email Java: Nastavit vlastní e‑mailové hlavičky a odesílat e‑maily pomocí SMTP

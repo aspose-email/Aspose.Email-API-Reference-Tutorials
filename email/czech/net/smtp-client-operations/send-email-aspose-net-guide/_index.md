@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak programově odesílat e-maily pomocí Aspose.Email pro .NET. Tato příručka se zabývá vytvářením e-mailových zpráv, konfigurací SMTP klientů a efektivním zpracováním výjimek."
 "title": "Programové odesílání e-mailů v .NET pomocí Aspose.Email – Komplexní průvodce"

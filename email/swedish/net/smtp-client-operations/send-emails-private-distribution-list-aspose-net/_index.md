@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt skickar e-postmeddelanden direkt till privata distributionslistor med Aspose.Email för .NET, inklusive konfiguration och installation av säkra nätverksuppgifter."
 "title": "Hur man skickar e-postmeddelanden till privata distributionslistor med Aspose.Email för .NET (SMTP-klientoperationer)"

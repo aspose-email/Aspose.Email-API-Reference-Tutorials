@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Apprenez à optimiser la gestion des contacts sur Exchange Server avec Aspose.Email pour Java. Connectez, récupérez et supprimez vos contacts efficacement."
 "title": "Gérer les contacts Exchange Server avec Aspose.Email pour Java - Guide complet"

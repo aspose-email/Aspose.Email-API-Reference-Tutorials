@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mithilfe der Aspose.Email-Bibliothek in einer .NET-Umgebung eine sichere SSL-Verbindung zu Ihrem Exchange-Server herstellen und so eine sichere E-Mail-Kommunikation gewährleisten."
 "title": "So stellen Sie mit Aspose.Email für .NET eine sichere Verbindung zum Exchange Server her"

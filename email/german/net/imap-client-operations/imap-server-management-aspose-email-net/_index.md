@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Meistern Sie die programmgesteuerte E-Mail-Verwaltung mit Aspose.Email für .NET. Diese umfassende Anleitung behandelt das Verbinden, Auflisten und Speichern von Nachrichten von einem IMAP-Server."
 "title": "Vollständige Anleitung zur IMAP-Serververwaltung mit Aspose.Email für .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt uppdaterar Outlook PST-meddelanden i bulk med Aspose.Email för Java. Den här guiden behandlar uppdatering av ämnen, prioritetsnivåer och anpassade egenskaper."
 "title": "Massuppdatera PST-meddelanden med Aspose.Email för Java – en omfattande guide"

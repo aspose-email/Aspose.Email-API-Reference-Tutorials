@@ -352,5 +352,5 @@ C: Geçici lisans değerlendirme filigranını ve sınırlamaları kaldırır; �
 ## İlgili Öğreticiler
 
 - [IMAP Sunucusundan E-posta Çekme – Aspose.Email for Java ile Adım Adım Kılavuz](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Java’da IMAP İstemci Başlatma – Aspose.Email ile Kapsamlı Rehber](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Java’da IMAP İstemci Başlatma – Aspose.Email ile Kapsamlı Rehber
 - [IMAP E-postalarını Yedekleme – Aspose.Email for Java ile Adım Adım Kılavuz](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

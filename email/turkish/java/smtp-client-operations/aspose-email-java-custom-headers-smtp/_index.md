@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java ile özel e-posta başlıklarını nasıl ayarlayacağınızı ve SMTP kullanarak e-postaları nasıl göndereceğinizi öğrenin. E-posta işlevselliğinizi ve iletilebilirliğinizi geliştirin."
 "title": "Aspose.Email Java:da Ustalaşma Özel E-posta Başlıkları Ayarlama ve SMTP Kullanarak E-posta Gönderme"

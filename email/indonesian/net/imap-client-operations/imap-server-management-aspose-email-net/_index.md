@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Kuasai pengelolaan email secara terprogram menggunakan Aspose.Email untuk .NET. Panduan komprehensif ini mencakup cara menghubungkan, membuat daftar, dan menyimpan pesan dari server IMAP."
 "title": "Panduan Lengkap Manajemen Server IMAP dengan Aspose.Email untuk .NET"

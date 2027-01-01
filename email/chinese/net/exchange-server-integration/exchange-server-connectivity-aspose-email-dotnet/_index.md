@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 连接、列出文件夹以及管理 Microsoft Exchange Server 上的电子邮件。本指南包含分步说明、代码示例和最佳实践。"
 "title": "使用 Aspose.Email for .NET 连接 Exchange Server 的完整指南"

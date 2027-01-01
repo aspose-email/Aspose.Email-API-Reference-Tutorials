@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment automatiser efficacement les tâches de messagerie dans vos applications .NET grâce au client EWS Aspose.Email. Ce guide aborde la connexion à un serveur Exchange, l'envoi de tâches par programmation et l'optimisation des performances."
 "title": "Maîtrisez l'automatisation des tâches de messagerie dans .NET avec Aspose.Email EWS Client ; Guide étape par étape pour l'intégration d'Exchange Server"

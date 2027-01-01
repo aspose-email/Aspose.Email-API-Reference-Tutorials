@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 EML 파일을 효율적으로 로드하고 저장하는 방법을 알아보세요. 이 단계별 가이드에서는 설치, 구현 및 실제 사용 방법을 다룹니다."
 "title": "Aspose.Email for .NET을 이용한 EML 파일 로딩 및 저장 마스터하기 | 단계별 가이드"

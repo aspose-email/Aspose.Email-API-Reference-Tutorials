@@ -348,5 +348,5 @@ A: Uma licença temporária remove a marca d'água de avaliação e os limites; 
 ## Tutoriais Relacionados
 
 - [Buscar Emails de Servidor IMAP Usando Aspose.Email para Java: Um Guia Passo a Passo](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Domine a Inicialização do Cliente IMAP em Java com Aspose.Email: Um Guia Abrangente](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Domine a Inicialização do Cliente IMAP em Java com Aspose.Email: Um Guia Abrangente
 - [Como Fazer Backup de Emails IMAP com Aspose.Email para Java: Um Guia Passo a Passo](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

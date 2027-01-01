@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengintegrasikan Aspose.Email dengan server Microsoft Exchange untuk menghubungkan dan mencantumkan email secara efisien menggunakan .NET, meningkatkan kemampuan manajemen email aplikasi Anda."
 "title": "Cara Menghubungkan dan Mencantumkan Pesan dari Exchange Server Menggunakan Aspose.Email untuk .NET"

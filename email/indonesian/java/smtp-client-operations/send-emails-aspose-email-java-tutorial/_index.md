@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara mengirim email menggunakan Aspose.Email di Java dengan panduan lengkap ini. Temukan langkah-langkah penyiapan, penyambungan, dan integrasi untuk otomatisasi email yang efisien."
 "title": "Cara Mengirim Email Menggunakan Aspose.Email di Java; Panduan Lengkap untuk Operasi Klien SMTP"

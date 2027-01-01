@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan kezelheti hatékonyan az e-mail feladatokat az Aspose.Email for .NET használatával. Ez az útmutató az EWS kliens beállítását, az Exchange-feladatok létrehozását és a munkafolyamatok optimalizálását ismerteti."
 "title": "Az EWS kliens megvalósítása és konfigurálása az Aspose.Email .NET segítségével az Exchange Server integrációjához"

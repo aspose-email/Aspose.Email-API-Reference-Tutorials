@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně načítat počty e-mailů pomocí Aspose.Email pro .NET a protokolu POP3. Automatizujte pracovní postupy a zefektivnite správu e-mailů."
 "title": "Získání počtu e-mailů pomocí Aspose.Email .NET pomocí POP3 – Komplexní průvodce"

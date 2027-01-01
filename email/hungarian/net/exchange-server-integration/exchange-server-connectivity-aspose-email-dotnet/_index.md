@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan csatlakozhat, listázhat mappákat és kezelhet e-maileket Microsoft Exchange Serveren az Aspose.Email for .NET használatával. Ez az útmutató lépésről lépésre bemutatja az utasításokat, kódpéldákat és a legjobb gyakorlatokat."
 "title": "Exchange Server csatlakozás az Aspose.Email for .NET-tel – Teljes körű útmutató"

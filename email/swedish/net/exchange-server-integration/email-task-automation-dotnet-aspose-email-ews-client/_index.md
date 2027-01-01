@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du automatiserar e-postuppgifter effektivt i dina .NET-applikationer med hjälp av Aspose.Email EWS-klienten. Den här guiden beskriver hur du ansluter till en Exchange-server, skickar uppgifter programmatiskt och optimerar prestanda."
 "title": "Bemästra automatisering av e-postuppgifter i .NET med Aspose.Email EWS-klienten: En steg-för-steg-guide för Exchange Server-integration"

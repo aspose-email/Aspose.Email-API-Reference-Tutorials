@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerd meg, hogyan állíthatsz be egy Aspose.Email IMAP klienst C# nyelven fokozott biztonsággal. Ez az átfogó útmutató az inicializálást, a konfigurációt és a hibaelhárítást ismerteti."
 "title": "Az Aspose.Email IMAP kliens beállítása C#-ben: Teljes körű útmutató .NET fejlesztőknek"

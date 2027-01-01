@@ -276,6 +276,6 @@ A: 실제로 제한은 메모리와 수신 메일 서버 정책에 의해 결정
 
 ## 관련 튜토리얼
 
-- [Aspose.Email을 사용해 Java에서 이메일 보내기: SMTP 클라이언트 작업을 위한 종합 가이드](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email을 사용해 Java에서 이메일 보내기: SMTP 클라이언트 작업을 위한 종합 가이드
+- Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송
 - [Aspose.Email for Java를 사용해 이메일 메시지에서 첨부 파일 추출하기](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

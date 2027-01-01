@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ve POP3 protokolünü kullanarak e-posta sayımlarını nasıl verimli bir şekilde alacağınızı öğrenin. İş akışlarını otomatikleştirin ve e-posta yönetiminizi kolaylaştırın."
 "title": "POP3 Kullanarak Aspose.Email .NET ile E-posta Sayısını Alın - Kapsamlı Bir Kılavuz"

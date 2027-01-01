@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tích hợp Aspose.Email với máy chủ Microsoft Exchange để kết nối và liệt kê email hiệu quả bằng .NET, nâng cao khả năng quản lý email của ứng dụng."
 "title": "Cách kết nối và liệt kê tin nhắn từ máy chủ Exchange bằng Aspose.Email cho .NET"

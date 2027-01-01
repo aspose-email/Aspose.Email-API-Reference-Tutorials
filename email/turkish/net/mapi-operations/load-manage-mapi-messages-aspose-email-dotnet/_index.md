@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak MAPI mesajlarını nasıl yükleyeceğinizi ve yöneteceğinizi öğrenin. Bu kapsamlı kılavuz MAPI mesajlarını yüklemeyi, notlar oluşturmayı ve PST dosyalarını yönetmeyi kapsar."
 "title": "MAPI Mesajlarını Aspose.Email for .NET ile Yükleyin ve Yönetin Kapsamlı Bir Kılavuz"

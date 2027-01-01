@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Send Emails to Private Distribution Lists Using Aspose.Email for .NET (SMTP Client Operations)"
 description: "Learn how to efficiently send emails directly to private distribution lists using Aspose.Email for .NET, covering configuration and secure network credentials setup."
 date: "2025-05-30"

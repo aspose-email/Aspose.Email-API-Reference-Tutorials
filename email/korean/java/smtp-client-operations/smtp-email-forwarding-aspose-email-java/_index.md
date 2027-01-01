@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 SMTP 클라이언트를 구성하고 이메일을 효율적으로 전달하는 방법을 알아보세요. 엔터프라이즈 애플리케이션 개발자에게 적합합니다."
 "title": "Aspose.Email for Java를 사용한 SMTP 이메일 전달 종합 가이드"

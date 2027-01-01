@@ -287,4 +287,4 @@ Du har nu ett komplett, end‑to‑end‑exempel på hur du **create calendar fo
 
 - [Guide för att ansluta Exchange-kalender med Aspose.Email för Java | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange Möteshantering](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Hantera Exchange-mappbehörigheter med Aspose.Email för Java: En steg‑för‑steg‑guide](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Hantera Exchange-mappbehörigheter med Aspose.Email för Java: En steg‑för‑steg‑guide

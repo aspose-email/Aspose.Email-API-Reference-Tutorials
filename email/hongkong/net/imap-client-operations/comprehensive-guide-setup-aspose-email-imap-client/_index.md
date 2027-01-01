@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "學習如何使用 C# 設定 Aspose.Email IMAP 用戶端並增強其安全性。本指南內容全面，涵蓋初始化、設定和故障排除。"
 "title": "使用 C# 設定 Aspose.Email IMAP 用戶端－.NET 開發人員完整指南"

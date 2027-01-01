@@ -213,5 +213,5 @@ A: Usa le impostazioni SMTP fornite dal tuo provider di servizi email o dal dipa
 ## Tutorial correlati
 
 - [Come aggiungere intestazioni nelle email Java con Aspose.Email](/email/java/customizing-email-headers/)
-- [Come inviare email usando Aspose.Email in Java: Guida completa per le operazioni del client SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Come inviare email usando Aspose.Email in Java: Guida completa per le operazioni del client SMTP
 - [Creare e configurare un messaggio di posta Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

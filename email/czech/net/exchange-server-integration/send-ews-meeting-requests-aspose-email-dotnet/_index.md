@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak automatizovat žádosti o schůzky pomocí Aspose.Email pro .NET a EWS. Zjednodušte plánování, definujte vzorce opakování a optimalizujte výkon."
 "title": "Odesílání žádostí o schůzku EWS pomocí Aspose.Email .NET – kompletní průvodce integrací Exchange Serveru"

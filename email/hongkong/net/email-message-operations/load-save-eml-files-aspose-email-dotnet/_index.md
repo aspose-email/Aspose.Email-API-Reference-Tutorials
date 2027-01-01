@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 有效率地載入和儲存 EML 檔案。本逐步指南涵蓋安裝、實施和實際使用。"
 "title": "掌握使用 Aspose.Email for .NET 載入並儲存 EML 檔案 | 逐步指南"

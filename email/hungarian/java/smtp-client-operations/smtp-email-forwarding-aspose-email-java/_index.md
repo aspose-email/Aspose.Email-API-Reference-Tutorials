@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan konfigurálhatja az SMTP-klienseket az Aspose.Email for Java segítségével, és hogyan továbbíthatja hatékonyan az e-maileket. Ideális vállalati alkalmazások fejlesztői számára."
 "title": "SMTP e-mail továbbítás az Aspose.Email használatával Java-ban – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a automatizar eficientemente las tareas de correo electrónico en sus aplicaciones .NET con el cliente EWS Aspose.Email. Esta guía explica cómo conectarse a un servidor Exchange, enviar tareas mediante programación y optimizar el rendimiento."
 "title": "Domine la automatización de tareas de correo electrónico en .NET con el cliente EWS Aspose.Email: una guía paso a paso para la integración con Exchange Server"

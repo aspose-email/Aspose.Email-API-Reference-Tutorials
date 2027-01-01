@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für Java benutzerdefinierte E-Mail-Header festlegen und E-Mails per SMTP versenden. Verbessern Sie Ihre E-Mail-Funktionalität und Zustellbarkeit."
 "title": "Aspose.Email Java beherrschen: Benutzerdefinierte E-Mail-Header festlegen und E-Mails mit SMTP senden"

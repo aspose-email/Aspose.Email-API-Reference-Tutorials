@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して、PST ファイルで MAPI カレンダーの予定を作成および管理する方法を学びます。このガイドでは、セットアップ、実装、最適化のヒントを紹介します。"
 "title": "Aspose.Email for .NET を使用して MAPI カレンダーの予定を作成し、PST ファイルに追加する方法"

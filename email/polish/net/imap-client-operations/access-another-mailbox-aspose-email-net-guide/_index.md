@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zarządzać wieloma kontami e-mail za pomocą Aspose.Email .NET w aplikacjach .NET. Ten przewodnik obejmuje konfigurację, dostęp do skrzynek pocztowych i rozwiązywanie problemów."
 "title": "Uzyskaj dostęp do innej skrzynki pocztowej za pomocą Aspose.Email .NET: Kompleksowy przewodnik"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Maîtrisez la gestion programmatique des e-mails avec Aspose.Email pour .NET. Ce guide complet explique comment connecter, lister et enregistrer les messages depuis un serveur IMAP."
 "title": "Guide complet de gestion de serveur IMAP avec Aspose.Email pour .NET"

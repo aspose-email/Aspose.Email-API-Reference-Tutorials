@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailbeheer op een Exchange-server kunt automatiseren met Aspose.Email voor .NET. Deze handleiding behandelt initialisatie, het weergeven van berichten en het opslaan van e-mails in geheugenstromen."
 "title": "E-mailautomatisering onder de knie krijgen met Aspose.Email voor .NET's SMTP-clientbedieningshandleiding"

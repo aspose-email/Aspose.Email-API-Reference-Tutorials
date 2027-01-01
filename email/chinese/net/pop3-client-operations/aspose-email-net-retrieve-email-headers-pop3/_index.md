@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "掌握如何在 .NET 中使用 Aspose.Email 通过 POP3 协议检索邮件头。本指南为开发人员提供分步教程。"
 "title": "如何在.NET中使用Aspose.Email和POP3检索电子邮件标头——综合指南"

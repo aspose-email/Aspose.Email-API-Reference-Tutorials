@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a gerenciar múltiplas contas de e-mail com o Aspose.Email .NET em seus aplicativos .NET. Este guia aborda a configuração, o acesso a caixas de correio e a solução de problemas."
 "title": "Acesse outra caixa de correio usando Aspose.Email .NET - Um guia completo"

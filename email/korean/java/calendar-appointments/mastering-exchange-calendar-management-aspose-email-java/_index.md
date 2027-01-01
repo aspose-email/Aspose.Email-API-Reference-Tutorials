@@ -286,4 +286,4 @@ A: 제한은 Aspose.Email이 아니라 Exchange 서버 구성에 의해 결정�
 
 - [Exchange 캘린더를 Aspose.Email for Java와 연결하는 가이드 | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange 약속 관리](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Aspose.Email for Java로 Exchange 폴더 권한 관리: 단계별 가이드](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Aspose.Email for Java로 Exchange 폴더 권한 관리: 단계별 가이드

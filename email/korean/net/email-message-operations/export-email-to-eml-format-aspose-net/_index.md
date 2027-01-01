@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET을 사용하여 이메일을 EML 형식으로 효율적으로 내보내는 방법을 알아보세요. 이 단계별 가이드에서는 설정, 구현 및 모범 사례를 다룹니다."
 "title": "Aspose.Email for .NET을 사용하여 이메일을 EML 형식으로 내보내기 - 단계별 가이드"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak se bezpečně připojit k serveru POP3, přihlásit se pomocí SSL/TLS a načíst funkce serveru pomocí Aspose.Email pro .NET. Ideální pro správu e-mailů v aplikacích C#."
 "title": "Jak se připojit a načíst funkce POP3 serveru pomocí Aspose.Email pro .NET v C#"

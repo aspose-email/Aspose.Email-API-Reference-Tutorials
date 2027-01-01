@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET 및 EWS를 사용하여 회의 요청을 자동화하는 방법을 알아보세요. 일정을 간소화하고, 반복 패턴을 정의하고, 성과를 최적화하세요."
 "title": "Aspose.Email .NET을 사용하여 EWS 모임 요청 보내기 - Exchange Server 통합을 위한 완벽한 가이드"

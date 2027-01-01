@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "تعلّم كيفية تبسيط إدارة جهات اتصال خادم Exchange باستخدام Aspose.Email لـ Java. اتّصل بجهات الاتصال واستردّها واحذفها بكفاءة."
 "title": "إدارة جهات اتصال Exchange Server باستخدام Aspose.Email لـ Java - دليل كامل"

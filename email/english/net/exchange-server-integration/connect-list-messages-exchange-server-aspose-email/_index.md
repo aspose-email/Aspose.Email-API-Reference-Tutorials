@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Connect and List Messages from an Exchange Server Using Aspose.Email for .NET"
 description: "Learn how to integrate Aspose.Email with Microsoft Exchange servers to efficiently connect and list emails using .NET, enhancing your application's email management capabilities."
 date: "2025-05-30"

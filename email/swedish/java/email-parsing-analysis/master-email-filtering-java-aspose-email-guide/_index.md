@@ -350,5 +350,5 @@ A: En tillfällig licens tar bort utvärderingsvattenstämpeln och begränsninga
 ## Relaterade handledningar
 
 - [Hämta e‑post från IMAP‑server med Aspose.Email för Java: En steg‑för‑steg‑guide](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Behärska IMAP‑klientinitialisering i Java med Aspose.Email: En omfattande guide](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Behärska IMAP‑klientinitialisering i Java med Aspose.Email: En omfattande guide
 - [Hur man säkerhetskopierar IMAP‑e‑post med Aspose.Email för Java: En steg‑för‑steg‑guide](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

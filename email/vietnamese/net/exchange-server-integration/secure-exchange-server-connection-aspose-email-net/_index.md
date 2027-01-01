@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách thiết lập kết nối SSL an toàn tới máy chủ Exchange của bạn bằng thư viện Aspose.Email trong môi trường .NET, đảm bảo liên lạc qua email an toàn."
 "title": "Cách kết nối an toàn đến Exchange Server bằng Aspose.Email cho .NET"

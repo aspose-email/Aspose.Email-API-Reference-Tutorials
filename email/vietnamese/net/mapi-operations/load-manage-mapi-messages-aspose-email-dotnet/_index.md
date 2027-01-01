@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tải và quản lý tin nhắn MAPI bằng Aspose.Email cho .NET. Hướng dẫn toàn diện này bao gồm cách tải tin nhắn MAPI, tạo ghi chú và quản lý tệp PST."
 "title": "Tải và quản lý tin nhắn MAPI với Aspose.Email cho .NET: Hướng dẫn toàn diện"

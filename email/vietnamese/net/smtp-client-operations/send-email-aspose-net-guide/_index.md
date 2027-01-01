@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email theo chương trình với Aspose.Email cho .NET. Hướng dẫn này bao gồm cách tạo tin nhắn email, cấu hình máy khách SMTP và xử lý ngoại lệ hiệu quả."
 "title": "Gửi Email theo Chương trình trong .NET bằng Aspose.Email: Hướng dẫn Toàn diện"

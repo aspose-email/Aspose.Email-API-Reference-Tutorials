@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak vytvářet a spravovat schůzky v kalendáři MAPI v souborech PST pomocí Aspose.Email pro .NET. Tato příručka obsahuje tipy pro nastavení, implementaci a optimalizaci."
 "title": "Jak vytvořit schůzky v kalendáři MAPI a přidat je do souborů PST pomocí Aspose.Email pro .NET"

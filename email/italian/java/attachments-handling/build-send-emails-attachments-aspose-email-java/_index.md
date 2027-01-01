@@ -277,6 +277,6 @@ Adesso hai un flusso di lavoro completo e pronto per la produzione per **send HT
 
 ## Tutorial Correlati
 
-- [Come Inviare Email Usando Aspose.Email in Java: Guida Completa per Operazioni del Client SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Padroneggiare Aspose.Email Java: Impostare Header Email Personalizzati e Inviare Email Usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Come Inviare Email Usando Aspose.Email in Java: Guida Completa per Operazioni del Client SMTP
+- Padroneggiare Aspose.Email Java: Impostare Header Email Personalizzati e Inviare Email Usando SMTP
 - [Come Estrarre Allegati Email da Messaggi Email Usando Aspose.Email per Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

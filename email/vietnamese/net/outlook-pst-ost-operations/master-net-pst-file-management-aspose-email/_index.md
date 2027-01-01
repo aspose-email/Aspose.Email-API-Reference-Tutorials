@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo, quản lý và tìm kiếm tệp PST hiệu quả bằng Aspose.Email cho .NET. Tự động hóa quy trình làm việc email của bạn một cách liền mạch."
 "title": "Làm chủ quản lý tệp .NET PST với Aspose.Email: Hướng dẫn toàn diện"

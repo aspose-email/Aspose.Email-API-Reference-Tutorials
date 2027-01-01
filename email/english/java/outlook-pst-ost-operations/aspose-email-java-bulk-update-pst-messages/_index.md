@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Bulk Update PST Messages with Aspose.Email for Java: A Comprehensive Guide"
 description: "Learn how to efficiently bulk update Outlook PST messages using Aspose.Email for Java. This guide covers updating subjects, importance levels, and custom properties."
 date: "2025-05-29"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du skapar och hanterar MAPI-kalendermöten i PST-filer med Aspose.Email för .NET. Den här guiden behandlar tips för installation, implementering och optimering."
 "title": "Hur man skapar MAPI-kalendermöten och lägger till dem i PST-filer med Aspose.Email för .NET"

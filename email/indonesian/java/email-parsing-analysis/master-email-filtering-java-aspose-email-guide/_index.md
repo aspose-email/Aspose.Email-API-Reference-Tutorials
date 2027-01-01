@@ -348,5 +348,5 @@ A: Lisensi sementara menghapus watermark evaluasi dan batasan; lisensi penuh dip
 ## Tutorial Terkait
 
 - [Ambil Email dari Server IMAP Menggunakan Aspose.Email untuk Java: Panduan Langkah demi Langkah](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Menguasai Inisialisasi Klien IMAP di Java dengan Aspose.Email: Panduan Komprehensif](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Menguasai Inisialisasi Klien IMAP di Java dengan Aspose.Email: Panduan Komprehensif
 - [Cara Membackup Email IMAP dengan Aspose.Email untuk Java: Panduan Langkah demi Langkah](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

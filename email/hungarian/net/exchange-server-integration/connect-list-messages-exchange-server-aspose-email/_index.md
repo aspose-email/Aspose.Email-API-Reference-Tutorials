@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan integrálhatja az Aspose.Emailt a Microsoft Exchange szerverekkel, hogy hatékonyan kapcsolódhasson és listázhassa az e-maileket a .NET használatával, ezáltal javítva alkalmazása e-mail-kezelési képességeit."
 "title": "Exchange szerverről érkező üzenetek csatlakoztatása és listázása az Aspose.Email for .NET használatával"

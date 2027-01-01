@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment intégrer Aspose.Email aux serveurs Microsoft Exchange pour connecter et répertorier efficacement les e-mails à l'aide de .NET, améliorant ainsi les capacités de gestion des e-mails de votre application."
 "title": "Comment se connecter et répertorier les messages d'un serveur Exchange à l'aide d'Aspose.Email pour .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 高效地将电子邮件导出为 EML 格式。本分步指南涵盖设置、实施和最佳实践。"
 "title": "使用 Aspose.Email for .NET 将电子邮件导出为 EML 格式 — 分步指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak Microsoft Exchange Sunucularında kullanıcı yapılandırmalarını nasıl bağlayıp güncelleyeceğinizi öğrenin ve uygulamanızın e-posta yönetimi yeteneklerini geliştirin."
 "title": "Aspose.Email for .NET Kullanarak Exchange Server Yapılandırmasına Nasıl Bağlanılır ve Güncellenir? Kapsamlı Bir Kılavuz"

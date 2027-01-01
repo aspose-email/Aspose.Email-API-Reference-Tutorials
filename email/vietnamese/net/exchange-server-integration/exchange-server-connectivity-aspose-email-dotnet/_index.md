@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối, liệt kê thư mục và quản lý email trên Microsoft Exchange Server bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm hướng dẫn từng bước, ví dụ về mã và các biện pháp thực hành tốt nhất."
 "title": "Kết nối máy chủ Exchange với Aspose.Email cho .NET: Hướng dẫn đầy đủ"

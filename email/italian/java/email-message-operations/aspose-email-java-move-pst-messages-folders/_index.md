@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Scopri come spostare cartelle e messaggi pst utilizzando Aspose.Email
   per Java – una guida passo‑passo su come spostare pst in modo efficiente.

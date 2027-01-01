@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "تعرّف على كيفية إدارة أذونات المجلدات على خادم Microsoft Exchange Server باستخدام Aspose.Email لـ Java. يغطي هذا الدليل خطوة بخطوة عملية الإعداد، وقائمة المجلدات، وإدارة الأذونات."
 "title": "إدارة أذونات مجلد Exchange باستخدام Aspose.Email لـ Java - دليل خطوة بخطوة"

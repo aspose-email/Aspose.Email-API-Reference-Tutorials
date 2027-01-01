@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak v prostředí .NET navázat zabezpečené SSL připojení k serveru Exchange pomocí knihovny Aspose.Email a zajistit tak bezpečnou e-mailovou komunikaci."
 "title": "Jak se bezpečně připojit k Exchange Serveru pomocí Aspose.Email pro .NET"

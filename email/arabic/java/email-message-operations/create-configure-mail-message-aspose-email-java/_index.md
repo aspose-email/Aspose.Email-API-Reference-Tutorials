@@ -231,4 +231,4 @@ try {
 
 - [تكوين خادم SMTP Java باستخدام Aspose.Email لـ Java](/email/java/configuring-smtp-servers/)
 - [كيفية تكوين خوادم SMTP متعددة باستخدام Aspose.Email لـ Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل باستخدام SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل باستخدام SMTP

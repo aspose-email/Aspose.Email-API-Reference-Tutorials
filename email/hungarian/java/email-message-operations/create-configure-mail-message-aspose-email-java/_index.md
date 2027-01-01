@@ -234,4 +234,4 @@ A: Látogassa meg a [Aspose fórumot](https://forum.aspose.com/c/email/10) a kö
 
 - [SMTP szerver konfigurálása Java-ban az Aspose.Email for Java segítségével](/email/java/configuring-smtp-servers/)
 - [Több SMTP szerver konfigurálása az Aspose.Email for Java segítségével](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Az Aspose.Email Java elsajátítása: egyéni e‑mail fejlécek beállítása és e‑mail küldése SMTP‑vel](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Az Aspose.Email Java elsajátítása: egyéni e‑mail fejlécek beállítása és e‑mail küldése SMTP‑vel

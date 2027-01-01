@@ -286,4 +286,4 @@ A: ขีดจำกัดขึ้นอยู่กับการตั้�
 
 - [คู่มือการเชื่อมต่อปฏิทิน Exchange ด้วย Aspose.Email for Java | การรวม Exchange Server](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [การจัดการนัดหมาย Exchange ด้วย Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [จัดการสิทธิ์โฟลเดอร์ Exchange ด้วย Aspose.Email for Java: คู่มือขั้นตอนต่อขั้นตอน](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- จัดการสิทธิ์โฟลเดอร์ Exchange ด้วย Aspose.Email for Java: คู่มือขั้นตอนต่อขั้นตอน

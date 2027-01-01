@@ -279,6 +279,6 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **send HTML email jav
 
 ## Relaterade handledningar
 
-- [Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Mästra Aspose.Email Java: Ställ in anpassade e‑posthuvuden och skicka e‑post med SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer
+- Mästra Aspose.Email Java: Ställ in anpassade e‑posthuvuden och skicka e‑post med SMTP
 - [Hur man extraherar e‑postbilagor från e‑postmeddelanden med Aspose.Email för Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

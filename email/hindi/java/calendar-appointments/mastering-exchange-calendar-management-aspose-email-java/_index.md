@@ -288,4 +288,4 @@ A: सीमाएँ एक्सचेंज सर्वर कॉन्फ�
 
 - [Aspose.Email for Java के साथ एक्सचेंज कैलेंडर कनेक्ट करने के लिए गाइड | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java एक्सचेंज अपॉइंटमेंट मैनेजमेंट](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Aspose.Email for Java के साथ एक्सचेंज फ़ोल्डर अनुमतियों का प्रबंधन: चरण‑दर‑चरण गाइड](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Aspose.Email for Java के साथ एक्सचेंज फ़ोल्डर अनुमतियों का प्रबंधन: चरण‑दर‑चरण गाइड

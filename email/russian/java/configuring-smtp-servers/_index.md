@@ -176,4 +176,4 @@ Aspose.Email предоставляет пошаговые руководств�
 
 - [Отправка Email Java — Выбор правильного SMTP‑сервера с Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Как настроить SMTP‑клиент с Aspose.Email for Java: пошаговое руководство](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Освоение Aspose.Email Java: настройка пользовательских заголовков email и отправка писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Освоение Aspose.Email Java: настройка пользовательских заголовков email и отправка писем через SMTP

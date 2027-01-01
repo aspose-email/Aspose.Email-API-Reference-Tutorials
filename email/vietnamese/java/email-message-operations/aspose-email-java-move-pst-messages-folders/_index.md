@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Tìm hiểu cách di chuyển thư mục và tin nhắn pst bằng Aspose.Email cho
   Java – một hướng dẫn step‑by‑step về cách di chuyển pst một cách hiệu quả.

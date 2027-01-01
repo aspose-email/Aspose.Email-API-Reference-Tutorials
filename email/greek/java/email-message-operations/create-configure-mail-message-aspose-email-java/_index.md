@@ -233,4 +233,4 @@ try {
 
 - [Διαμόρφωση διακομιστή SMTP Java με Aspose.Email για Java](/email/java/configuring-smtp-servers/)
 - [Πώς να διαμορφώσετε πολλαπλούς διακομιστές SMTP με Aspose.Email για Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Κατακτώντας το Aspose.Email Java: Ορισμός προσαρμοσμένων κεφαλίδων email και αποστολή email μέσω SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Κατακτώντας το Aspose.Email Java: Ορισμός προσαρμοσμένων κεφαλίδων email και αποστολή email μέσω SMTP

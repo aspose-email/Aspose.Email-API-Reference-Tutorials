@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Domine a recuperação de cabeçalhos de e-mail com o Aspose.Email usando o protocolo POP3 em .NET. Este guia oferece um tutorial passo a passo para desenvolvedores."
 "title": "Como recuperar cabeçalhos de e-mail usando Aspose.Email e POP3 no .NET - Um guia completo"

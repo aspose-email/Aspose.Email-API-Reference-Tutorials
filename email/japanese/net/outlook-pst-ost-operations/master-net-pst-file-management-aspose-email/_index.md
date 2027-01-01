@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して PST ファイルを効率的に作成、管理、検索する方法を学びましょう。メールワークフローをシームレスに自動化します。"
 "title": "Aspose.Email で .NET PST ファイル管理をマスターする包括的なガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tìm hiểu cách khởi tạo và cấu hình hiệu quả máy khách IMAP bằng Aspose.Email cho Java. Khám phá các kỹ thuật phân trang để xử lý email tối ưu."
 "title": "Khởi tạo máy khách IMAP thành thạo trong Java với Aspose.Email: Hướng dẫn toàn diện"

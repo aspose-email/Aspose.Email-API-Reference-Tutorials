@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối an toàn với máy chủ POP3, đăng nhập bằng SSL/TLS và truy xuất khả năng của máy chủ bằng Aspose.Email cho .NET. Lý tưởng để quản lý email trong các ứng dụng C#."
 "title": "Cách kết nối và truy xuất khả năng của máy chủ POP3 bằng Aspose.Email cho .NET trong C#"

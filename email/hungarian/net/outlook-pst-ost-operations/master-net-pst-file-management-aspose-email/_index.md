@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan hozhat létre, kezelhet és kereshet hatékonyan PST fájlokat az Aspose.Email for .NET segítségével. Automatizálja e-mail munkafolyamatait zökkenőmentesen."
 "title": ".NET PST fájlkezelés mesterfokon az Aspose.Email segítségével – Átfogó útmutató"

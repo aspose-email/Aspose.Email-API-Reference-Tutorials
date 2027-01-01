@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u distributielijsten in Outlook PST-bestanden efficiënt kunt lezen en beheren met Aspose.Email voor .NET met deze gedetailleerde handleiding. Verbeter vandaag nog uw vaardigheden op het gebied van e-mailautomatisering."
 "title": "Outlook-distributielijsten lezen met Aspose.Email voor .NET: een complete handleiding"

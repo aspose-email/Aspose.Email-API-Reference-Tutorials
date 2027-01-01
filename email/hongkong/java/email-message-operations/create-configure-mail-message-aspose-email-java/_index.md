@@ -231,4 +231,4 @@ A: 前往 [Aspose forum](https://forum.aspose.com/c/email/10) 取得社群專家
 
 - [使用 Aspose.Email for Java 設定 Java SMTP 伺服器](/email/java/configuring-smtp-servers/)
 - [如何使用 Aspose.Email for Java 設定多個 SMTP 伺服器](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [精通 Aspose.Email Java：設定自訂電子郵件標頭並使用 SMTP 發送郵件](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- 精通 Aspose.Email Java：設定自訂電子郵件標頭並使用 SMTP 發送郵件

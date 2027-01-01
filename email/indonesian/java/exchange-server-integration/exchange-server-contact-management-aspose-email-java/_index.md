@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara menyederhanakan manajemen kontak di server Exchange menggunakan Aspose.Email untuk Java. Hubungkan, ambil, dan hapus kontak secara efisien."
 "title": "Mengelola Kontak Exchange Server dengan Aspose.Email untuk Java; Panduan Lengkap"

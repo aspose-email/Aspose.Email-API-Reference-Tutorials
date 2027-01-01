@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan kezelheti hatékonyan az e-mail adatokat az Aspose.Email for .NET segítségével PST fájlok betöltésével és MAPI tulajdonságok testreszabásával. Fejlessze .NET alkalmazásait még ma!"
 "title": "Mester szintű e-mail-kezelés— PST-fájlok betöltése és MAPI-tulajdonságok testreszabása az Aspose.Email .NET segítségével"

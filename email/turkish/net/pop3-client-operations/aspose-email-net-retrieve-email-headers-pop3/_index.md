@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": ".NET'te POP3 protokolünü kullanarak Aspose.Email ile e-posta başlıklarını alma konusunda ustalaşın. Bu kılavuz geliştiriciler için adım adım bir eğitim sağlar."
 "title": ".NET'te Aspose.Email ve POP3 Kullanarak E-posta Başlıklarını Nasıl Alırsınız? Kapsamlı Bir Kılavuz"

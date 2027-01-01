@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se zefektivnit správu kontaktů na Exchange serveru pomocí Aspose.Email pro Javu. Efektivně se připojujte, načítávejte a mazejte kontakty."
 "title": "Správa kontaktů Exchange Serveru pomocí Aspose.Email pro Javu – kompletní průvodce"

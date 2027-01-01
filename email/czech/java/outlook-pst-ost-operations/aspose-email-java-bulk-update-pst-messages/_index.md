@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně hromadně aktualizovat PST zprávy aplikace Outlook pomocí nástroje Aspose.Email pro Javu. Tato příručka se zabývá aktualizací předmětů, úrovní důležitosti a vlastních vlastností."
 "title": "Hromadná aktualizace PST zpráv pomocí Aspose.Email pro Javu – Komplexní průvodce"

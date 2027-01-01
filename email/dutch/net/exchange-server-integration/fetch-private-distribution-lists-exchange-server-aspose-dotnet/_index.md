@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt privédistributielijsten en hun leden kunt ophalen van een Exchange-server met Aspose.Email voor .NET. Stroomlijn e-mailbeheer in uw applicaties met deze stapsgewijze handleiding."
 "title": "Hoe u privédistributielijsten van Exchange Server kunt ophalen met Aspose.Email voor .NET: een uitgebreide handleiding"

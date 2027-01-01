@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Email for .NET-et tagoknak az Exchange terjesztési listákhoz való hozzáadásához, miközben a meglévő kapcsolatokat privátként kezeli. Egyszerűsítse e-mail-kezelését könnyedén."
 "title": "Tagok hatékony hozzáadása az Exchange terjesztési listáihoz az Aspose.Email .NET használatával"

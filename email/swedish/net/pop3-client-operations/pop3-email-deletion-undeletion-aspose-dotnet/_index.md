@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du hanterar borttagning och återställning av e-postmeddelanden via POP3 med Aspose.Email för .NET. Den här guiden beskriver hur du effektivt ansluter, tar bort och återställer e-postmeddelanden."
 "title": "Hur man tar bort och ångrar borttagning av POP3-e-postmeddelanden med Aspose.Email för .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tanuld meg, hogyan küldhetsz e-maileket SMTP használatával Java nyelven az Aspose.Email segítségével. Ez az útmutató a beállítást, a konfigurációt és a biztonságos e-mailek küldését ismerteti."
 "title": "Hogyan küldjünk e-maileket SMTP-n keresztül Java-ban az Aspose.Email használatával – Teljes körű útmutató"

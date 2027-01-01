@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naucz się łączyć z serwerem IMAP i filtrować wiadomości e-mail za pomocą wyszukiwania uwzględniającego wielkość liter przy użyciu Aspose.Email dla .NET. Udoskonal swoje umiejętności zarządzania pocztą e-mail dzięki temu przewodnikowi krok po kroku."
 "title": "Master Email Management – łączenie i filtrowanie wiadomości e-mail IMAP przy użyciu Aspose.Email dla .NET"

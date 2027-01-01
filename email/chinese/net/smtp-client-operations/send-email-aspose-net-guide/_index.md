@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "学习如何使用 Aspose.Email for .NET 以编程方式发送电子邮件。本指南涵盖创建电子邮件消息、配置 SMTP 客户端以及有效处理异常。"
 "title": "使用 Aspose.Email 在 .NET 中以编程方式发送电子邮件——综合指南"

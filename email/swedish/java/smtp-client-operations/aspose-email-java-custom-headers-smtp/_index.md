@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du ställer in anpassade e-postrubriker och skickar e-postmeddelanden med SMTP med Aspose.Email för Java. Förbättra din e-postfunktionalitet och leveransbarhet."
 "title": "Mastering Aspose.Email Java: Ställ in anpassade e-postrubriker och skicka e-postmeddelanden med SMTP"

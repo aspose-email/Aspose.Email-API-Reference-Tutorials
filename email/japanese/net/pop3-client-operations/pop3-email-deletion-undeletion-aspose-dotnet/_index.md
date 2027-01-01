@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使って POP3 メールの削除と復元を管理する方法を学びましょう。このガイドでは、メールの接続、削除、復元を効率的に行う方法について説明します。"
 "title": "Aspose.Email for .NET を使用して POP3 メールを削除および削除取り消しする方法"

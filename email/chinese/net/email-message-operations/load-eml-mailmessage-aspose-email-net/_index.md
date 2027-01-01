@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email for .NET 将 EML 文件高效地加载到 MailMessage 对象中。本指南涵盖设置、实现和实际应用。"
 "title": "使用 Aspose.Email for .NET 将 EML 加载到 MailMessage 中 — 分步指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email'i Microsoft Exchange sunucularına nasıl entegre edeceğinizi öğrenin; böylece .NET kullanarak e-postaları verimli bir şekilde bağlayıp listeleyebilir ve uygulamanızın e-posta yönetimi yeteneklerini geliştirebilirsiniz."
 "title": "Aspose.Email for .NET Kullanarak Bir Exchange Sunucusundan İletileri Nasıl Bağlayabilir ve Listeleyebilirsiniz"

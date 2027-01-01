@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně vytvářet, spravovat a vyhledávat soubory PST pomocí Aspose.Email pro .NET. Bezproblémově automatizujte své e-mailové pracovní postupy."
 "title": "Zvládněte správu souborů .NET PST pomocí Aspose.Email – komplexní průvodce"

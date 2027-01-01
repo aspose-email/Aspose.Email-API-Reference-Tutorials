@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt laddar och sparar EML-filer med Aspose.Email för .NET. Den här steg-för-steg-guiden täcker installation, implementering och praktisk användning."
 "title": "Master Ladda och spara EML-filer med Aspose.Email för .NET | Steg-för-steg-guide"

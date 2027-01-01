@@ -210,5 +210,5 @@ A: 이메일 서비스 제공업체 또는 조직의 IT 부서에서 제공하�
 ## 관련 튜토리얼
 
 - [Aspose.Email을 사용한 Java 이메일에 헤더 추가 방법](/email/java/customizing-email-headers/)
-- [Aspose.Email을 사용한 Java 이메일 전송 방법&#58; SMTP 클라이언트 작업을 위한 포괄적인 가이드](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Aspose.Email을 사용한 Java 이메일 전송 방법&#58; SMTP 클라이언트 작업을 위한 포괄적인 가이드
 - [Aspose Email Java로 메일 메시지 생성 및 구성](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

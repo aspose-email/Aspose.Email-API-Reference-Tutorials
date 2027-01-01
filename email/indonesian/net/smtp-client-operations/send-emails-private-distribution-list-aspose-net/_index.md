@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email secara efisien langsung ke daftar distribusi pribadi menggunakan Aspose.Email untuk .NET, yang mencakup konfigurasi dan pengaturan kredensial jaringan yang aman."
 "title": "Cara Mengirim Email ke Daftar Distribusi Pribadi Menggunakan Aspose.Email untuk .NET (Operasi Klien SMTP)"

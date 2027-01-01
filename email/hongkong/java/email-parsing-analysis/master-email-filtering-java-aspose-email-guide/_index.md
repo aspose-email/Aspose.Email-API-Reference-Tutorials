@@ -346,5 +346,5 @@ A: 臨時授權可移除評估水印與限制；正式授權則是生產部署�
 ## 相關教學
 
 - [使用 Aspose.Email for Java 從 IMAP 伺服器擷取電子郵件：逐步指南](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [精通使用 Aspose.Email 在 Java 中初始化 IMAP 客戶端：完整指南](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- 精通使用 Aspose.Email 在 Java 中初始化 IMAP 客戶端：完整指南
 - [如何使用 Aspose.Email for Java 備份 IMAP 電子郵件：逐步指南](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

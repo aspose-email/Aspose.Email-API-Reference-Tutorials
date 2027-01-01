@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Leer hoe u een IMAP-client efficiënt initialiseert en configureert met Aspose.Email voor Java. Ontdek pagineringstechnieken voor optimale e-mailverwerking."
 "title": "Leer IMAP-clientinitialisatie in Java met Aspose.Email: een uitgebreide handleiding"

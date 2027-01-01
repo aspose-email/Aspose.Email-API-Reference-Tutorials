@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak integrovat Aspose.Email se servery Microsoft Exchange pro efektivní propojení a zobrazení e-mailů pomocí .NET a rozšíření možností správy e-mailů ve vaší aplikaci."
 "title": "Jak se připojit a zobrazit zprávy ze serveru Exchange pomocí Aspose.Email pro .NET"

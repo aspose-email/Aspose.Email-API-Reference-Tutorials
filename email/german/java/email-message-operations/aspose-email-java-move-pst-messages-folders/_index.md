@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Erfahren Sie, wie Sie PST-Ordner und -Nachrichten mit Aspose.Email für
   Java verschieben – eine Schritt‑für‑Schritt‑Anleitung zum effizienten Verschieben

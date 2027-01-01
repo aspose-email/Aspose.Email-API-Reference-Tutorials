@@ -305,4 +305,4 @@ A: 制限は Exchange サーバーの設定によるもので、Aspose.Email で
 
 - [Aspose.Email for Java を使用した Exchange カレンダー接続ガイド | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange 予約管理](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Aspose.Email for Java で Exchange フォルダー権限を管理する: ステップバイステップガイド](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Aspose.Email for Java で Exchange フォルダー権限を管理する: ステップバイステップガイド

@@ -151,4 +151,4 @@ A: Java 8 o successiva; la libreria è pienamente compatibile con Java 11, 1
 ## Tutorial correlati
 - [Connettiti a Exchange Server usando Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Accedi alle cassette postali Exchange in Java usando Aspose.Email: Guida completa](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
-- [Esegui il backup delle cartelle Exchange facilmente con Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/backup-exchange-folds-aspose-email-java/)
+- Esegui il backup delle cartelle Exchange facilmente con Aspose.Email per Java: Guida completa

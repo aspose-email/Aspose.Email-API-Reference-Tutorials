@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 효율적으로 이메일을 개인 배포 목록에 직접 보내는 방법을 알아보세요. 구성 및 보안 네트워크 자격 증명 설정에 대해서도 설명합니다."
 "title": "Aspose.Email for .NET(SMTP 클라이언트 작업)을 사용하여 개인 배포 목록에 이메일을 보내는 방법"

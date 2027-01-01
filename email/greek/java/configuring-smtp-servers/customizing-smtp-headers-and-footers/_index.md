@@ -212,5 +212,5 @@ A: Χρησιμοποιήστε τις ρυθμίσεις SMTP που παρέχ
 ## Σχετικά Μαθήματα
 
 - [Πώς να προσθέσετε κεφαλίδες σε email Java με Aspose.Email](/email/java/customizing-email-headers/)
-- [Πώς να στέλνετε email χρησιμοποιώντας Aspose.Email σε Java: Ένας ολοκληρωμένος οδηγός για λειτουργίες πελάτη SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Πώς να στέλνετε email χρησιμοποιώντας Aspose.Email σε Java: Ένας ολοκληρωμένος οδηγός για λειτουργίες πελάτη SMTP
 - [Δημιουργία και διαμόρφωση μηνύματος email Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

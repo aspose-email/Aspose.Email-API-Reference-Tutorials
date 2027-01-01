@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "この包括的なガイドでは、JavaでAspose.Emailを使用してメールを送信する方法を学習できます。効率的なメール自動化のための設定、接続、統合手順を解説します。"
 "title": "JavaでAspose.Emailを使用してメールを送信する方法 - SMTPクライアント操作の包括的なガイド"

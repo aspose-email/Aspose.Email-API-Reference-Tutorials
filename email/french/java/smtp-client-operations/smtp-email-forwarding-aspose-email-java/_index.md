@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Apprenez à configurer des clients SMTP avec Aspose.Email pour Java et à transférer efficacement vos e-mails. Idéal pour les développeurs d'applications d'entreprise."
 "title": "Transfert d'e-mails SMTP avec Aspose.Email pour Java: un guide complet"

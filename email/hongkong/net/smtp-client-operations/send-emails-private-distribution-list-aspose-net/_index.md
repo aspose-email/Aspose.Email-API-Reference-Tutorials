@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 有效率地將電子郵件直接傳送到私人分發列表，包括設定和安全網路憑證設定。"
 "title": "如何使用 Aspose.Email for .NET 將電子郵件傳送至私人通訊群組清單（SMTP 用戶端操作）"

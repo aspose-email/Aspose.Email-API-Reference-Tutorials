@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan csatlakozhat és frissítheti a felhasználói konfigurációkat Microsoft Exchange szervereken az Aspose.Email for .NET használatával, ezáltal bővítve alkalmazása e-mail-kezelési képességeit."
 "title": "Az Exchange Server konfigurációjának frissítése és csatlakoztatása az Aspose.Email for .NET használatával – Átfogó útmutató"

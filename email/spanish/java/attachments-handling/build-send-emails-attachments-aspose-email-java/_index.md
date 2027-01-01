@@ -275,6 +275,6 @@ Ahora tienes un flujo de trabajo completo y listo para producción para **send H
 
 ## Tutoriales relacionados
 
-- [Cómo enviar correos electrónicos usando Aspose.Email en Java: Guía completa para operaciones de cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Cómo enviar correos electrónicos usando Aspose.Email en Java: Guía completa para operaciones de cliente SMTP
+- Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP
 - [Cómo extraer adjuntos de correos electrónicos usando Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": ".NET 애플리케이션에서 Aspose.Email .NET을 사용하여 여러 이메일 계정을 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 사서함 접근 및 문제 해결 방법을 다룹니다."
 "title": "Aspose.Email .NET을 사용하여 다른 사서함에 액세스하기 - 포괄적인 가이드"

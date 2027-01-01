@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment récupérer efficacement le nombre d'e-mails avec Aspose.Email pour .NET et le protocole POP3. Automatisez vos flux de travail et optimisez la gestion de vos e-mails."
 "title": "Récupérer le nombre d'e-mails avec Aspose.Email .NET à l'aide de POP3 - Un guide complet"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a automatizar tarefas de e-mail com eficiência em seus aplicativos .NET usando o cliente EWS Aspose.Email. Este guia aborda a conexão a um servidor Exchange, o envio de tarefas programaticamente e a otimização do desempenho."
 "title": "Domine a automação de tarefas de e-mail no .NET com o cliente Aspose.Email EWS - Um guia passo a passo para integração com o Exchange Server"

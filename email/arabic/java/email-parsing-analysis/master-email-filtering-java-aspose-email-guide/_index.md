@@ -346,5 +346,5 @@ queryBuilder.hasNoFlags(ImapMessageFlags.keyword("custom2"));
 ## دروس ذات صلة
 
 - [جلب رسائل البريد الإلكتروني من خادم IMAP باستخدام Aspose.Email for Java: دليل خطوة بخطوة](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [إتقان تهيئة عميل IMAP في Java باستخدام Aspose.Email: دليل شامل](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- إتقان تهيئة عميل IMAP في Java باستخدام Aspose.Email: دليل شامل
 - [كيفية نسخ رسائل IMAP احتياطيًا باستخدام Aspose.Email for Java: دليل خطوة بخطوة](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

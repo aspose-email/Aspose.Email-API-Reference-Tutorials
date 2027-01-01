@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a criar e gerenciar compromissos do calendário MAPI em arquivos PST usando o Aspose.Email para .NET. Este guia aborda dicas de configuração, implementação e otimização."
 "title": "Como criar compromissos de calendário MAPI e adicioná-los a arquivos PST usando Aspose.Email para .NET"

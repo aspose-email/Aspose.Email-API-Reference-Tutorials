@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara menyiapkan klien IMAP Aspose.Email dalam C# dengan keamanan yang ditingkatkan. Panduan lengkap ini mencakup inisialisasi, konfigurasi, dan pemecahan masalah."
 "title": "Menyiapkan Klien IMAP Aspose.Email di C#; Panduan Lengkap untuk Pengembang .NET"

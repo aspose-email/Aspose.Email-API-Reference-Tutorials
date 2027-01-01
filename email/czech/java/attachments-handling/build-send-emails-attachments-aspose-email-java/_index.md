@@ -281,6 +281,6 @@ Nyní máte kompletní, připravený workflow pro **send HTML email java**, při
 
 ## Související tutoriály
 
-- [How to Send Emails Using Aspose.Email in Java: A Comprehensive Guide for SMTP Client Operations](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- How to Send Emails Using Aspose.Email in Java: A Comprehensive Guide for SMTP Client Operations
+- Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP
 - [How to Extract Email Attachments from Email Messages Using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使って、カスタムメールヘッダーを設定し、SMTP を使ってメールを送信する方法を学びましょう。メール機能と配信性を向上させましょう。"
 "title": "Aspose.Email Java をマスターしてカスタムメールヘッダーを設定し、SMTP を使用してメールを送信する"

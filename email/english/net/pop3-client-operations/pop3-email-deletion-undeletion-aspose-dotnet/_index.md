@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Delete and Undo Deletion of POP3 Emails Using Aspose.Email for .NET"
 description: "Learn how to manage POP3 email deletions and undeletions with Aspose.Email for .NET. This guide covers connecting, deleting, and recovering emails efficiently."
 date: "2025-05-30"

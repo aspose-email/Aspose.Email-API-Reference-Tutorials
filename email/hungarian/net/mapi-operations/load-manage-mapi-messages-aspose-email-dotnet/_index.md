@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan tölthet be és kezelhet MAPI üzeneteket az Aspose.Email for .NET használatával. Ez az átfogó útmutató a MAPI üzenetek betöltését, a jegyzetek létrehozását és a PST fájlok kezelését ismerteti."
 "title": "MAPI üzenetek betöltése és kezelése az Aspose.Email for .NET segítségével – Átfogó útmutató"

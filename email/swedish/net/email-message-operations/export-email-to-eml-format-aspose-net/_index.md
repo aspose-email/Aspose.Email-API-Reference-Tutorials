@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt exporterar e-postmeddelanden till EML-format med Aspose.Email för .NET. Den här steg-för-steg-guiden täcker installation, implementering och bästa praxis."
 "title": "Exportera e-post till EML-format med Aspose.Email för .NET - En steg-för-steg-guide"

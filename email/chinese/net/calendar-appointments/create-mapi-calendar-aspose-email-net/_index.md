@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 在 PST 文件中创建和管理 MAPI 日历约会。本指南涵盖设置、实施和优化技巧。"
 "title": "如何使用 Aspose.Email for .NET 创建 MAPI 日历约会并将其添加到 PST 文件"

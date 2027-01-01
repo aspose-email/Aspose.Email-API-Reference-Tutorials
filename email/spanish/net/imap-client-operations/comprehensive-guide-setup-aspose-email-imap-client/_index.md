@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a configurar un cliente IMAP Aspose.Email en C# con seguridad mejorada. Esta guía completa abarca la inicialización, la configuración y la resolución de problemas."
 "title": "Configuración del cliente IMAP Aspose.Email en C#: una guía completa para desarrolladores .NET"

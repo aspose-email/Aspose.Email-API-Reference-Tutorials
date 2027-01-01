@@ -275,6 +275,6 @@ Aspose.Email for Java を使用して **send HTML email java** を実現し、�
 
 ## 関連チュートリアル
 
-- [Java で Aspose.Email を使用してメールを送信する方法：SMTP クライアント操作の包括的ガイド](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Aspose.Email Java のマスタリング：カスタムメールヘッダーの設定と SMTP を使用したメール送信](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Java で Aspose.Email を使用してメールを送信する方法：SMTP クライアント操作の包括的ガイド
+- Aspose.Email Java のマスタリング：カスタムメールヘッダーの設定と SMTP を使用したメール送信
 - [Aspose.Email for Java を使用してメールメッセージから添付ファイルを抽出する方法](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

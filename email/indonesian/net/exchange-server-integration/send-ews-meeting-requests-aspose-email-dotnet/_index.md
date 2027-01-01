@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan permintaan rapat dengan Aspose.Email untuk .NET dan EWS. Sederhanakan penjadwalan, tentukan pola pengulangan, dan optimalkan kinerja."
 "title": "Kirim Permintaan Rapat EWS Menggunakan Aspose.Email .NET: Panduan Lengkap untuk Integrasi Exchange Server"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Làm chủ việc lấy tiêu đề email với Aspose.Email bằng giao thức POP3 trong .NET. Hướng dẫn này cung cấp hướng dẫn từng bước cho các nhà phát triển."
 "title": "Cách lấy lại tiêu đề email bằng Aspose.Email và POP3 trong .NET: Hướng dẫn toàn diện"

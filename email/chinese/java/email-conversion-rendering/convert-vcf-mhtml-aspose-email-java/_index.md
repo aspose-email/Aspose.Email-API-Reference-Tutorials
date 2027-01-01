@@ -203,7 +203,7 @@ MailMessage eml = msg.toMailMessage(op);
 ## 相关教程
 - [使用 Aspose.Email for Java 将 EML 转换为 MHT/MHTML：完整指南](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [使用 Aspose.Email for Java 加载并保存电子邮件为 MHTML：完整指南](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [使用 Aspose.Email for Java 管理 Exchange Server 联系人：完整指南](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- 使用 Aspose.Email for Java 管理 Exchange Server 联系人：完整指南
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

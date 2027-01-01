@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment vous connecter, répertorier des dossiers et gérer vos e-mails sur Microsoft Exchange Server avec Aspose.Email pour .NET. Ce guide présente des instructions étape par étape, des exemples de code et des bonnes pratiques."
 "title": "Connectivité Exchange Server avec Aspose.Email pour .NET: un guide complet"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý nhiều tài khoản email với Aspose.Email .NET trong các ứng dụng .NET của bạn. Hướng dẫn này bao gồm thiết lập, truy cập hộp thư và khắc phục sự cố."
 "title": "Truy cập hộp thư khác bằng Aspose.Email .NET: Hướng dẫn toàn diện"

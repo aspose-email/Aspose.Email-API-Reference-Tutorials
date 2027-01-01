@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して、Microsoft Exchange Server に接続し、フォルダーの一覧を表示し、メールを管理する方法を学びます。このガイドでは、ステップバイステップの手順、コード例、ベストプラクティスを網羅しています。"
 "title": "Aspose.Email for .NET による Exchange Server の接続 - 完全ガイド"

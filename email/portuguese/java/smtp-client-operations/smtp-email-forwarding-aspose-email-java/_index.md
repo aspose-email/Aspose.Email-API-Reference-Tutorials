@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aprenda a configurar clientes SMTP com o Aspose.Email para Java e encaminhe e-mails com eficiência. Ideal para desenvolvedores em aplicativos corporativos."
 "title": "Encaminhamento de e-mail SMTP usando Aspose.Email para Java - Um guia completo"

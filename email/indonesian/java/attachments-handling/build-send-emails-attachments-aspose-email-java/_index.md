@@ -279,6 +279,6 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **mengirim email 
 
 ## Tutorial Terkait
 
-- [Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP
+- Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP
 - [Cara Mengekstrak Lampiran Email dari Pesan Email Menggunakan Aspose.Email untuk Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

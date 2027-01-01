@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Scopri come gestire le email a livello di codice in Java utilizzando Aspose.Email. Questa guida illustra la creazione di file PST, l'aggiunta di contatti e la gestione delle liste di distribuzione."
 "title": "Gestione della posta elettronica in Java: creazione di file PST ed elenchi di distribuzione con Aspose.Email"

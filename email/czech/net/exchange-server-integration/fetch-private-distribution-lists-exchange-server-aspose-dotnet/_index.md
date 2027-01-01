@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně načítat soukromé distribuční seznamy a jejich členy ze serveru Exchange pomocí Aspose.Email pro .NET. Zjednodušte správu e-mailů ve svých aplikacích pomocí tohoto podrobného návodu."
 "title": "Jak načíst soukromé distribuční seznamy z Exchange Serveru pomocí Aspose.Email pro .NET – Komplexní průvodce"

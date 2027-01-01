@@ -218,7 +218,7 @@ A: Xử lý danh bạ theo lô, sử dụng I/O bất đồng bộ, và tái s�
 
 - [Chuyển Đổi EML sang MHT/MHTML Sử Dụng Aspose.Email cho Java: Hướng Dẫn Toàn Diện](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Cách Tải và Lưu Email dưới dạng MHTML Sử Dụng Aspose.Email cho Java: Hướng Dẫn Toàn Diện](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Quản Lý Danh Bạ Exchange Server với Aspose.Email cho Java: Hướng Dẫn Đầy Đủ](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Quản Lý Danh Bạ Exchange Server với Aspose.Email cho Java: Hướng Dẫn Đầy Đủ
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

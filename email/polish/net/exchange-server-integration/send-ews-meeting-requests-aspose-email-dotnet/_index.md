@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak automatyzować żądania spotkań za pomocą Aspose.Email dla .NET i EWS. Usprawnij planowanie, zdefiniuj wzorce powtarzania i zoptymalizuj wydajność."
 "title": "Wysyłaj żądania spotkań EWS za pomocą Aspose.Email .NET: Kompletny przewodnik po integracji z serwerem Exchange"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 在 Exchange 伺服器上實現電子郵件管理自動化。本指南涵蓋初始化、郵件清單以及將電子郵件儲存到記憶體流。"
 "title": "使用 Aspose.Email for .NET 掌握電子郵件自動化: SMTP 用戶端操作指南"

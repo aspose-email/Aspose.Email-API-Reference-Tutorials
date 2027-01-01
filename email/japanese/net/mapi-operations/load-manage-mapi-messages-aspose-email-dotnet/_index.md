@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用してMAPIメッセージを読み込み、管理する方法を学びましょう。この包括的なガイドでは、MAPIメッセージの読み込み、メモの作成、PSTファイルの管理について解説します。"
 "title": "Aspose.Email for .NET で MAPI メッセージを読み込み、管理する包括的なガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig att ansluta till en IMAP-server och filtrera e-postmeddelanden med skiftlägeskänsliga sökningar med Aspose.Email för .NET. Förbättra dina e-posthanteringsfärdigheter med den här steg-för-steg-guiden."
 "title": "Master Email Management – Anslut och filtrera IMAP-e-postmeddelanden med Aspose.Email för .NET"

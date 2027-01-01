@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET Benutzerkonfigurationen auf Microsoft Exchange-Servern verbinden und aktualisieren und so die E-Mail-Verwaltungsfunktionen Ihrer Anwendung verbessern."
 "title": "So verbinden und aktualisieren Sie die Exchange Server-Konfiguration mit Aspose.Email für .NET – Ein umfassender Leitfaden"

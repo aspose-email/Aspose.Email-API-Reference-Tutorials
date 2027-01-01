@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir Exchange sunucusundan özel dağıtım listelerini ve üyelerini verimli bir şekilde nasıl alacağınızı öğrenin. Bu adım adım kılavuzla uygulamalarınızdaki e-posta yönetimini kolaylaştırın."
 "title": "Aspose.Email for .NET Kullanarak Exchange Server'dan Özel Dağıtım Listeleri Nasıl Alınır? Kapsamlı Bir Kılavuz"

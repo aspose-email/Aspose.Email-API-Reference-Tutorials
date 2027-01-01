@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 高效管理電子郵件任務。本指南涵蓋設定 EWS 用戶端、建立 Exchange 任務以及最佳化工作流程。"
 "title": "如何使用 Aspose.Email .NET 實作和配置 EWS 用戶端以實現 Exchange Server 集成"

@@ -211,5 +211,5 @@ client.send(message);
 ## Powiązane samouczki
 
 - [Jak dodać nagłówki w e‑mailu Java przy użyciu Aspose.Email](/email/java/customizing-email-headers/)
-- [Jak wysyłać e‑maile przy użyciu Aspose.Email w Javie&#58; Kompletny przewodnik po operacjach klienta SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Jak wysyłać e‑maile przy użyciu Aspose.Email w Javie&#58; Kompletny przewodnik po operacjach klienta SMTP
 - [Utwórz i skonfiguruj wiadomość pocztową Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

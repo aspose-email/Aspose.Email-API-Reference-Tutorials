@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zintegrować Aspose.Email z serwerami Microsoft Exchange, aby skutecznie łączyć się i wyświetlać wiadomości e-mail za pomocą platformy .NET, zwiększając w ten sposób możliwości zarządzania wiadomościami e-mail w Twojej aplikacji."
 "title": "Jak połączyć się i wyświetlić wiadomości z serwera Exchange przy użyciu Aspose.Email dla .NET"

@@ -279,6 +279,6 @@ Agora você tem um fluxo de trabalho completo, pronto para produção, para **en
 
 ## Tutoriais Relacionados
 
-- [Como Enviar Emails Usando Aspose.Email em Java: Guia Abrangente para Operações de Cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Dominando Aspose.Email Java: Definir Cabeçalhos de Email Personalizados e Enviar Emails Usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Como Enviar Emails Usando Aspose.Email em Java: Guia Abrangente para Operações de Cliente SMTP
+- Dominando Aspose.Email Java: Definir Cabeçalhos de Email Personalizados e Enviar Emails Usando SMTP
 - [Como Extrair Anexos de Mensagens de Email Usando Aspose.Email para Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

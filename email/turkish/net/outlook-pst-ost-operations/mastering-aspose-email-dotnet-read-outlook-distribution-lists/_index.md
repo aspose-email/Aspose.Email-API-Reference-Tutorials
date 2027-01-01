@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Bu ayrıntılı kılavuzla Aspose.Email for .NET'i kullanarak Outlook PST dosyalarındaki dağıtım listelerini nasıl etkili bir şekilde okuyup yöneteceğinizi öğrenin. E-posta otomasyon becerilerinizi bugün geliştirin."
 "title": "Aspose.Email for .NET Kullanarak Outlook Dağıtım Listeleri Nasıl Okunur? Eksiksiz Bir Kılavuz"

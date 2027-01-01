@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Retrieve Email Headers Using Aspose.Email and POP3 in .NET: A Comprehensive Guide"
 description: "Master retrieving email headers with Aspose.Email using the POP3 protocol in .NET. This guide provides a step-by-step tutorial for developers."
 date: "2025-05-30"

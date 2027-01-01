@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Scopri come aggiornare in modo efficiente e in blocco i messaggi PST di Outlook utilizzando Aspose.Email per Java. Questa guida illustra l'aggiornamento di oggetti, livelli di importanza e proprietà personalizzate."
 "title": "Aggiorna in blocco i messaggi PST con Aspose.Email per Java: una guida completa"

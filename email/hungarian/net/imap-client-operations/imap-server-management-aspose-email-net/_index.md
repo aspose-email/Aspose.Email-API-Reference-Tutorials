@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Sajátítsa el az e-mailek programozott kezelését az Aspose.Email for .NET használatával. Ez az átfogó útmutató az IMAP-kiszolgálóról való csatlakozást, listázást és üzenetek mentését ismerteti."
 "title": "Teljes körű útmutató az IMAP-kiszolgáló kezeléséhez az Aspose.Email for .NET segítségével"

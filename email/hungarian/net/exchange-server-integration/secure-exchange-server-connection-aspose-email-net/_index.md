@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan hozhat létre biztonságos SSL-kapcsolatot az Exchange-kiszolgálóval az Aspose.Email könyvtár használatával egy .NET környezetben, biztosítva a biztonságos e-mail kommunikációt."
 "title": "Hogyan lehet biztonságosan csatlakozni az Exchange Serverhez az Aspose.Email for .NET használatával?"

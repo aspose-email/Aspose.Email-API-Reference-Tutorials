@@ -211,5 +211,5 @@ client.send(message);
 ## संबंधित ट्यूटोरियल
 
 - [जावा ईमेल में Aspose.Email के साथ हेडर कैसे जोड़ें](/email/java/customizing-email-headers/)
-- [Aspose.Email के साथ जावा में ईमेल भेजना: SMTP क्लाइंट ऑपरेशन्स के लिए एक व्यापक गाइड](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Aspose.Email के साथ जावा में ईमेल भेजना: SMTP क्लाइंट ऑपरेशन्स के लिए एक व्यापक गाइड
 - [Mail Message को कॉन्फ़िगर और बनाना Aspose Email जावा](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak programowo zarządzać wiadomościami e-mail w Javie, używając Aspose.Email. Ten przewodnik obejmuje tworzenie plików PST, dodawanie kontaktów i zarządzanie listami dystrybucyjnymi."
 "title": "Zarządzanie pocztą e-mail w Javie — tworzenie plików PST i list dystrybucyjnych za pomocą Aspose.Email"

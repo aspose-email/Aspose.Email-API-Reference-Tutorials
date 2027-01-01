@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Manage Exchange Folder Permissions with Aspose.Email for Java: A Step-by-Step Guide"
 description: "Learn how to manage folder permissions on Microsoft Exchange Server using Aspose.Email for Java. This step-by-step guide covers setup, listing folders, and managing permissions."
 date: "2025-05-29"
