@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-posta görevlerini etkili bir şekilde nasıl yöneteceğinizi öğrenin. Bu kılavuz, EWS istemcisini kurmayı, Exchange görevleri oluşturmayı ve iş akışlarını optimize etmeyi kapsar."
 "title": "Exchange Server Entegrasyonu için Aspose.Email .NET ile EWS İstemcisini Uygulama ve Yapılandırma"

@@ -173,4 +173,4 @@ A: 函式庫本身沒有大小限制；你需要遵守 SMTP 供應商的最大�
 
 - [Send Email Java - Choose the Right SMTP Server with Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [How to Set Up an SMTP Client with Aspose.Email for Java: Step‑By‑Step Guide](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP

@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Naučte se, jak přesunout PST složky a zprávy pomocí Aspose.Email pro
   Java – podrobný návod, jak efektivně přesunout PST.

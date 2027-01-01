@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Learn how to move pst folders and messages using Aspose.Email for Java
   – a step‑by‑step guide on how to move pst efficiently.

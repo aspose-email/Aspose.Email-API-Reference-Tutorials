@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met een IMAP-server en e-mails kunt filteren met hoofdlettergevoelige zoekopdrachten met Aspose.Email voor .NET. Verbeter uw vaardigheden in e-mailbeheer met deze stapsgewijze handleiding."
 "title": "E-mailbeheer onder de knie krijgen: IMAP-e-mails verbinden en filteren met Aspose.Email voor .NET"

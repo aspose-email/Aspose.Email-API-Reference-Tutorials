@@ -181,4 +181,4 @@ A: Perpustakaan tidak memberlakukan batas ukuran bawaan; Anda harus menghormati 
 
 - [Kirim Email Java - Pilih Server SMTP yang Tepat dengan Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Cara Menyiapkan SMTP Client dengan Aspose.Email untuk Java: Panduan Langkah‑demi‑Langkah](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP

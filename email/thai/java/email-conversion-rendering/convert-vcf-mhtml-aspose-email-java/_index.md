@@ -217,7 +217,7 @@ A: ประมวลผลข้อมูลติดต่อเป็นช�
 
 - [การแปลง EML เป็น MHT/MHTML ด้วย Aspose.Email สำหรับ Java: คู่มือครบวงจร](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [วิธีโหลดและบันทึกอีเมลเป็น MHTML ด้วย Aspose.Email สำหรับ Java: คู่มือครบวงจร](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [จัดการข้อมูลติดต่อ Exchange Server ด้วย Aspose.Email สำหรับ Java: คู่มือเต็ม](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- จัดการข้อมูลติดต่อ Exchange Server ด้วย Aspose.Email สำหรับ Java: คู่มือเต็ม
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

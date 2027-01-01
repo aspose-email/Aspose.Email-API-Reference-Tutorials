@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して、Exchange Server の連絡先管理を効率化する方法を学びます。連絡先を効率的に接続、取得、削除できます。"
 "title": "Aspose.Email for Java で Exchange Server の連絡先を管理する完全ガイド"

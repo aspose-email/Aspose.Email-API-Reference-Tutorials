@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Leer hoe u aangepaste e-mailheaders instelt en e-mails verzendt via SMTP met Aspose.Email voor Java. Verbeter de functionaliteit en afleverbaarheid van uw e-mail."
 "title": "Aspose.Email Java onder de knie krijgen: aangepaste e-mailheaders instellen en e-mails verzenden met SMTP"

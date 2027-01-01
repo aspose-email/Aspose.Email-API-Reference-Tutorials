@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar e-postdata med Aspose.Email för .NET genom att ladda PST-filer och anpassa MAPI-egenskaper. Förbättra dina .NET-applikationer idag."
 "title": "Master Email Management: Läs in PST-filer och anpassa MAPI-egenskaper med Aspose.Email .NET"

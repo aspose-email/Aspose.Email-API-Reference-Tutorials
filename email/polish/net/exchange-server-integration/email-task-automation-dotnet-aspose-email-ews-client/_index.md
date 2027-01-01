@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie automatyzować zadania e-mailowe w aplikacjach .NET przy użyciu klienta Aspose.Email EWS. Ten przewodnik obejmuje łączenie się z serwerem Exchange, programowe wysyłanie zadań i optymalizację wydajności."
 "title": "Opanuj automatyzację zadań związanych z pocztą e-mail w środowisku .NET z klientem Aspose.Email EWS — przewodnik krok po kroku dotyczący integracji z serwerem Exchange"

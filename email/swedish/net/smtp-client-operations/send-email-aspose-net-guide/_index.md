@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du skickar e-postmeddelanden programmatiskt med Aspose.Email för .NET. Den här guiden beskriver hur du skapar e-postmeddelanden, konfigurerar SMTP-klienter och hanterar undantag effektivt."
 "title": "Skicka e-postmeddelanden programmatiskt i .NET med Aspose.Email – en omfattande guide"

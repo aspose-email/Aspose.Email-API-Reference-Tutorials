@@ -218,7 +218,7 @@ A: Verarbeiten Sie Kontakte in Batches, nutzen Sie asynchrones I/O und wiederver
 
 - [EML zu MHT/MHTML mit Aspose.Email für Java konvertieren: Ein umfassender Leitfaden](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [E‑Mails als MHTML mit Aspose.Email für Java laden und speichern: Ein umfassender Leitfaden](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Exchange‑Server‑Kontakte mit Aspose.Email für Java verwalten: Ein vollständiger Leitfaden](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Exchange‑Server‑Kontakte mit Aspose.Email für Java verwalten: Ein vollständiger Leitfaden
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

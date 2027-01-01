@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách kết nối và cập nhật cấu hình người dùng trên Microsoft Exchange Server bằng Aspose.Email cho .NET, nâng cao khả năng quản lý email của ứng dụng."
 "title": "Cách kết nối và cập nhật cấu hình máy chủ Exchange bằng Aspose.Email cho .NET: Hướng dẫn toàn diện"

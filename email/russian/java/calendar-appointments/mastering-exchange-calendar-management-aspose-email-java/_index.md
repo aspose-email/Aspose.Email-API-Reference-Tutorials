@@ -288,4 +288,4 @@ public class UpdateAppointment {
 
 - [Руководство по подключению календаря Exchange с Aspose.Email for Java | Интеграция сервера Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Управление встречами Exchange в Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Управление разрешениями папок Exchange с Aspose.Email for Java: пошаговое руководство](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Управление разрешениями папок Exchange с Aspose.Email for Java: пошаговое руководство

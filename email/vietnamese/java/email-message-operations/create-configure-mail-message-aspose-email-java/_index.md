@@ -233,4 +233,4 @@ A: Truy cập [diễn đàn Aspose](https://forum.aspose.com/c/email/10) để n
 
 - [Cấu hình máy chủ SMTP Java với Aspose.Email cho Java](/email/java/configuring-smtp-servers/)
 - [Cách cấu hình nhiều máy chủ SMTP với Aspose.Email cho Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Thành thạo Aspose.Email Java: Đặt tiêu đề email tùy chỉnh và gửi email bằng SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Thành thạo Aspose.Email Java: Đặt tiêu đề email tùy chỉnh và gửi email bằng SMTP

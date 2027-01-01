@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně inicializovat a konfigurovat klienta IMAP pomocí Aspose.Email pro Javu. Objevte techniky stránkování pro optimální zpracování e-mailů."
 "title": "Zvládněte inicializaci klienta IMAP v Javě s Aspose.Email – Komplexní průvodce"

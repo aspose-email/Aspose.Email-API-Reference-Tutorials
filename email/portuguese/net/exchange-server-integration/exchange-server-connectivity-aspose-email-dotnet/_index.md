@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a conectar, listar pastas e gerenciar e-mails no Microsoft Exchange Server usando o Aspose.Email para .NET. Este guia oferece instruções passo a passo, exemplos de código e práticas recomendadas."
 "title": "Conectividade do Exchange Server com Aspose.Email para .NET - Um guia completo"

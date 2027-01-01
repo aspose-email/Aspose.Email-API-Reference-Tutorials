@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan hozhat létre és kezelhet MAPI naptári időpontokat PST fájlokban az Aspose.Email for .NET használatával. Ez az útmutató a beállítással, a megvalósítással és az optimalizálással kapcsolatos tippeket tartalmazza."
 "title": "MAPI naptári találkozók létrehozása és hozzáadása PST fájlokhoz az Aspose.Email for .NET használatával"

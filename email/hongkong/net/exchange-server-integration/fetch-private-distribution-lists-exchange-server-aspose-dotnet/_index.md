@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 從 Exchange 伺服器有效地取得私人通訊群組清單及其成員。本逐步指南將幫助您簡化應用程式中的電子郵件管理。"
 "title": "如何使用 Aspose.Email for .NET 從 Exchange Server 取得私人通訊群組清單－綜合指南"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET effizient E-Mails direkt an private Verteilerlisten senden. Dabei werden die Konfiguration und die Einrichtung sicherer Netzwerkanmeldeinformationen behandelt."
 "title": "So senden Sie E-Mails an private Verteilerlisten mit Aspose.Email für .NET (SMTP-Clientvorgänge)"

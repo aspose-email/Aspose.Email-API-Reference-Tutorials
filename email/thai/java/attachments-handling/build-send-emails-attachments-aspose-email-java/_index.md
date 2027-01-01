@@ -277,6 +277,6 @@ Aspose.Email สำหรับ Java มีประโยชน์ในหล�
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือฉบับสมบูรณ์สำหรับการดำเนินการ SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- วิธีส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือฉบับสมบูรณ์สำหรับการดำเนินการ SMTP Client
+- เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP
 - [วิธีดึงไฟล์แนบจากข้อความอีเมลโดยใช้ Aspose.Email สำหรับ Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

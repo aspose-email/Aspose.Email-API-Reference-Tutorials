@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "تعرّف على كيفية استخدام Aspose.Email لـ .NET لدمج عملاء EWS في تطبيقات Java. تمكّن من الوصول إلى رسائل البريد الإلكتروني والتقويمات وجهات الاتصال بسلاسة."
 "title": "تنفيذ خدمات Exchange Web Services في Java باستخدام Aspose.Email لـ .NET"

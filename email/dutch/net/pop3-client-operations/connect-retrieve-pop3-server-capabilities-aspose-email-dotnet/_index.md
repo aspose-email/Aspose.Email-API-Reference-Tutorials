@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u veilig verbinding maakt met een POP3-server, inlogt met SSL/TLS en serverfunctionaliteit ophaalt met Aspose.Email voor .NET. Ideaal voor e-mailbeheer in C#-applicaties."
 "title": "Verbinding maken en POP3-servermogelijkheden ophalen met Aspose.Email voor .NET in C#"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment gérer plusieurs comptes de messagerie avec Aspose.Email .NET dans vos applications .NET. Ce guide couvre la configuration, l'accès aux boîtes aux lettres et le dépannage."
 "title": "Accéder à une autre boîte aux lettres à l'aide d'Aspose.Email .NET - Un guide complet"

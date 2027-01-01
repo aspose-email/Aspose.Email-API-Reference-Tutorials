@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tanuld meg, hogyan csatlakozhatsz egy IMAP-kiszolgálóhoz, és hogyan szűrheted az e-maileket kis- és nagybetűérzékeny keresésekkel az Aspose.Email for .NET segítségével. Fejleszd e-mail-kezelési készségeidet ezzel a lépésről lépésre szóló útmutatóval."
 "title": "Mesterszintű e-mail-kezelés – IMAP-os e-mailek csatlakoztatása és szűrése az Aspose.Email for .NET használatával"

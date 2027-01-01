@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie E-Mail-Aufgaben mit Aspose.Email für .NET effizient verwalten. Diese Anleitung behandelt die Einrichtung des EWS-Clients, die Erstellung von Exchange-Aufgaben und die Optimierung von Workflows."
 "title": "So implementieren und konfigurieren Sie den EWS-Client mit Aspose.Email .NET für die Exchange Server-Integration"

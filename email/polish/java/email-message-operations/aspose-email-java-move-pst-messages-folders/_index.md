@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: Dowiedz się, jak przenosić foldery i wiadomości pst przy użyciu Aspose.Email
   for Java – przewodnik krok po kroku, jak efektywnie przenosić pst.

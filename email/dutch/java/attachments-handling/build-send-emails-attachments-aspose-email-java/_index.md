@@ -279,6 +279,6 @@ Je hebt nu een volledige, productie‑klare workflow voor **HTML‑e‑mail verz
 
 ## Gerelateerde tutorials
 
-- [Hoe e‑mails te verzenden met Aspose.Email in Java: Een uitgebreide gids voor SMTP‑client‑operaties](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Aspose.Email Java beheersen: Aangepaste e‑mail‑headers instellen en e‑mails verzenden via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Hoe e‑mails te verzenden met Aspose.Email in Java: Een uitgebreide gids voor SMTP‑client‑operaties
+- Aspose.Email Java beheersen: Aangepaste e‑mail‑headers instellen en e‑mails verzenden via SMTP
 - [Hoe e‑mailbijlagen uit e‑mailberichten te extraheren met Aspose.Email voor Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何在 .NET 環境中使用 Aspose.Email 程式庫與 Exchange 伺服器建立安全的 SSL 連接，以確保安全的電子郵件通訊。"
 "title": "如何使用 Aspose.Email for .NET 安全地連線到 Exchange Server"

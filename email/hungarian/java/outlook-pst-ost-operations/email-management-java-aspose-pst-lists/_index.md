@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tanuld meg, hogyan kezelhetsz e-maileket programozottan Java nyelven az Aspose.Email segítségével. Ez az útmutató a PST fájlok létrehozását, a névjegyek hozzáadását és a terjesztési listák kezelését ismerteti."
 "title": "E-mail-kezelés Java nyelven: PST fájlok és terjesztési listák létrehozása az Aspose.Email segítségével"

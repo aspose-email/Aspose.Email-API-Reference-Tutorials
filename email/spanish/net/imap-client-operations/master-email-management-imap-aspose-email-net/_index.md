@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a conectarse a un servidor IMAP y a filtrar correos electrónicos con búsquedas que distingan entre mayúsculas y minúsculas usando Aspose.Email para .NET. Mejore sus habilidades de gestión de correo electrónico con esta guía paso a paso."
 "title": "Administración de correo electrónico avanzada: conectar y filtrar correos electrónicos IMAP con Aspose.Email para .NET"

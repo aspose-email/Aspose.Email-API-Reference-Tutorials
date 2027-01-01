@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Efficiently Add Members to Exchange Distribution Lists Using Aspose.Email .NET"
 description: "Learn how to use Aspose.Email for .NET to add members to Exchange distribution lists while keeping existing contacts private. Streamline your email management with ease."
 date: "2025-05-29"

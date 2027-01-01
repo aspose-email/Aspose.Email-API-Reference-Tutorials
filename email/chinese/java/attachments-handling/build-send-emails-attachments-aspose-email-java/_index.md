@@ -278,6 +278,6 @@ Aspose.Email for Java 在众多真实业务中表现出色：
 
 ## 相关教程
 
-- [如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [精通 Aspose.Email Java：设置自定义邮件头并通过 SMTP 发送邮件](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- 如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作完整指南
+- 精通 Aspose.Email Java：设置自定义邮件头并通过 SMTP 发送邮件
 - [使用 Aspose.Email for Java 提取邮件附件的完整教程](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

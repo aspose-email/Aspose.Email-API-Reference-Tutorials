@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du hanterar e-postmeddelanden programmatiskt i Java med hjälp av Aspose.Email. Den här guiden beskriver hur du skapar PST-filer, lägger till kontakter och hanterar distributionslistor."
 "title": "E-posthantering i Java Skapa PST-filer och distributionslistor med Aspose.Email"

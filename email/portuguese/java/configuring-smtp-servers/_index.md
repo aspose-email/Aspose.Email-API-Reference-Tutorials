@@ -176,4 +176,4 @@ A: A biblioteca não impõe limite de tamanho inerente; você deve respeitar o t
 
 - [Enviar Email Java - Escolher o Servidor SMTP Correto com Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Como Configurar um Cliente SMTP com Aspose.Email for Java: Guia Passo a Passo](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Dominando Aspose.Email Java: Definir Cabeçalhos de Email Personalizados e Enviar Emails Usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Dominando Aspose.Email Java: Definir Cabeçalhos de Email Personalizados e Enviar Emails Usando SMTP

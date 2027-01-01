@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan olvashatja és kezelheti hatékonyan az Outlook PST fájlokban található terjesztési listákat az Aspose.Email for .NET használatával ebből a részletes útmutatóból. Fejlessze e-mail automatizálási készségeit még ma."
 "title": "Outlook terjesztési listák olvasása az Aspose.Email for .NET használatával – Teljes körű útmutató"

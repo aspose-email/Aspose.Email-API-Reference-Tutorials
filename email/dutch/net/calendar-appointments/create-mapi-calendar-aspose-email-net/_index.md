@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u MAPI-agenda-afspraken in PST-bestanden kunt maken en beheren met Aspose.Email voor .NET. Deze handleiding bevat tips voor installatie, implementatie en optimalisatie."
 "title": "MAPI-agenda-afspraken maken en toevoegen aan PST-bestanden met Aspose.Email voor .NET"

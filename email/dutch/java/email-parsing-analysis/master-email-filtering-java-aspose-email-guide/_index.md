@@ -350,5 +350,5 @@ A: Een tijdelijke licentie verwijdert het evaluatiewatermerk en de limieten; een
 ## Gerelateerde tutorials
 
 - [E‑mails ophalen van IMAP‑server met Aspose.Email voor Java: Een stapsgewijze handleiding](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [IMAP‑clientinitialisatie in Java met Aspose.Email beheersen: Een uitgebreide gids](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- IMAP‑clientinitialisatie in Java met Aspose.Email beheersen: Een uitgebreide gids
 - [Hoe IMAP‑e‑mails te back‑uppen met Aspose.Email voor Java: Een stapsgewijze handleiding](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

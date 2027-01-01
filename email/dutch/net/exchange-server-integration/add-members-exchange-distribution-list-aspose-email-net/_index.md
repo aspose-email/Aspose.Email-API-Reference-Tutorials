@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om leden toe te voegen aan Exchange-distributielijsten, terwijl bestaande contactpersonen privé blijven. Stroomlijn uw e-mailbeheer met gemak."
 "title": "Voeg efficiënt leden toe aan Exchange-distributielijsten met Aspose.Email .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du hanterar flera e-postkonton med Aspose.Email .NET i dina .NET-applikationer. Den här guiden behandlar installation, åtkomst till postlådor och felsökning."
 "title": "Åtkomst till en annan postlåda med Aspose.Email .NET – En omfattande guide"

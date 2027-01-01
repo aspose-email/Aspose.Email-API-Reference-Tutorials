@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email .NET mehrere E-Mail-Konten in Ihren .NET-Anwendungen verwalten. Diese Anleitung behandelt die Einrichtung, den Zugriff auf Postfächer und die Fehlerbehebung."
 "title": "Zugriff auf ein anderes Postfach mit Aspose.Email .NET – Ein umfassender Leitfaden"

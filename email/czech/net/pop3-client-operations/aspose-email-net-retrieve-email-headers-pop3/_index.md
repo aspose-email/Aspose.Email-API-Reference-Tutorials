@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Zvládněte načítání hlaviček e-mailů pomocí Aspose.Email s využitím protokolu POP3 v .NET. Tato příručka poskytuje podrobný návod pro vývojáře."
 "title": "Jak načíst záhlaví e-mailů pomocí Aspose.Email a POP3 v .NET – Komplexní průvodce"

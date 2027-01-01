@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "透過本詳細指南，了解如何使用 Aspose.Email for .NET 有效地讀取和管理 Outlook PST 檔案中的分發清單。立即提升您的電子郵件自動化技能。"
 "title": "如何使用 Aspose.Email for .NET 讀取 Outlook 通訊群組清單－完整指南"

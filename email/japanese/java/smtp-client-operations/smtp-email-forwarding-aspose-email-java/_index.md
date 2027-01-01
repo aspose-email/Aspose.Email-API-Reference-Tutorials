@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使って SMTP クライアントを設定し、メールを効率的に転送する方法を学びましょう。エンタープライズアプリケーションの開発者に最適です。"
 "title": "Aspose.Email for Java を使用した SMTP メール転送の総合ガイド"

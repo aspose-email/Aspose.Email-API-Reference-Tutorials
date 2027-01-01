@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách gửi email hiệu quả trực tiếp đến danh sách phân phối riêng tư bằng Aspose.Email cho .NET, bao gồm cấu hình và thiết lập thông tin xác thực mạng an toàn."
 "title": "Cách gửi email đến danh sách phân phối riêng tư bằng Aspose.Email cho .NET (Hoạt động của máy khách SMTP)"

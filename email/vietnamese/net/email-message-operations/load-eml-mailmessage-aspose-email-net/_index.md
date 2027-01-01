@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tìm hiểu cách tải tệp EML hiệu quả vào đối tượng MailMessage bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và ứng dụng thực tế."
 "title": "Tải EML vào MailMessage bằng Aspose.Email cho .NET: Hướng dẫn từng bước"

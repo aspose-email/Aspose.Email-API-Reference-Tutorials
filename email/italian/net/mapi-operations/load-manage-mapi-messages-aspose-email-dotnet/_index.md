@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come caricare e gestire i messaggi MAPI utilizzando Aspose.Email per .NET. Questa guida completa illustra come caricare i messaggi MAPI, creare note e gestire i file PST."
 "title": "Carica e gestisci i messaggi MAPI con Aspose.Email per .NET: una guida completa"

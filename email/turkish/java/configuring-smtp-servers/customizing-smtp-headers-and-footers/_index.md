@@ -211,5 +211,5 @@ A: E-posta hizmet sağlayıcınızın veya kuruluşunuzun BT departmanının sa�
 ## İlgili Öğreticiler
 
 - [Java E-postasında Aspose.Email ile Başlık Ekleme](/email/java/customizing-email-headers/)
-- [Aspose.Email ile Java'da E-posta Gönderme: SMTP İstemci İşlemleri için Kapsamlı Rehber](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Aspose.Email ile Java'da E-posta Gönderme: SMTP İstemci İşlemleri için Kapsamlı Rehber
 - [Aspose Email Java ile Mail Mesajı Oluşturma ve Yapılandırma](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 PST 파일로 MAPI 캘린더 약속을 생성하고 관리하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 최적화 팁을 다룹니다."
 "title": "Aspose.Email for .NET을 사용하여 MAPI 캘린더 약속을 만들고 PST 파일에 추가하는 방법"

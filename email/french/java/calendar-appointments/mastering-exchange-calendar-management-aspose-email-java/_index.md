@@ -288,4 +288,4 @@ Vous disposez maintenant d’un exemple complet, de bout en bout, de la façon d
 
 - [Guide de connexion du calendrier Exchange avec Aspose.Email pour Java | Intégration du serveur Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Gestion des rendez‑vous Exchange Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Gestion des autorisations de dossiers Exchange avec Aspose.Email pour Java : guide étape par étape](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Gestion des autorisations de dossiers Exchange avec Aspose.Email pour Java : guide étape par étape

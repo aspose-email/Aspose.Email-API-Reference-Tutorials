@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何在您的 .NET 应用程序中使用 Aspose.Email .NET 管理多个电子邮件帐户。本指南涵盖设置、访问邮箱和故障排除。"
 "title": "使用 Aspose.Email .NET 访问另一个邮箱——综合指南"

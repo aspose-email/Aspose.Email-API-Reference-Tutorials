@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Mevcut kişileri gizli tutarken Exchange dağıtım listelerine üye eklemek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. E-posta yönetiminizi kolaylıkla kolaylaştırın."
 "title": "Aspose.Email .NET Kullanarak Exchange Dağıtım Listelerine Üyeleri Verimli Şekilde Ekleyin"

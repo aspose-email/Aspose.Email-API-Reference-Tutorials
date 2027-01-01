@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Implement Exchange Web Services in Java with Aspose.Email for .NET"
 description: "Learn how to use Aspose.Email for .NET to integrate EWS clients into Java applications. Access emails, calendars, and contacts seamlessly."
 date: "2025-05-30"

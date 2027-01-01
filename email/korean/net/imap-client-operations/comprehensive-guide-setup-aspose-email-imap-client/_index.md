@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "C#에서 보안이 강화된 Aspose.Email IMAP 클라이언트를 설정하는 방법을 알아보세요. 이 종합 가이드에서는 초기화, 구성 및 문제 해결 방법을 다룹니다."
 "title": "C#에서 Aspose.Email IMAP 클라이언트 설정하기: .NET 개발자를 위한 완벽한 가이드"

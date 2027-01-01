@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 將 EWS 用戶端整合到 Java 應用程式中。無縫存取電子郵件、日曆和聯絡人。"
 "title": "使用 Aspose.Email for .NET 在 Java 中實作 Exchange Web 服務"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skonfigurować klientów SMTP z Aspose.Email dla Java i sprawnie przekazywać wiadomości e-mail. Idealne dla programistów w aplikacjach korporacyjnych."
 "title": "Przekierowywanie poczty SMTP przy użyciu Aspose.Email dla Java: Kompleksowy przewodnik"

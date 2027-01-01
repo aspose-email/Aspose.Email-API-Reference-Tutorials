@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET und dem POP3-Protokoll effizient E-Mail-Zählungen abrufen. Automatisieren Sie Workflows und optimieren Sie Ihr E-Mail-Management."
 "title": "Abrufen der E-Mail-Anzahl mit Aspose.Email .NET unter Verwendung von POP3 – Ein umfassender Leitfaden"

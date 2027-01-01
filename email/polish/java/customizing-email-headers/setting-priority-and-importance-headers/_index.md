@@ -150,5 +150,5 @@ O: Użyj `mailMessage.getAttachments().add(new Attachment("filePath"))`. Bibliot
 ## Powiązane samouczki
 
 - [Mistrzowskie dostosowywanie nagłówków e‑mail w Javie z Aspose.Email: Kompletny przewodnik](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Mistrzostwo Aspose.Email Java: Ustaw niestandardowe nagłówki e‑mail i wysyłaj e‑maile przy użyciu SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mistrzostwo Aspose.Email Java: Ustaw niestandardowe nagłówki e‑mail i wysyłaj e‑maile przy użyciu SMTP
 - [Aspose.Email dla Javy: Kompleksowy przewodnik tworzenia i wysyłania e‑maili przez SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

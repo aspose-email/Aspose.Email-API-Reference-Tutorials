@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojit, zobrazit seznam složek a spravovat e-maily na serveru Microsoft Exchange Server pomocí Aspose.Email pro .NET. Tato příručka obsahuje podrobné pokyny, příklady kódu a osvědčené postupy."
 "title": "Kompletní průvodce připojením k Exchange Serveru pomocí Aspose.Email pro .NET"

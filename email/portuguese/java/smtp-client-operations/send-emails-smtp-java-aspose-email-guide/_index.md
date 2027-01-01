@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aprenda a enviar e-mails usando SMTP em Java com o Aspose.Email. Este guia aborda a instalação, configuração e envio de e-mails seguros."
 "title": "Como enviar e-mails via SMTP em Java usando Aspose.Email - Um guia completo"

@@ -216,7 +216,7 @@ A: संपर्कों को बैच में प्रोसेस क
 
 - [Aspose.Email for Java का उपयोग करके EML को MHT/MHTML में परिवर्तित करना: एक व्यापक गाइड](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके ईमेल को MHTML के रूप में लोड और सहेजना: एक व्यापक गाइड](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Aspose.Email for Java के साथ Exchange Server संपर्क प्रबंधन: एक पूर्ण गाइड](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Aspose.Email for Java के साथ Exchange Server संपर्क प्रबंधन: एक पूर्ण गाइड
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

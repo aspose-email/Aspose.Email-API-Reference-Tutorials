@@ -182,4 +182,4 @@ A: Biblioteka nie narzuca własnego limitu rozmiaru; musisz respektować maksyma
 
 - [Wyślij e‑mail w Javie — wybierz odpowiedni serwer SMTP z Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Jak skonfigurować klienta SMTP z Aspose.Email for Java: przewodnik krok po kroku](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Mistrzostwo Aspose.Email Java: ustaw własne nagłówki e‑mail i wyślij wiadomości przy użyciu SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mistrzostwo Aspose.Email Java: ustaw własne nagłówki e‑mail i wyślij wiadomości przy użyciu SMTP

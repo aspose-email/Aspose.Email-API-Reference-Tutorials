@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Loading EML into MailMessage Using Aspose.Email for .NET: A Step-by-Step Guide"
 description: "Learn how to efficiently load an EML file into a MailMessage object using Aspose.Email for .NET. This guide covers setup, implementation, and practical applications."
 date: "2025-05-29"

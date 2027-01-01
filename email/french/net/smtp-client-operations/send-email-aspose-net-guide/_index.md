@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Découvrez comment envoyer des e-mails par programmation avec Aspose.Email pour .NET. Ce guide explique comment créer des e-mails, configurer des clients SMTP et gérer efficacement les exceptions."
 "title": "Envoyer des e-mails par programmation dans .NET à l'aide d'Aspose.Email - Un guide complet"

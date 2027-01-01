@@ -290,4 +290,4 @@ You now have a complete, end‑to‑end example of how to **create calendar fold
 
 - [Guide to Connecting Exchange Calendar with Aspose.Email for Java | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange Appointments Management](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Manage Exchange Folder Permissions with Aspose.Email for Java: A Step-by-Step Guide](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Manage Exchange Folder Permissions with Aspose.Email for Java: A Step-by-Step Guide

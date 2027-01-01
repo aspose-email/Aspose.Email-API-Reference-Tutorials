@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak načítat a spravovat zprávy MAPI pomocí Aspose.Email pro .NET. Tato komplexní příručka se zabývá načítáním zpráv MAPI, vytvářením poznámek a správou souborů PST."
 "title": "Načítání a správa zpráv MAPI pomocí Aspose.Email pro .NET – Komplexní průvodce"

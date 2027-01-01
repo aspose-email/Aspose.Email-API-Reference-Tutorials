@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email を使って、Java で SMTP を使ってメールを送信する方法を学びましょう。このガイドでは、セットアップ、構成、そして安全なメールの送信について説明します。"
 "title": "Aspose.Email を使用して Java で SMTP 経由でメールを送信する方法 - 完全ガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "تعرّف على كيفية إدارة مهام البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET. يتناول هذا الدليل إعداد عميل EWS، وإنشاء مهام Exchange، وتحسين سير العمل."
 "title": "كيفية تنفيذ وتكوين عميل EWS باستخدام Aspose.Email .NET للتكامل مع Exchange Server"

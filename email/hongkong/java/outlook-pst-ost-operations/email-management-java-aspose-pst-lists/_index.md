@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "學習如何使用 Aspose.Email 在 Java 中以程式設計方式管理電子郵件。本指南涵蓋建立 PST 檔案、新增聯絡人以及管理分發清單。"
 "title": "Java 中的電子郵件管理: 使用 Aspose.Email 建立 PST 檔案和分發列表"

@@ -353,5 +353,5 @@ V: Egy ideiglenes licenc eltávolítja a kiértékelési vízjelet és a korlát
 ## Kapcsolódó útmutatók
 
 - [Fetch Emails from IMAP Server Using Aspose.Email for Java: A Step-by-Step Guide](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Master IMAP Client Initialization in Java with Aspose.Email: A Comprehensive Guide](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Master IMAP Client Initialization in Java with Aspose.Email: A Comprehensive Guide
 - [How to Backup IMAP Emails with Aspose.Email for Java: A Step-by-Step Guide](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

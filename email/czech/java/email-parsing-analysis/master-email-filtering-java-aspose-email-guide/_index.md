@@ -350,5 +350,5 @@ A: Dočasná licence odstraňuje vodoznak a omezení zkušební verze; plná lic
 ## Související tutoriály
 
 - [Stáhnout e‑maily z IMAP serveru pomocí Aspose.Email pro Java: krok za krokem](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Mistrovství inicializace IMAP klienta v Javě s Aspose.Email: komplexní průvodce](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Mistrovství inicializace IMAP klienta v Javě s Aspose.Email: komplexní průvodce
 - [Jak zálohovat IMAP e‑maily s Aspose.Email pro Java: krok za krokem](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

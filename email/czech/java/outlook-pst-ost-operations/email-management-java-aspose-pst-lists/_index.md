@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak programově spravovat e-maily v Javě pomocí Aspose.Email. Tato příručka se zabývá vytvářením souborů PST, přidáváním kontaktů a správou distribučních seznamů."
 "title": "Správa e-mailů v Javě – vytváření souborů PST a distribučních seznamů pomocí Aspose.Email"

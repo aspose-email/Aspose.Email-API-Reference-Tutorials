@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak spravovat více e-mailových účtů pomocí Aspose.Email .NET ve vašich .NET aplikacích. Tato příručka se zabývá nastavením, přístupem k poštovním schránkám a řešením problémů."
 "title": "Přístup k jiné poštovní schránce pomocí Aspose.Email .NET – Komplexní průvodce"

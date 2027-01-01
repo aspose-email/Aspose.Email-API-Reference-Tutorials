@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie załadować plik EML do obiektu MailMessage przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje konfigurację, implementację i praktyczne zastosowania."
 "title": "Ładowanie EML do MailMessage przy użyciu Aspose.Email dla .NET: Przewodnik krok po kroku"

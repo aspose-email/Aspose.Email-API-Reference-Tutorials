@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email for Java 配置 SMTP 客户端并高效地转发邮件。非常适合企业应用程序开发人员。"
 "title": "使用 Aspose.Email for Java 进行 SMTP 电子邮件转发——综合指南"

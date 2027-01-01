@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak se připojit a aktualizovat konfigurace uživatelů na serverech Microsoft Exchange pomocí Aspose.Email pro .NET a vylepšit tak možnosti správy e-mailů ve vaší aplikaci."
 "title": "Jak se připojit a aktualizovat konfiguraci Exchange Serveru pomocí Aspose.Email pro .NET – Komplexní průvodce"

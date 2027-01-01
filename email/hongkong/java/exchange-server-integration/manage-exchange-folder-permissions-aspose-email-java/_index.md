@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for Java 管理 Microsoft Exchange Server 上的資料夾權限。本逐步指南涵蓋設定、列出資料夾以及管理權限。"
 "title": "使用 Aspose.Email for Java 管理 Exchange 資料夾權限－逐步指南"

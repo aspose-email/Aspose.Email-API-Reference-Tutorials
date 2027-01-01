@@ -273,6 +273,6 @@ Aspose.Email for Java проявляет себя во многих реальн
 
 ## Связанные руководства
 
-- [Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Мастерство Aspose.Email Java: Установка пользовательских заголовков письма и отправка писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента
+- Мастерство Aspose.Email Java: Установка пользовательских заголовков письма и отправка писем через SMTP
 - [Как извлекать вложения из сообщений электронной почты с помощью Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

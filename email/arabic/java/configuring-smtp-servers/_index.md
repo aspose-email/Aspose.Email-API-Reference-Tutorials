@@ -174,4 +174,4 @@ A: لا تفرض المكتبة حدًا داخليًا للحجم؛ يجب عل
 
 - [إرسال بريد Java - اختيار خادم SMTP المناسب مع Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [كيفية إعداد عميل SMTP مع Aspose.Email for Java: دليل خطوة بخطوة](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل باستخدام SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل باستخدام SMTP

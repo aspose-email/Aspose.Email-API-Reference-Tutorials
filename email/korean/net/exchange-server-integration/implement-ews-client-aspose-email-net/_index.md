@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 이메일 작업을 효율적으로 관리하는 방법을 알아보세요. 이 가이드에서는 EWS 클라이언트 설정, Exchange 작업 생성, 워크플로 최적화에 대해 다룹니다."
 "title": "Exchange Server 통합을 위해 Aspose.Email .NET을 사용하여 EWS 클라이언트를 구현하고 구성하는 방법"

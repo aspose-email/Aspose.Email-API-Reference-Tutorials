@@ -288,4 +288,4 @@ Agora você tem um exemplo completo, de ponta a ponta, de como **create calendar
 
 - [Guia para Conectar Calendário Exchange com Aspose.Email para Java | Integração com Exchange Server](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Gerenciamento de Compromissos Exchange](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Gerenciar Permissões de Pasta Exchange com Aspose.Email para Java: Um Guia Passo a Passo](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Gerenciar Permissões de Pasta Exchange com Aspose.Email para Java: Um Guia Passo a Passo

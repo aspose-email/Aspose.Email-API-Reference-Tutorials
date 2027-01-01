@@ -287,4 +287,4 @@ Bây giờ bạn đã có một ví dụ hoàn chỉnh, từ đầu tới cuối
 
 - [Hướng dẫn kết nối lịch Exchange với Aspose.Email cho Java | Tích hợp máy chủ Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Quản lý cuộc hẹn Exchange Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Quản lý quyền thư mục Exchange với Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Quản lý quyền thư mục Exchange với Aspose.Email cho Java: Hướng dẫn từng bước

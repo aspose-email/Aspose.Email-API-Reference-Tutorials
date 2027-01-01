@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tự động hóa các yêu cầu họp với Aspose.Email cho .NET và EWS. Hợp lý hóa lịch trình, xác định các mẫu lặp lại và tối ưu hóa hiệu suất."
 "title": "Gửi yêu cầu họp EWS bằng Aspose.Email .NET: Hướng dẫn đầy đủ về tích hợp Exchange Server"

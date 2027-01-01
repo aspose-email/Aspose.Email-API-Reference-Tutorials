@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for .NET 將成員新增至 Exchange 通訊群組列表，同時保護現有聯絡人的隱私。輕鬆簡化您的電子郵件管理。"
 "title": "使用 Aspose.Email .NET 有效率地將成員新增至 Exchange 分發清單"

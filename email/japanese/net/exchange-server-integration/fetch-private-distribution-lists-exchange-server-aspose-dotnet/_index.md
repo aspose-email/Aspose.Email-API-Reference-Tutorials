@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して、Exchange サーバーからプライベート配布リストとそのメンバーを効率的に取得する方法を学びましょう。このステップバイステップガイドで、アプリケーションでのメール管理を効率化しましょう。"
 "title": "Aspose.Email for .NET を使用して Exchange Server からプライベート配布リストを取得する方法 - 包括的なガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Access Another Mailbox Using Aspose.Email .NET: A Comprehensive Guide"
 description: "Learn how to manage multiple email accounts with Aspose.Email .NET in your .NET applications. This guide covers setup, accessing mailboxes, and troubleshooting."
 date: "2025-05-30"

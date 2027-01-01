@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何在您的 .NET 應用程式中使用 Aspose.Email .NET 管理多個電子郵件帳戶。本指南涵蓋設定、存取郵箱和故障排除。"
 "title": "使用 Aspose.Email .NET 存取另一個郵箱－綜合指南"

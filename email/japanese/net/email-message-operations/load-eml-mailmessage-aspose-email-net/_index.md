@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して、EML ファイルを MailMessage オブジェクトに効率的に読み込む方法を学びます。このガイドでは、セットアップ、実装、そして実践的な応用例を解説します。"
 "title": "Aspose.Email for .NET を使用して EML を MailMessage に読み込む手順ガイド"

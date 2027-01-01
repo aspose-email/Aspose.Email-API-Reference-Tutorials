@@ -1,4 +1,5 @@
 ---
+draft: true
 date: '2026-08-11'
 description: 了解如何使用 Aspose.Email for Java 移动 PST 文件夹和邮件——一步步指南，帮助您高效移动 PST。
 keywords:

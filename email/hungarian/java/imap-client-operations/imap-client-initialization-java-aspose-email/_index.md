@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan inicializálhat és konfigurálhat hatékonyan egy IMAP klienst az Aspose.Email for Java használatával. Ismerje meg a lapozási technikákat az optimális e-mail-feldolgozáshoz."
 "title": "IMAP kliens inicializálásának elsajátítása Java nyelven az Aspose.Email segítségével – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "了解如何使用 Aspose.Email for Java 有效率地批次更新 Outlook PST 郵件。本指南涵蓋更新主題、重要性等級和自訂屬性。"
 "title": "使用 Aspose.Email for Java 批次更新 PST 郵件－綜合指南"

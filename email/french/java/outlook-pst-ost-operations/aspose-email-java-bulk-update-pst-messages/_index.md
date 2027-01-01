@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Découvrez comment mettre à jour efficacement et en masse les messages PST Outlook avec Aspose.Email pour Java. Ce guide couvre la mise à jour des sujets, des niveaux d'importance et des propriétés personnalisées."
 "title": "Mise à jour groupée des messages PST avec Aspose.Email pour Java: un guide complet"

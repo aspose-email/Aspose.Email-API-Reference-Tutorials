@@ -305,4 +305,4 @@ Sie haben nun ein vollständiges End‑zu‑Ende‑Beispiel, wie Sie **create ca
 
 - [Leitfaden zum Verbinden des Exchange‑Kalenders mit Aspose.Email für Java | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange‑Termine verwalten](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Exchange‑Ordnerberechtigungen mit Aspose.Email für Java verwalten: Eine Schritt‑für‑Schritt‑Anleitung](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Exchange‑Ordnerberechtigungen mit Aspose.Email für Java verwalten: Eine Schritt‑für‑Schritt‑Anleitung

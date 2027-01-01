@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 管理 POP3 電子郵件的刪除和復原。本指南涵蓋如何有效率地連接、刪除和復原電子郵件。"
 "title": "如何使用 Aspose.Email for .NET 刪除和撤銷 POP3 電子郵件"

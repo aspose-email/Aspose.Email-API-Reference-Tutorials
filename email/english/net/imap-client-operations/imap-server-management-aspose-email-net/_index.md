@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Complete Guide to IMAP Server Management with Aspose.Email for .NET"
 description: "Master managing emails programmatically using Aspose.Email for .NET. This comprehensive guide covers connecting, listing, and saving messages from an IMAP server."
 date: "2025-05-30"

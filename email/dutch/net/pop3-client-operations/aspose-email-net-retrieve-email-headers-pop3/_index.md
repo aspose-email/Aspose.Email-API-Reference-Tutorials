@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u e-mailheaders kunt ophalen met Aspose.Email met behulp van het POP3-protocol in .NET. Deze handleiding biedt een stapsgewijze handleiding voor ontwikkelaars."
 "title": "Hoe u e-mailheaders kunt ophalen met Aspose.Email en POP3 in .NET: een uitgebreide handleiding"

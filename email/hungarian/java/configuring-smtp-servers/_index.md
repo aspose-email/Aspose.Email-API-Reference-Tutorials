@@ -180,4 +180,4 @@ A: A könyvtár nem szab meg saját méretkorlátot; be kell tartania az SMTP sz
 
 - [E‑mail küldése Java‑val – A megfelelő SMTP kiszolgáló kiválasztása az Aspose.Email‑vel](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [SMTP kliens beállítása Aspose.Email for Java‑val: Lépésről‑lépésre útmutató](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Az Aspose.Email Java elsajátítása: Egyedi e‑mail fejlécek beállítása és e‑mailek küldése SMTP‑vel](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Az Aspose.Email Java elsajátítása: Egyedi e‑mail fejlécek beállítása és e‑mailek küldése SMTP‑vel

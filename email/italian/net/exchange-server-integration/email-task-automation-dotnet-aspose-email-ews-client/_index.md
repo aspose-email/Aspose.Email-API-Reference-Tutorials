@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come automatizzare in modo efficiente le attività di posta elettronica nelle tue applicazioni .NET utilizzando il client EWS Aspose.Email. Questa guida illustra la connessione a un server Exchange, l'invio di attività a livello di codice e l'ottimizzazione delle prestazioni."
 "title": "Automazione delle attività di posta elettronica in .NET con Aspose.Email EWS Client: una guida passo passo per l'integrazione con Exchange Server"

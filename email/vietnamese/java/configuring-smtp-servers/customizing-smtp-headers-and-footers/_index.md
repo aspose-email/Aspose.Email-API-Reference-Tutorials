@@ -211,5 +211,5 @@ client.send(message);
 ## Hướng dẫn liên quan
 
 - [Cách Thêm Tiêu Đề trong Email Java với Aspose.Email](/email/java/customizing-email-headers/)
-- [Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động của SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động của SMTP Client
 - [Tạo và Cấu Hình Mail Message Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

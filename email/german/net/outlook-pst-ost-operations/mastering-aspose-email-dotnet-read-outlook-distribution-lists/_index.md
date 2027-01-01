@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie in dieser ausführlichen Anleitung, wie Sie Verteilerlisten in Outlook-PST-Dateien mit Aspose.Email für .NET effizient lesen und verwalten. Verbessern Sie noch heute Ihre Fähigkeiten zur E-Mail-Automatisierung."
 "title": "So lesen Sie Outlook-Verteilerlisten mit Aspose.Email für .NET – Eine vollständige Anleitung"

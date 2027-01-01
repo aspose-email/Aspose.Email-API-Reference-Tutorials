@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Bemästra hanteringen av e-postmeddelanden programmatiskt med Aspose.Email för .NET. Den här omfattande guiden behandlar hur man ansluter, listar och sparar meddelanden från en IMAP-server."
 "title": "Komplett guide till IMAP-serverhantering med Aspose.Email för .NET"

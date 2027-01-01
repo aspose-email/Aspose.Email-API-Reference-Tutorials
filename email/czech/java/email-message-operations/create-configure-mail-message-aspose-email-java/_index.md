@@ -233,4 +233,4 @@ A: Navštivte [Aspose fórum](https://forum.aspose.com/c/email/10) pro pomoc od 
 
 - [Konfigurace SMTP serveru Java s Aspose.Email pro Javu](/email/java/configuring-smtp-servers/)
 - [Jak konfigurovat více SMTP serverů s Aspose.Email pro Javu](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Mistrovství v Aspose.Email Java: Nastavení vlastních e‑mailových hlaviček a odesílání e‑mailů pomocí SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mistrovství v Aspose.Email Java: Nastavení vlastních e‑mailových hlaviček a odesílání e‑mailů pomocí SMTP

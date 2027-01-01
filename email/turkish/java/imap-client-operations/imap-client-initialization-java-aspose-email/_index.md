@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak bir IMAP istemcisini nasıl verimli bir şekilde başlatacağınızı ve yapılandıracağınızı öğrenin. Optimum e-posta işleme için sayfalama tekniklerini keşfedin."
 "title": "Aspose.Email ile Java'da IMAP İstemci Başlatmada Ustalaşın Kapsamlı Bir Kılavuz"

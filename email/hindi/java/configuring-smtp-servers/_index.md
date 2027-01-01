@@ -176,4 +176,4 @@ A: लाइब्रेरी में कोई अंतर्निहि�
 
 - [Send Email Java - Aspose.Email के साथ सही SMTP सर्वर चुनें](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Aspose.Email for Java के साथ SMTP क्लाइंट सेट अप करने का तरीका: चरण‑दर‑चरण गाइड](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Aspose.Email Java में महारत: कस्टम ईमेल हेडर सेट करें और SMTP के माध्यम से ईमेल भेजें](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java में महारत: कस्टम ईमेल हेडर सेट करें और SMTP के माध्यम से ईमेल भेजें

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come connetterti in modo sicuro a un server POP3, accedere tramite SSL/TLS e recuperare le funzionalità del server con Aspose.Email per .NET. Ideale per la gestione della posta elettronica nelle applicazioni C#."
 "title": "Come connettersi e recuperare le funzionalità del server POP3 utilizzando Aspose.Email per .NET in C#"

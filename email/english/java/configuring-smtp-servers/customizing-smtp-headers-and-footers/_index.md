@@ -212,5 +212,5 @@ A: Use the SMTP settings provided by your email service provider or your organiz
 ## Related Tutorials
 
 - [How to Add Headers in Java Email with Aspose.Email](/email/java/customizing-email-headers/)
-- [How to Send Emails Using Aspose.Email in Java&#58; A Comprehensive Guide for SMTP Client Operations](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- How to Send Emails Using Aspose.Email in Java&#58; A Comprehensive Guide for SMTP Client Operations
 - [Create Configure Mail Message Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

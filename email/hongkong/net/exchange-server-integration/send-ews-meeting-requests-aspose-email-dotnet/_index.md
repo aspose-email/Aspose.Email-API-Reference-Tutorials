@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 和 EWS 自動執行會議要求。簡化日程安排，定義重複模式並最佳化效能。"
 "title": "使用 Aspose.Email .NET 傳送 EWS 會議請求－Exchange Server 整合完整指南"

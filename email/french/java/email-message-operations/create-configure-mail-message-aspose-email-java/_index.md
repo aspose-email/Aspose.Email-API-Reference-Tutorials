@@ -233,4 +233,4 @@ R : Consultez le [forum Aspose](https://forum.aspose.com/c/email/10) pour obte
 
 - [Configurer le serveur SMTP Java avec Aspose.Email pour Java](/email/java/configuring-smtp-servers/)
 - [Comment configurer plusieurs serveurs SMTP avec Aspose.Email pour Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Maîtriser Aspose.Email Java : définir des en‑têtes d’e‑mail personnalisés et envoyer des e‑mails via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Maîtriser Aspose.Email Java : définir des en‑têtes d’e‑mail personnalisés et envoyer des e‑mails via SMTP

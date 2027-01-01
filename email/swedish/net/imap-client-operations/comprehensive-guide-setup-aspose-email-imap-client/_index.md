@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du konfigurerar en Aspose.Email IMAP-klient i C# med förbättrad säkerhet. Den här omfattande guiden täcker initialisering, konfiguration och felsökning."
 "title": "Konfigurera Aspose.Email IMAP-klienten i C# – En komplett guide för .NET-utvecklare"

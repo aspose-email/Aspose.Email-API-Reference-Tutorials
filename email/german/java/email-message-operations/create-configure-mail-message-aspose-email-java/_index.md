@@ -248,4 +248,4 @@ A: Besuchen Sie das [Aspose‑Forum](https://forum.aspose.com/c/email/10) für H
 
 - [SMTP-Server in Java mit Aspose.Email für Java konfigurieren](/email/java/configuring-smtp-servers/)
 - [Wie man mehrere SMTP-Server mit Aspose.Email für Java konfiguriert](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Aspose.Email Java meistern: Benutzerdefinierte E‑Mail‑Header festlegen und E‑Mails über SMTP senden](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java meistern: Benutzerdefinierte E‑Mail‑Header festlegen und E‑Mails über SMTP senden

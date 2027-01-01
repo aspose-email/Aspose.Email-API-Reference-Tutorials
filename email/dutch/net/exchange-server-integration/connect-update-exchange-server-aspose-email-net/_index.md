@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u verbinding kunt maken met en gebruikersconfiguraties kunt bijwerken op Microsoft Exchange-servers met behulp van Aspose.Email voor .NET. Zo verbetert u de e-mailbeheermogelijkheden van uw toepassing."
 "title": "Verbinding maken en de configuratie van Exchange Server bijwerken met Aspose.Email voor .NET: een uitgebreide handleiding"

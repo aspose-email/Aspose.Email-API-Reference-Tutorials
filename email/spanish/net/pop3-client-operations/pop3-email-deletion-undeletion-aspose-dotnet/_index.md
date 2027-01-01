@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a gestionar la eliminación y recuperación de correos electrónicos POP3 con Aspose.Email para .NET. Esta guía explica cómo conectar, eliminar y recuperar correos electrónicos de forma eficiente."
 "title": "Cómo eliminar y deshacer la eliminación de correos electrónicos POP3 con Aspose.Email para .NET"

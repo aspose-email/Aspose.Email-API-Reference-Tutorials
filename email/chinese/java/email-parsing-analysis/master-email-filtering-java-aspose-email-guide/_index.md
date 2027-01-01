@@ -350,5 +350,5 @@ queryBuilder.hasNoFlags(ImapMessageFlags.keyword("custom2"));
 ## 相关教程
 
 - [使用 Aspose.Email for Java 从 IMAP 服务器获取电子邮件：分步指南](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [掌握 Java 中使用 Aspose.Email 的 IMAP 客户端初始化：全面指南](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- 掌握 Java 中使用 Aspose.Email 的 IMAP 客户端初始化：全面指南
 - [如何使用 Aspose.Email for Java 备份 IMAP 邮件：分步指南](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

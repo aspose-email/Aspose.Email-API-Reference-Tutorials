@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u Aspose.Email voor .NET gebruikt om EWS-clients te integreren in Java-applicaties. Krijg naadloos toegang tot e-mails, agenda's en contacten."
 "title": "Implementeer Exchange Web Services in Java met Aspose.Email voor .NET"

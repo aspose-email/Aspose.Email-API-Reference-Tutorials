@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan kezelheti a POP3 e-mailek törlését és visszaállítását az Aspose.Email for .NET segítségével. Ez az útmutató az e-mailek hatékony összekapcsolását, törlését és helyreállítását ismerteti."
 "title": "POP3 e-mailek törlése és visszavonása az Aspose.Email for .NET használatával"

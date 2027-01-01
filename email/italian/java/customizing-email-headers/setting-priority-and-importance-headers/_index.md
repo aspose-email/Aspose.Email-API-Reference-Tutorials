@@ -149,5 +149,5 @@ client.send(message);
 ## Tutorial correlati
 
 - [Guida completa alla personalizzazione delle intestazioni email in Java con Aspose.Email](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Padroneggiare Aspose.Email Java: impostare intestazioni email personalizzate e inviare email usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Padroneggiare Aspose.Email Java: impostare intestazioni email personalizzate e inviare email usando SMTP
 - [Aspose.Email per Java: guida completa alla creazione e invio di email via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

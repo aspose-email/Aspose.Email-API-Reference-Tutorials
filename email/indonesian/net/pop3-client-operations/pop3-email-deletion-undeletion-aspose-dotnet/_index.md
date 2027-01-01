@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengelola penghapusan dan pembatalan penghapusan email POP3 dengan Aspose.Email untuk .NET. Panduan ini mencakup cara menghubungkan, menghapus, dan memulihkan email secara efisien."
 "title": "Cara Menghapus dan Membatalkan Penghapusan Email POP3 Menggunakan Aspose.Email untuk .NET"

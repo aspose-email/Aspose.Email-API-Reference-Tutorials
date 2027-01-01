@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du konfigurerar SMTP-klienter med Aspose.Email för Java och vidarebefordrar e-post effektivt. Perfekt för utvecklare i företagsapplikationer."
 "title": "SMTP-e-postvidarebefordran med Aspose.Email för Java – en omfattande guide"

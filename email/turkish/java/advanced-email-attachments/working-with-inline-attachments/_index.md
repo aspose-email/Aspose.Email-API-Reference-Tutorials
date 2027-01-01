@@ -190,4 +190,4 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 
 - [Java Aspose Email ile Msg Dosyalarından Satır İçi Ekleri Çıkarma](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose.Email kullanarak Java'da E-posta ve Ekler Nasıl Gönderilir](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [Aspose.Email ile Java'da E-posta Gönderimi: SMTP İstemci İşlemleri İçin Kapsamlı Rehber](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Aspose.Email ile Java'da E-posta Gönderimi: SMTP İstemci İşlemleri İçin Kapsamlı Rehber

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du använder Aspose.Email för .NET för att lägga till medlemmar i Exchange-distributionslistor samtidigt som du behåller befintliga kontakter privata. Effektivisera din e-posthantering med lätthet."
 "title": "Lägg effektivt till medlemmar i Exchange-distributionslistor med Aspose.Email .NET"

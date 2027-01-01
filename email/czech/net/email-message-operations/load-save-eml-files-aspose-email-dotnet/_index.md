@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně načítat a ukládat soubory EML pomocí Aspose.Email pro .NET. Tato podrobná příručka zahrnuje instalaci, implementaci a praktické využití."
 "title": "Zvládněte načítání a ukládání souborů EML pomocí Aspose.Email pro .NET | Podrobný návod"

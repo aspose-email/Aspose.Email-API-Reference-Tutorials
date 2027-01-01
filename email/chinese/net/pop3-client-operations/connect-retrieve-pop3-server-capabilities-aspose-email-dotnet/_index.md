@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "学习如何使用 Aspose.Email for .NET 安全地连接到 POP3 服务器、使用 SSL/TLS 登录以及检索服务器功能。非常适合在 C# 应用程序中进行电子邮件管理。"
 "title": "如何在 C# 中使用 Aspose.Email for .NET 连接并检索 POP3 服务器功能"

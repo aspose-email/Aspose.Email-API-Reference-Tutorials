@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hanterar e-postuppgifter med Aspose.Email för .NET. Den här guiden beskriver hur du konfigurerar EWS-klienten, skapar Exchange-uppgifter och optimerar arbetsflöden."
 "title": "Hur man implementerar och konfigurerar EWS-klient med Aspose.Email .NET för Exchange Server-integration"

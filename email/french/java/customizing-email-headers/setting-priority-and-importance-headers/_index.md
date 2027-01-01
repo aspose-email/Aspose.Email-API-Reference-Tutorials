@@ -147,5 +147,5 @@ R : Utilisez `mailMessage.getAttachments().add(new Attachment("filePath"))`. L
 ## Tutoriels associés
 
 - [Master Customizing Email Headers in Java with Aspose.Email: A Complete Guide](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP
 - [Aspose.Email for Java: Comprehensive Guide to Creating and Sending Emails via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

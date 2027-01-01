@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Beheer e-mails programmatisch met Aspose.Email voor .NET. Deze uitgebreide handleiding behandelt het verbinden met, weergeven van en opslaan van berichten vanaf een IMAP-server."
 "title": "Volledige handleiding voor IMAP-serverbeheer met Aspose.Email voor .NET"

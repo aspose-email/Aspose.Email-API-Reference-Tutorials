@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a integrar Aspose.Email con servidores Microsoft Exchange para conectar y enumerar correos electrónicos de manera eficiente mediante .NET, mejorando las capacidades de administración de correo electrónico de su aplicación."
 "title": "Cómo conectar y listar mensajes desde un servidor Exchange usando Aspose.Email para .NET"

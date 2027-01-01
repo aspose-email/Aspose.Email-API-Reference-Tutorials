@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara menginisialisasi dan mengonfigurasi klien IMAP secara efisien menggunakan Aspose.Email untuk Java. Temukan teknik pagination untuk pemrosesan email yang optimal."
 "title": "Inisialisasi Klien IMAP Master di Java dengan Aspose.Email: Panduan Lengkap"

@@ -147,5 +147,5 @@ V: Használd a `mailMessage.getAttachments().add(new Attachment("filePath"))`-t.
 ## Kapcsolódó oktatóanyagok
 
 - [Mesteri útmutató az e‑mail fejlécek testreszabásához Java-ban az Aspose.Email segítségével: Teljes útmutató](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Az Aspose.Email Java mesterfokon: Egyéni e‑mail fejlécek beállítása és e‑mail küldése SMTP használatával](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Az Aspose.Email Java mesterfokon: Egyéni e‑mail fejlécek beállítása és e‑mail küldése SMTP használatával
 - [Aspose.Email for Java: Átfogó útmutató e‑mail üzenetek létrehozásához és SMTP-n keresztül történő küldéséhez](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

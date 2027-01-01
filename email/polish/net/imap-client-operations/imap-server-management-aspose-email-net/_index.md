@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Opanuj programowe zarządzanie wiadomościami e-mail przy użyciu Aspose.Email dla .NET. Ten kompleksowy przewodnik obejmuje łączenie, listowanie i zapisywanie wiadomości z serwera IMAP."
 "title": "Kompletny przewodnik po zarządzaniu serwerem IMAP za pomocą Aspose.Email dla .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara mengatur tajuk email khusus dan mengirim email menggunakan SMTP dengan Aspose.Email untuk Java. Tingkatkan fungsionalitas dan kemampuan pengiriman email Anda."
 "title": "Menguasai Aspose.Email Java; Mengatur Header Email Kustom dan Mengirim Email Menggunakan SMTP"

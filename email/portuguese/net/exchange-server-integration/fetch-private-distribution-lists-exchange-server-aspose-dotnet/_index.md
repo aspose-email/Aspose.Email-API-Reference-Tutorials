@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a buscar listas de distribuição privadas e seus membros de forma eficiente em um servidor Exchange usando o Aspose.Email para .NET. Simplifique o gerenciamento de e-mails em seus aplicativos com este guia passo a passo."
 "title": "Como obter listas de distribuição privadas do Exchange Server usando Aspose.Email para .NET - Um guia completo"

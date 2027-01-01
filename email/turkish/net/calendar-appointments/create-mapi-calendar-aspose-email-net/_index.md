@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak PST dosyalarında MAPI takvim randevularının nasıl oluşturulacağını ve yönetileceğini öğrenin. Bu kılavuz kurulum, uygulama ve optimizasyon ipuçlarını kapsar."
 "title": "Aspose.Email for .NET Kullanarak MAPI Takvim Randevuları Nasıl Oluşturulur ve PST Dosyalarına Nasıl Eklenir"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email を使用して、Java でプログラム的にメールを管理する方法を学びます。このガイドでは、PST ファイルの作成、連絡先の追加、配布リストの管理について説明します。"
 "title": "Javaでのメール管理 - Aspose.EmailでPSTファイルと配布リストを作成"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola email secara terprogram di Java menggunakan Aspose.Email. Panduan ini mencakup pembuatan file PST, penambahan kontak, dan pengelolaan daftar distribusi."
 "title": "Manajemen Email di Java: Buat File PST & Daftar Distribusi dengan Aspose.Email"

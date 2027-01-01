@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email for Java 高效地初始化和配置 IMAP 客户端。探索分页技术，实现最佳的电子邮件处理效果。"
 "title": "使用 Aspose.Email 掌握 Java 中的 IMAP 客户端初始化——综合指南"

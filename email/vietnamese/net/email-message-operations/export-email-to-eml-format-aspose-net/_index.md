@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tìm hiểu cách xuất email sang định dạng EML hiệu quả bằng Aspose.Email cho .NET. Hướng dẫn từng bước này bao gồm thiết lập, triển khai và các biện pháp thực hành tốt nhất."
 "title": "Xuất Email sang Định dạng EML Sử dụng Aspose.Email cho .NET: Hướng dẫn từng bước"

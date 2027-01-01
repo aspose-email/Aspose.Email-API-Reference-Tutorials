@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使って、プログラムによるメール管理をマスターしましょう。この包括的なガイドでは、IMAP サーバーへの接続、メッセージの一覧表示、保存について解説します。"
 "title": "Aspose.Email for .NET による IMAP サーバー管理の完全ガイド"

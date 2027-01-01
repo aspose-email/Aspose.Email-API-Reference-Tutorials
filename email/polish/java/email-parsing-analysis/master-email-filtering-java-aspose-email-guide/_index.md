@@ -346,5 +346,5 @@ A: Licencja tymczasowa usuwa znak wodny i ograniczenia wersji próbnej; pełna l
 ## Powiązane samouczki
 
 - [Pobierz e-maile z serwera IMAP przy użyciu Aspose.Email for Java: Przewodnik krok po kroku](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Opanuj inicjalizację klienta IMAP w Javie z Aspose.Email: Kompletny przewodnik](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Opanuj inicjalizację klienta IMAP w Javie z Aspose.Email: Kompletny przewodnik
 - [Jak wykonać kopię zapasową e-maili IMAP przy użyciu Aspose.Email for Java: Przewodnik krok po kroku](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

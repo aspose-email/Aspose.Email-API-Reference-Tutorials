@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan használhatja az Aspose.Email for .NET-et az EWS kliensek Java alkalmazásokba való integrálásához. Zökkenőmentesen hozzáférhet e-mailjeihez, naptáraihoz és névjegyeihez."
 "title": "Exchange webszolgáltatások implementálása Java nyelven az Aspose.Email for .NET segítségével"

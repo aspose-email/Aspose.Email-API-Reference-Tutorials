@@ -210,5 +210,5 @@ client.send(message);
 ## Tutoriales relacionados
 
 - [Cómo agregar encabezados en correo Java con Aspose.Email](/email/java/customizing-email-headers/)
-- [Cómo enviar correos usando Aspose.Email en Java&#58; Guía completa para operaciones del cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Cómo enviar correos usando Aspose.Email en Java&#58; Guía completa para operaciones del cliente SMTP
 - [Crear y configurar mensaje de correo Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

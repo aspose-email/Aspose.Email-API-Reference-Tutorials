@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara menghubungkan, mencantumkan folder, dan mengelola email di Microsoft Exchange Server menggunakan Aspose.Email untuk .NET. Panduan ini mencakup petunjuk langkah demi langkah, contoh kode, dan praktik terbaik."
 "title": "Konektivitas Exchange Server dengan Aspose.Email untuk .NET: Panduan Lengkap"

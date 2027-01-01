@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して Microsoft Exchange Server 上のフォルダー権限を管理する方法を学びましょう。このステップバイステップガイドでは、セットアップ、フォルダーの一覧表示、権限管理について説明します。"
 "title": "Aspose.Email for Java で Exchange フォルダーの権限を管理する - ステップバイステップガイド"

@@ -217,7 +217,7 @@ A: 연락처를 배치로 처리하고, 비동기 I/O를 사용하며, `License`
 
 - [Aspose.Email for Java를 사용한 EML을 MHT/MHTML로 변환: 종합 가이드](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Aspose.Email for Java를 사용하여 이메일을 MHTML로 로드 및 저장하는 방법: 종합 가이드](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Aspose.Email for Java로 Exchange Server 연락처 관리: 완전 가이드](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Aspose.Email for Java로 Exchange Server 연락처 관리: 완전 가이드
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

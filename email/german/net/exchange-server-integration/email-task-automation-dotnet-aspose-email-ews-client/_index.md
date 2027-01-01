@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie E-Mail-Aufgaben in Ihren .NET-Anwendungen mit dem Aspose.Email EWS-Client effizient automatisieren. Diese Anleitung behandelt die Verbindung zu einem Exchange-Server, das programmgesteuerte Senden von Aufgaben und die Leistungsoptimierung."
 "title": "Meistern Sie die Automatisierung von E-Mail-Aufgaben in .NET mit dem Aspose.Email EWS-Client – Eine Schritt-für-Schritt-Anleitung zur Exchange Server-Integration"

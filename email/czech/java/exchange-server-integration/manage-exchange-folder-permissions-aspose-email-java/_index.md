@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak spravovat oprávnění složek na serveru Microsoft Exchange Server pomocí nástroje Aspose.Email pro Javu. Tato podrobná příručka zahrnuje nastavení, zobrazení seznamu složek a správu oprávnění."
 "title": "Správa oprávnění složek Exchange pomocí Aspose.Email pro Javu – Podrobný návod"

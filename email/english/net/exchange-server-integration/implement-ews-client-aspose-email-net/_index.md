@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Implement and Configure EWS Client with Aspose.Email .NET for Exchange Server Integration"
 description: "Learn how to efficiently manage email tasks using Aspose.Email for .NET. This guide covers setting up the EWS client, creating Exchange tasks, and optimizing workflows."
 date: "2025-05-30"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du effektivt laddar en EML-fil till ett MailMessage-objekt med hjälp av Aspose.Email för .NET. Den här guiden behandlar installation, implementering och praktiska tillämpningar."
 "title": "Ladda EML till MailMessage med Aspose.Email för .NET - En steg-för-steg-guide"

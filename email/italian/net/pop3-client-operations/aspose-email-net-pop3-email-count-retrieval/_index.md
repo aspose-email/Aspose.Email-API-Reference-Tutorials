@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come recuperare in modo efficiente il conteggio delle email utilizzando Aspose.Email per .NET e il protocollo POP3. Automatizza i flussi di lavoro e semplifica la gestione delle email."
 "title": "Recupera il conteggio delle email con Aspose.Email .NET utilizzando POP3 - Una guida completa"

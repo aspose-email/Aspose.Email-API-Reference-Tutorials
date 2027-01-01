@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u vergaderverzoeken kunt automatiseren met Aspose.Email voor .NET en EWS. Stroomlijn de planning, definieer herhalingspatronen en optimaliseer de prestaties."
 "title": "EWS-vergaderverzoeken verzenden met Aspose.Email .NET: een complete handleiding voor Exchange Server-integratie"

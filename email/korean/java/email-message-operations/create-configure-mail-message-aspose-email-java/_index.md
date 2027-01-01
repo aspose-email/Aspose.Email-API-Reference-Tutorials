@@ -232,4 +232,4 @@ A: 커뮤니티 전문가와 Aspose 직원의 도움을 받으려면 [Aspose 포
 
 - [Aspose.Email for Java와 함께 SMTP 서버 구성하기](/email/java/configuring-smtp-servers/)
 - [Aspose.Email for Java로 다중 SMTP 서버 구성 방법](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java 마스터하기: 사용자 정의 이메일 헤더 설정 및 SMTP를 사용한 이메일 전송

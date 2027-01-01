@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET programmgesteuert E-Mails versenden. Diese Anleitung behandelt das Erstellen von E-Mail-Nachrichten, die Konfiguration von SMTP-Clients und die effektive Behandlung von Ausnahmen."
 "title": "Senden Sie E-Mails programmgesteuert in .NET mit Aspose.Email – Ein umfassender Leitfaden"

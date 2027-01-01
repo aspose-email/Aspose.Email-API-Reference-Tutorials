@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 Outlook PST 메시지를 효율적으로 대량 업데이트하는 방법을 알아보세요. 이 가이드에서는 제목, 중요도 및 사용자 지정 속성 업데이트에 대해 다룹니다."
 "title": "Aspose.Email for Java를 사용한 PST 메시지 대량 업데이트 - 포괄적인 가이드"

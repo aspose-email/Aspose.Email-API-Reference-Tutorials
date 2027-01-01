@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET を使用して、既存の連絡先を非公開にしたまま、Exchange の配布リストにメンバーを追加する方法を学びましょう。メール管理を簡単に効率化できます。"
 "title": "Aspose.Email .NET を使用して Exchange 配布リストにメンバーを効率的に追加する"

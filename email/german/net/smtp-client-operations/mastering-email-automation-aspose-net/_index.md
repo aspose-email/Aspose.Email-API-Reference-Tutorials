@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie die E-Mail-Verwaltung auf einem Exchange-Server mit Aspose.Email für .NET automatisieren. Diese Anleitung behandelt die Initialisierung, die Nachrichtenauflistung und das Speichern von E-Mails in Speicherströmen."
 "title": "E-Mail-Automatisierung mit Aspose.Email für .NET: SMTP-Client-Betriebshandbuch meistern"

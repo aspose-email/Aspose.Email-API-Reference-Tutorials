@@ -209,7 +209,7 @@ A: Dolgozd fel a névjegyeket kötegekben, használj aszinkron I/O‑t, és újr
 ## Kapcsolódó oktatóanyagok
 - [EML konvertálása MHT/MHTML‑re az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Hogyan töltsünk be és mentsünk e‑maileket MHTML‑ként az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Exchange Server névjegyek kezelése az Aspose.Email for Java használatával: Teljes útmutató](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Exchange Server névjegyek kezelése az Aspose.Email for Java használatával: Teljes útmutató
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

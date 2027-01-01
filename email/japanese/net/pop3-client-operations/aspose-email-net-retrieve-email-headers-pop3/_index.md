@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": ".NETでPOP3プロトコルを使用してAspose.Emailでメールヘッダーを取得する方法を習得しましょう。このガイドは、開発者向けのステップバイステップのチュートリアルです。"
 "title": "Aspose.EmailとPOP3を使って.NETでメールヘッダーを取得する方法 包括的なガイド"

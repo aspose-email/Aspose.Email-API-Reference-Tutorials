@@ -288,4 +288,4 @@ Most már rendelkezik egy teljes, vég‑től‑végig példával arra, hogyan k
 
 - [Útmutató az Exchange naptár csatlakoztatásához az Aspose.Email for Java‑val | Exchange Server integráció](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange időpontok kezelése](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Exchange mappa jogosultságok kezelése az Aspose.Email for Java‑val: lépésről‑lépésre útmutató](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Exchange mappa jogosultságok kezelése az Aspose.Email for Java‑val: lépésről‑lépésre útmutató

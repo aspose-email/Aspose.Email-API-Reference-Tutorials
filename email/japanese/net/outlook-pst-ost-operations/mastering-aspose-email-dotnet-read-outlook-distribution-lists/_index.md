@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "この詳細なガイドでは、Aspose.Email for .NET を使用して Outlook PST ファイルの配布リストを効率的に読み取り、管理する方法を学習します。今すぐメール自動化スキルを磨きましょう。"
 "title": "Aspose.Email for .NET を使用して Outlook 配布リストを読み取る方法 - 完全ガイド"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie die Kontaktverwaltung Ihres Exchange-Servers mit Aspose.Email für Java optimieren. Verbinden, abrufen und löschen Sie Kontakte effizient."
 "title": "Verwalten Sie Exchange Server-Kontakte mit Aspose.Email für Java – Eine vollständige Anleitung"

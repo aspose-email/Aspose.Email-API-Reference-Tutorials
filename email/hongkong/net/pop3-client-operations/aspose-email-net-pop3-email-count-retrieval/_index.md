@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何使用 Aspose.Email for .NET 和 POP3 協定有效率地擷取電子郵件數量。自動化工作流程並簡化您的電子郵件管理。"
 "title": "使用 Aspose.Email .NET 和 POP3 檢索電子郵件數量—綜合指南"

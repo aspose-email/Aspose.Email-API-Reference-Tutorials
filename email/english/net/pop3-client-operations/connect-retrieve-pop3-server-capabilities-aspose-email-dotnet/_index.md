@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Connect and Retrieve POP3 Server Capabilities Using Aspose.Email for .NET in C#"
 description: "Learn how to connect securely to a POP3 server, log in using SSL/TLS, and retrieve server capabilities with Aspose.Email for .NET. Ideal for email management in C# applications."
 date: "2025-05-30"

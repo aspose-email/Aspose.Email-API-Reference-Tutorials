@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbindung zu einem IMAP-Server herstellen und E-Mails mit Groß- und Kleinschreibung filtern. Verbessern Sie Ihre E-Mail-Verwaltung mit dieser Schritt-für-Schritt-Anleitung."
 "title": "Meistern Sie die E-Mail-Verwaltung: Verbinden und filtern Sie IMAP-E-Mails mit Aspose.Email für .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-postaları doğrudan özel dağıtım listelerine nasıl etkili bir şekilde göndereceğinizi öğrenin; yapılandırmayı ve güvenli ağ kimlik bilgilerinin kurulumunu ele alın."
 "title": "Aspose.Email for .NET Kullanarak Özel Dağıtım Listelerine E-postalar Nasıl Gönderilir (SMTP İstemci İşlemleri)"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan küldhet hatékonyan e-maileket közvetlenül privát terjesztési listákra az Aspose.Email for .NET használatával, beleértve a konfigurációt és a biztonságos hálózati hitelesítő adatok beállítását."
 "title": "E-mailek küldése privát terjesztési listákra az Aspose.Email for .NET használatával (SMTP kliensműveletek)"

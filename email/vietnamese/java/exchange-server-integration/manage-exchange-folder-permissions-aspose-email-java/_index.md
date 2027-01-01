@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý quyền thư mục trên Microsoft Exchange Server bằng Aspose.Email for Java. Hướng dẫn từng bước này bao gồm thiết lập, liệt kê thư mục và quản lý quyền."
 "title": "Quản lý quyền thư mục Exchange với Aspose.Email cho Java: Hướng dẫn từng bước"

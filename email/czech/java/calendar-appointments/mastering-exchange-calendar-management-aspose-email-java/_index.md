@@ -286,4 +286,4 @@ Nyní máte kompletní, end‑to‑end příklad, jak vytvořit aplikace **creat
 
 - [Průvodce připojením Exchange kalendáře s Aspose.Email pro Java | Integrace serveru Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Správa schůzek Aspose Email Java Exchange](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Správa oprávnění složek Exchange s Aspose.Email pro Java: Krok za krokem průvodce](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Správa oprávnění složek Exchange s Aspose.Email pro Java: Krok za krokem průvodce

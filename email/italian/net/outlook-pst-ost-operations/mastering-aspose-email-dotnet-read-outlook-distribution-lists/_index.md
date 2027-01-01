@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come leggere e gestire in modo efficiente le liste di distribuzione nei file PST di Outlook utilizzando Aspose.Email per .NET con questa guida dettagliata. Migliora le tue competenze di automazione delle email oggi stesso."
 "title": "Come leggere gli elenchi di distribuzione di Outlook utilizzando Aspose.Email per .NET: una guida completa"

@@ -350,5 +350,5 @@ A: Una licenza temporanea rimuove il watermark di valutazione e i limiti; una li
 ## Tutorial correlati
 
 - [Recupera email dal server IMAP usando Aspose.Email per Java: Guida passo passo](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Padroneggia l'inizializzazione del client IMAP in Java con Aspose.Email: Guida completa](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Padroneggia l'inizializzazione del client IMAP in Java con Aspose.Email: Guida completa
 - [Come eseguire il backup delle email IMAP con Aspose.Email per Java: Guida passo passo](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "How to Securely Connect to Exchange Server Using Aspose.Email for .NET"
 description: "Learn how to establish a secure SSL connection to your Exchange server using the Aspose.Email library in a .NET environment, ensuring safe email communications."
 date: "2025-05-30"

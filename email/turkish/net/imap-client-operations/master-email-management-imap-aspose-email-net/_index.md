@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak bir IMAP sunucusuna bağlanmayı ve e-postaları büyük/küçük harfe duyarlı aramalarla filtrelemeyi öğrenin. Bu adım adım kılavuzla e-posta yönetimi becerilerinizi geliştirin."
 "title": "Master E-posta Yönetimi: Aspose.Email for .NET Kullanarak IMAP E-postalarını Bağlayın ve Filtreleyin"

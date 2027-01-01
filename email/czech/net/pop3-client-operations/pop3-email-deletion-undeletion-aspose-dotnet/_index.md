@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak spravovat mazání a obnovu smazaných e-mailů POP3 pomocí Aspose.Email pro .NET. Tato příručka se zabývá efektivním připojováním, mazáním a obnovou e-mailů."
 "title": "Jak odstranit a vrátit zpět odstranění e-mailů POP3 pomocí Aspose.Email pro .NET"

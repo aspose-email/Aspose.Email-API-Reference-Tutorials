@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email for Java 简化 Exchange 服务器联系人管理。高效地连接、检索和删除联系人。"
 "title": "使用 Aspose.Email for Java 管理 Exchange Server 联系人——完整指南"

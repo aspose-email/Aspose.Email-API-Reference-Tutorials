@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak používat Aspose.Email pro .NET k přidávání členů do distribučních seznamů Exchange a zároveň zachovat soukromí stávajících kontaktů. Zjednodušte si správu e-mailů s lehkostí."
 "title": "Efektivní přidávání členů do distribučních seznamů Exchange pomocí Aspose.Email .NET"

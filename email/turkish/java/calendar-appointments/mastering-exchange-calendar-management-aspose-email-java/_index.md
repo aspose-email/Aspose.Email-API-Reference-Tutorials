@@ -288,4 +288,4 @@ Artık Aspose.Email for Java kullanarak **create calendar folder java** uygulama
 
 - [Aspose.Email for Java ile Exchange Takvim Bağlantısı Rehberi | Exchange Server Entegrasyonu](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange Randevu Yönetimi](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Aspose.Email for Java ile Exchange Klasör İzinlerini Yönetme: Adım Adım Rehber](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Aspose.Email for Java ile Exchange Klasör İzinlerini Yönetme: Adım Adım Rehber

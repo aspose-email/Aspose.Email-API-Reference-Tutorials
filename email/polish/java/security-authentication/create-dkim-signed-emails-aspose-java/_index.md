@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak wdrażać i wysyłać wiadomości e-mail podpisane DKIM przy użyciu Aspose.Email dla Java. Zwiększ bezpieczeństwo wiadomości e-mail dzięki temu przewodnikowi krok po kroku."
 "title": "Jak tworzyć wiadomości e-mail podpisane DKIM przy użyciu Aspose.Email dla Java? Kompleksowy przewodnik"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak odesílat e-maily pomocí Aspose.Email v Javě, s tímto komplexním průvodcem. Objevte kroky nastavení, připojení a integrace pro efektivní automatizaci e-mailů."
 "title": "Jak odesílat e-maily pomocí Aspose.Email v Javě – Komplexní průvodce operacemi SMTP klienta"

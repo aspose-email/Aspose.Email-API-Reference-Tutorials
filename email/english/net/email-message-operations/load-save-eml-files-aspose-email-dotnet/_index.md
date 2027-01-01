@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master Loading and Saving EML Files with Aspose.Email for .NET | Step-by-Step Guide"
 description: "Learn how to efficiently load and save EML files using Aspose.Email for .NET. This step-by-step guide covers installation, implementation, and practical uses."
 date: "2025-05-29"

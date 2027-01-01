@@ -211,5 +211,5 @@ A: Använd de SMTP‑inställningar som din e‑posttjänstleverantör eller din
 ## Relaterade handledningar
 
 - [Hur man lägger till rubriker i Java‑e‑post med Aspose.Email](/email/java/customizing-email-headers/)
-- [Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer
 - [Skapa och konfigurera e‑postmeddelande Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

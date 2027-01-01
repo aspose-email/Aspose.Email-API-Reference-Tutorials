@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "POP3 sunucusuna güvenli bir şekilde nasıl bağlanacağınızı, SSL/TLS kullanarak nasıl oturum açacağınızı ve Aspose.Email for .NET ile sunucu yeteneklerini nasıl alacağınızı öğrenin. C# uygulamalarında e-posta yönetimi için idealdir."
 "title": "Aspose.Email for .NET'i C# ile kullanarak POP3 Sunucusu Yeteneklerine Nasıl Bağlanılır ve Alınır"

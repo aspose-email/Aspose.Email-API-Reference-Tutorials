@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie SMTP-Clients mit Aspose.Email für Java konfigurieren und E-Mails effizient weiterleiten. Ideal für Entwickler von Unternehmensanwendungen."
 "title": "SMTP-E-Mail-Weiterleitung mit Aspose.Email für Java – Ein umfassender Leitfaden"

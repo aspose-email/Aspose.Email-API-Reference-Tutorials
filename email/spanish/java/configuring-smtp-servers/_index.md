@@ -178,4 +178,4 @@ Aprende a integrar múltiples servidores SMTP sin problemas con Aspose.Email for
 
 - [Enviar correo Java - Elegir el servidor SMTP adecuado con Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Cómo configurar un cliente SMTP con Aspose.Email for Java: Guía paso a paso](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Dominar Aspose.Email Java: Configurar encabezados de correo personalizados y enviar correos usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Dominar Aspose.Email Java: Configurar encabezados de correo personalizados y enviar correos usando SMTP

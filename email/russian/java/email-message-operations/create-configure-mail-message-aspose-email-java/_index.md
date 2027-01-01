@@ -233,4 +233,4 @@ try {
 
 - [Настройка SMTP‑сервера Java с Aspose.Email для Java](/email/java/configuring-smtp-servers/)
 - [Как настроить несколько SMTP‑серверов с Aspose.Email для Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Мастерство Aspose.Email Java: установка пользовательских заголовков письма и отправка через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Мастерство Aspose.Email Java: установка пользовательских заголовков письма и отправка через SMTP

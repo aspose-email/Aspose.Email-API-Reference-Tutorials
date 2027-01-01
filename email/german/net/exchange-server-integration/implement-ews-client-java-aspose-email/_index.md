@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET EWS-Clients in Java-Anwendungen integrieren. Greifen Sie nahtlos auf E-Mails, Kalender und Kontakte zu."
 "title": "Implementieren Sie Exchange-Webdienste in Java mit Aspose.Email für .NET"

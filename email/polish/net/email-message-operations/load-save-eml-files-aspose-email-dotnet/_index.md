@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak skutecznie ładować i zapisywać pliki EML za pomocą Aspose.Email dla .NET. Ten przewodnik krok po kroku obejmuje instalację, implementację i praktyczne zastosowania."
 "title": "Opanuj ładowanie i zapisywanie plików EML za pomocą Aspose.Email dla .NET | Przewodnik krok po kroku"

@@ -233,4 +233,4 @@ A: Bezoek het [Aspose‑forum](https://forum.aspose.com/c/email/10) voor hulp va
 
 - [SMTP‑server configureren Java met Aspose.Email voor Java](/email/java/configuring-smtp-servers/)
 - [Hoe meerdere SMTP‑servers te configureren met Aspose.Email voor Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Aspose.Email Java beheersen: aangepaste e‑mailheaders instellen en e‑mails verzenden via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java beheersen: aangepaste e‑mailheaders instellen en e‑mails verzenden via SMTP

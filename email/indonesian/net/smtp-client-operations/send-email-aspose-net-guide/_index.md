@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengirim email secara terprogram dengan Aspose.Email untuk .NET. Panduan ini mencakup pembuatan pesan email, konfigurasi klien SMTP, dan penanganan pengecualian secara efektif."
 "title": "Kirim Email Secara Terprogram dalam .NET menggunakan Aspose.Email: Panduan Lengkap"

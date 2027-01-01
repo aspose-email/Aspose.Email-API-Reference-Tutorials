@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aprenda a gerenciar permissões de pasta no Microsoft Exchange Server usando o Aspose.Email para Java. Este guia passo a passo aborda a configuração, a listagem de pastas e o gerenciamento de permissões."
 "title": "Gerenciar permissões de pastas do Exchange com Aspose.Email para Java - Um guia passo a passo"

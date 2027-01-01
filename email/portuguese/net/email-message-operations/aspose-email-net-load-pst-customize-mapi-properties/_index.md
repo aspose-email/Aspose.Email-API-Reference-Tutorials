@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a gerenciar dados de e-mail com eficiência usando o Aspose.Email para .NET, carregando arquivos PST e personalizando propriedades MAPI. Aprimore seus aplicativos .NET hoje mesmo."
 "title": "Gerenciamento de e-mail mestre - Carregue arquivos PST e personalize propriedades MAPI com Aspose.Email .NET"

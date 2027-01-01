@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET でPSTファイルの読み込みとMAPIプロパティのカスタマイズを行い、メールデータを効果的に管理する方法を学びましょう。今すぐ.NETアプリケーションを強化しましょう。"
 "title": "Aspose.Email .NET でメール管理をマスターする: PST ファイルの読み込みと MAPI プロパティのカスタマイズ"

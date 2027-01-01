@@ -218,7 +218,7 @@ A: Обрабатывайте контакты пакетами, использ�
 
 - [Конвертация EML в MHT/MHTML с помощью Aspose.Email для Java: Полное руководство](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Как загрузить и сохранить письма как MHTML с помощью Aspose.Email для Java: Полное руководство](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Управление контактами Exchange Server с Aspose.Email для Java: Полное руководство](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Управление контактами Exchange Server с Aspose.Email для Java: Полное руководство
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

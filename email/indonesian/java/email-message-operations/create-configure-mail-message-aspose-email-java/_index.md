@@ -234,4 +234,4 @@ A: Kunjungi [forum Aspose](https://forum.aspose.com/c/email/10) untuk bantuan da
 
 - [Konfigurasi Server SMTP Java dengan Aspose.Email untuk Java](/email/java/configuring-smtp-servers/)
 - [Cara Mengkonfigurasi Beberapa Server SMTP dengan Aspose.Email untuk Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Menguasai Aspose.Email Java: Menetapkan Header Email Kustom dan Mengirim Email Menggunakan SMTP

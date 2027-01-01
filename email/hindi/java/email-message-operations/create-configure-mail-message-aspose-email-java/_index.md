@@ -233,4 +233,4 @@ A: मदद के लिए [Aspose forum](https://forum.aspose.com/c/email/10
 
 - [Aspose.Email for Java के साथ SMTP सर्वर कॉन्फ़िगर करें Java में](/email/java/configuring-smtp-servers/)
 - [Aspose.Email for Java के साथ कई SMTP सर्वर कैसे कॉन्फ़िगर करें](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
-- [Aspose.Email Java में महारत: कस्टम ईमेल हेडर सेट करें और SMTP का उपयोग करके ईमेल भेजें](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java में महारत: कस्टम ईमेल हेडर सेट करें और SMTP का उपयोग करके ईमेल भेजें

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET ile POP3 e-posta silme ve silme geri alma işlemlerini nasıl yöneteceğinizi öğrenin. Bu kılavuz, e-postaları verimli bir şekilde bağlamayı, silmeyi ve kurtarmayı kapsar."
 "title": "Aspose.Email for .NET Kullanılarak POP3 E-postalarının Silinmesi ve Silinmesinin Geri Alınması"

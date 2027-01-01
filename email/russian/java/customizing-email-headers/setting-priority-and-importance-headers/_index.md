@@ -151,5 +151,5 @@ client.send(message);
 ## Связанные руководства
 
 - [Мастерская по настройке заголовков электронной почты в Java с Aspose.Email: Полное руководство](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
-- [Освоение Aspose.Email Java: Установка пользовательских заголовков и отправка писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Освоение Aspose.Email Java: Установка пользовательских заголовков и отправка писем через SMTP
 - [Aspose.Email for Java: Полное руководство по созданию и отправке писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)

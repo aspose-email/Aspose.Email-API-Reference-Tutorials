@@ -286,4 +286,4 @@ public class UpdateAppointment {
 
 - [使用 Aspose.Email for Java 連接 Exchange 行事曆的指南 | Exchange Server 整合](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange 約會管理](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [使用 Aspose.Email for Java 管理 Exchange 資料夾權限：逐步指南](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- 使用 Aspose.Email for Java 管理 Exchange 資料夾權限：逐步指南

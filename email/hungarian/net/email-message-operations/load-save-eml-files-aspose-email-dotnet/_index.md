@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan tölthet be és menthet hatékonyan EML fájlokat az Aspose.Email for .NET használatával. Ez a lépésről lépésre szóló útmutató a telepítést, a megvalósítást és a gyakorlati felhasználást ismerteti."
 "title": "EML fájlok betöltésének és mentésének elsajátítása az Aspose.Email for .NET segítségével | Lépésről lépésre útmutató"

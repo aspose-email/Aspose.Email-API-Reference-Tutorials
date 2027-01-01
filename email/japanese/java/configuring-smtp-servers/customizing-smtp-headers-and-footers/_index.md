@@ -209,5 +209,5 @@ A: ご利用のメールサービスプロバイダーまたは組織の IT 部�
 ## 関連チュートリアル
 
 - [Java Emailでヘッダーを追加する方法（Aspose.Email）](/email/java/customizing-email-headers/)
-- [Aspose.Email を使用した Java でのメール送信方法：SMTP クライアント操作の包括的ガイド](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Aspose.Email を使用した Java でのメール送信方法：SMTP クライアント操作の包括的ガイド
 - [メールメッセージの作成と構成（Aspose Email Java）](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

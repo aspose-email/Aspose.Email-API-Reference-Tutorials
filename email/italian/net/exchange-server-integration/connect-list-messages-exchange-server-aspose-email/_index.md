@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come integrare Aspose.Email con i server Microsoft Exchange per connetterti ed elencare in modo efficiente le email tramite .NET, migliorando le capacità di gestione della posta elettronica della tua applicazione."
 "title": "Come connettersi ed elencare i messaggi da un server Exchange utilizzando Aspose.Email per .NET"

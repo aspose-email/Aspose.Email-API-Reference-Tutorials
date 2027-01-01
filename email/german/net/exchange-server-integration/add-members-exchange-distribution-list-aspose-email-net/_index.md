@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET Mitglieder zu Exchange-Verteilerlisten hinzufügen und gleichzeitig bestehende Kontakte privat halten. Optimieren Sie Ihr E-Mail-Management im Handumdrehen."
 "title": "Fügen Sie mit Aspose.Email .NET effizient Mitglieder zu Exchange-Verteilerlisten hinzu"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Erfahren Sie in dieser umfassenden Anleitung, wie Sie E-Mails mit Aspose.Email in Java versenden. Entdecken Sie Einrichtungs-, Verbindungs- und Integrationsschritte für eine effiziente E-Mail-Automatisierung."
 "title": "So senden Sie E-Mails mit Aspose.Email in Java: Ein umfassender Leitfaden für SMTP-Client-Operationen"

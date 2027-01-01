@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Apprenez à vous connecter à un serveur IMAP et à filtrer vos e-mails avec des recherches sensibles à la casse grâce à Aspose.Email pour .NET. Améliorez vos compétences en gestion des e-mails grâce à ce guide étape par étape."
 "title": "Maîtrisez la gestion des e-mails: connectez et filtrez les e-mails IMAP avec Aspose.Email pour .NET"

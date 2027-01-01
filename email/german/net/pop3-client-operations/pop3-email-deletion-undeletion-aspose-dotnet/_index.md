@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie POP3-E-Mail-Löschungen und -Wiederherstellungen mit Aspose.Email für .NET verwalten. Diese Anleitung beschreibt das effiziente Verbinden, Löschen und Wiederherstellen von E-Mails."
 "title": "So löschen und machen Sie das Löschen von POP3-E-Mails mit Aspose.Email für .NET rückgängig"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Học cách kết nối với máy chủ IMAP và lọc email bằng tìm kiếm phân biệt chữ hoa chữ thường bằng Aspose.Email cho .NET. Nâng cao kỹ năng quản lý email của bạn với hướng dẫn từng bước này."
 "title": "Quản lý Email chính: Kết nối và lọc Email IMAP bằng Aspose.Email cho .NET"

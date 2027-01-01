@@ -212,5 +212,5 @@ A: Используйте настройки SMTP, предоставленны�
 ## Связанные руководства
 
 - [Как добавить заголовки в Java Email с Aspose.Email](/email/java/customizing-email-headers/)
-- [Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента
 - [Создание и настройка MailMessage Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "EWS istemcilerini Java uygulamalarına entegre etmek için Aspose.Email for .NET'i nasıl kullanacağınızı öğrenin. E-postalara, takvimlere ve kişilere sorunsuz bir şekilde erişin."
 "title": "Aspose.Email for .NET ile Java'da Exchange Web Hizmetlerini Uygulayın"

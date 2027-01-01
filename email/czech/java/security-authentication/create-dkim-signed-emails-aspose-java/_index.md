@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak implementovat a odesílat e-maily podepsané pomocí DKIM pomocí Aspose.Email pro Javu. Zvyšte zabezpečení e-mailů pomocí tohoto podrobného návodu."
 "title": "Jak vytvořit e-maily podepsané DKIM pomocí Aspose.Email pro Javu – Komplexní průvodce"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan automatizálhatja az e-mail-kezelést egy Exchange szerveren az Aspose.Email for .NET használatával. Ez az útmutató az inicializálást, az üzenetek listázását és az e-mailek memóriafolyamokba mentését tárgyalja."
 "title": "Az e-mail automatizálás elsajátítása az Aspose.Email for .NET SMTP klienssel – Működési útmutató"

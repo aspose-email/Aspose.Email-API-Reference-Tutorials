@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig hur du hanterar mappbehörigheter på Microsoft Exchange Server med Aspose.Email för Java. Den här steg-för-steg-guiden beskriver installation, lista mappar och hantering av behörigheter."
 "title": "Hantera Exchange-mappbehörigheter med Aspose.Email för Java - En steg-för-steg-guide"

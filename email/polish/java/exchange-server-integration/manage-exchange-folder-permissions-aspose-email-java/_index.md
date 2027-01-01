@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak zarządzać uprawnieniami folderów na serwerze Microsoft Exchange Server przy użyciu Aspose.Email for Java. Ten przewodnik krok po kroku obejmuje konfigurację, wyświetlanie folderów i zarządzanie uprawnieniami."
 "title": "Zarządzanie uprawnieniami do folderów Exchange za pomocą Aspose.Email dla Java – przewodnik krok po kroku"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Ismerje meg, hogyan kezelhet több e-mail fiókot az Aspose.Email .NET segítségével .NET alkalmazásaiban. Ez az útmutató a beállítást, a postaládák elérését és a hibaelhárítást ismerteti."
 "title": "Hozzáférés egy másik postaládához az Aspose.Email .NET használatával – Átfogó útmutató"

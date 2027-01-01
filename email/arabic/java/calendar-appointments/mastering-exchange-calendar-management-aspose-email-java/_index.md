@@ -286,4 +286,4 @@ public class UpdateAppointment {
 
 - [دليل ربط تقويم Exchange مع Aspose.Email for Java | تكامل خادم Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [إدارة مواعيد Exchange في Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [إدارة أذونات مجلد Exchange باستخدام Aspose.Email for Java: دليل خطوة بخطوة](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- إدارة أذونات مجلد Exchange باستخدام Aspose.Email for Java: دليل خطوة بخطوة

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du automatiserar e-posthantering på en Exchange-server med Aspose.Email för .NET. Den här guiden behandlar initialisering, meddelandelistning och sparande av e-postmeddelanden i minnesströmmar."
 "title": "Bemästra e-postautomation med Aspose.Email för .NET SMTP-klientdriftsguide"

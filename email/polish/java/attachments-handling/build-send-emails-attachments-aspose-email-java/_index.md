@@ -277,6 +277,6 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy dla **wysyłać e‑ma
 
 ## Powiązane samouczki
 
-- [Jak wysyłać e‑maile przy użyciu Aspose.Email w Javie: Kompletny przewodnik po operacjach klienta SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [Mistrzostwo Aspose.Email Java: Ustawianie niestandardowych nagłówków e‑mail i wysyłanie e‑maili przy użyciu SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Jak wysyłać e‑maile przy użyciu Aspose.Email w Javie: Kompletny przewodnik po operacjach klienta SMTP
+- Mistrzostwo Aspose.Email Java: Ustawianie niestandardowych nagłówków e‑mail i wysyłanie e‑maili przy użyciu SMTP
 - [Jak wyodrębnić załączniki e‑mail z wiadomości przy użyciu Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

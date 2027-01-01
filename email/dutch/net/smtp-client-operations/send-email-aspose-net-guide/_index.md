@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u programmatisch e-mails kunt verzenden met Aspose.Email voor .NET. Deze handleiding behandelt het maken van e-mailberichten, het configureren van SMTP-clients en het effectief afhandelen van uitzonderingen."
 "title": "E-mails programmatisch verzenden in .NET met Aspose.Email: een uitgebreide handleiding"

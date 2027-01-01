@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java を使用して Outlook PST メッセージを効率的に一括更新する方法を学びましょう。このガイドでは、件名、重要度、カスタムプロパティの更新について説明します。"
 "title": "Aspose.Email for Java で PST メッセージを一括更新する包括的なガイド"

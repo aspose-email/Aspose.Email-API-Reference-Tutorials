@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET kullanarak e-postaları programatik olarak yönetme konusunda uzmanlaşın. Bu kapsamlı kılavuz, bir IMAP sunucusundan mesajları bağlamayı, listelemeyi ve kaydetmeyi kapsar."
 "title": "Aspose.Email for .NET ile IMAP Sunucu Yönetimine İlişkin Tam Kılavuz"

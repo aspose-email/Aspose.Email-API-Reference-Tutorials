@@ -288,4 +288,4 @@ Ahora tienes un ejemplo completo, de extremo a extremo, de cómo crear aplicacio
 
 - [Guía para conectar el calendario de Exchange con Aspose.Email para Java | Integración de Server Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Gestión de citas de Exchange en Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-- [Administrar permisos de carpetas de Exchange con Aspose.Email para Java: Guía paso a paso](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
+- Administrar permisos de carpetas de Exchange con Aspose.Email para Java: Guía paso a paso

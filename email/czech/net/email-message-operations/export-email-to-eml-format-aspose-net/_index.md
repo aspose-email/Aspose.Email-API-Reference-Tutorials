@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak efektivně exportovat e-maily do formátu EML pomocí Aspose.Email pro .NET. Tato podrobná příručka zahrnuje nastavení, implementaci a osvědčené postupy."
 "title": "Export e-mailů do formátu EML pomocí Aspose.Email pro .NET – Podrobný návod"

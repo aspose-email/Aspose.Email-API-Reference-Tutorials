@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Dowiedz się, jak używać Aspose.Email dla .NET, aby dodawać członków do list dystrybucyjnych Exchange, zachowując jednocześnie prywatność istniejących kontaktów. Usprawnij zarządzanie pocztą e-mail z łatwością."
 "title": "Efektywne dodawanie członków do list dystrybucyjnych programu Exchange przy użyciu Aspose.Email .NET"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a enviar correos electrónicos programáticamente con Aspose.Email para .NET. Esta guía explica cómo crear mensajes de correo electrónico, configurar clientes SMTP y gestionar excepciones eficazmente."
 "title": "Enviar correos electrónicos programáticamente en .NET con Aspose.Email: una guía completa"

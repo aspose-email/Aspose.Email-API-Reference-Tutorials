@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 구현하고 전송하는 방법을 알아보세요. 이 단계별 가이드를 통해 이메일 보안을 강화하세요."
 "title": "Aspose.Email for Java를 사용하여 DKIM 서명 이메일을 만드는 방법: 종합 가이드"

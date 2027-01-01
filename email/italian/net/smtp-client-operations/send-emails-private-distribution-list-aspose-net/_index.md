@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Scopri come inviare in modo efficiente e-mail direttamente a liste di distribuzione private utilizzando Aspose.Email per .NET, illustrando la configurazione e l'impostazione delle credenziali di rete sicura."
 "title": "Come inviare e-mail a elenchi di distribuzione privati utilizzando Aspose.Email per .NET (operazioni client SMTP)"

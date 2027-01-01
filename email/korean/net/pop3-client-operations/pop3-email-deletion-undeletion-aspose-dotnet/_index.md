@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET을 사용하여 POP3 이메일 삭제 및 복구를 관리하는 방법을 알아보세요. 이 가이드에서는 이메일을 효율적으로 연결, 삭제 및 복구하는 방법을 다룹니다."
 "title": "Aspose.Email for .NET을 사용하여 POP3 이메일을 삭제하고 삭제 취소하는 방법"

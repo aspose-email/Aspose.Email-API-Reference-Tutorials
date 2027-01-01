@@ -350,5 +350,5 @@ A: Giấy phép tạm thời loại bỏ watermark và giới hạn đánh giá;
 ## Hướng dẫn liên quan
 
 - [Lấy email từ máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Thành thạo khởi tạo khách hàng IMAP trong Java với Aspose.Email: Hướng dẫn toàn diện](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Thành thạo khởi tạo khách hàng IMAP trong Java với Aspose.Email: Hướng dẫn toàn diện
 - [Cách sao lưu email IMAP với Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

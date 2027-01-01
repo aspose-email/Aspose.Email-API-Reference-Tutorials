@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara membuat koneksi SSL aman ke server Exchange Anda menggunakan pustaka Aspose.Email di lingkungan .NET, yang memastikan komunikasi email aman."
 "title": "Cara Terhubung dengan Aman ke Exchange Server Menggunakan Aspose.Email untuk .NET"

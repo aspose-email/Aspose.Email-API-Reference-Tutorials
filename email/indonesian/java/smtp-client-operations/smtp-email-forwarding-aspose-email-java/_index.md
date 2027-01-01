@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara mengonfigurasi klien SMTP dengan Aspose.Email untuk Java dan meneruskan email secara efisien. Ideal untuk pengembang dalam aplikasi perusahaan."
 "title": "Penerusan Email SMTP Menggunakan Aspose.Email untuk Java; Panduan Lengkap"

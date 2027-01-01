@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak skutecznie wysyłać wiadomości e-mail bezpośrednio na prywatne listy dystrybucyjne, korzystając z Aspose.Email for .NET. Omówiono w nim konfigurację oraz ustawienia bezpiecznych danych uwierzytelniających sieci."
 "title": "Jak wysyłać wiadomości e-mail na prywatne listy dystrybucyjne przy użyciu Aspose.Email dla .NET (operacje klienta SMTP)"

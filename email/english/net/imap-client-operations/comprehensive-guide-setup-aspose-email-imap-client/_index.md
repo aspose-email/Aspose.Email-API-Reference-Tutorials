@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Setting Up Aspose.Email IMAP Client in C#: A Complete Guide for .NET Developers"
 description: "Learn how to set up an Aspose.Email IMAP client in C# with enhanced security. This comprehensive guide covers initialization, configuration, and troubleshooting."
 date: "2025-05-30"

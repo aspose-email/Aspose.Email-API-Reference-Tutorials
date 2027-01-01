@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak efektivně číst a spravovat distribuční seznamy v souborech PST aplikace Outlook pomocí Aspose.Email pro .NET s tímto podrobným průvodcem. Vylepšete si své dovednosti v automatizaci e-mailů ještě dnes."
 "title": "Jak číst distribuční seznamy Outlooku pomocí Aspose.Email pro .NET – kompletní průvodce"

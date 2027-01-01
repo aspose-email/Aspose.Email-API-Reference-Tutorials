@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Dowiedz się, jak zautomatyzować zarządzanie pocztą e-mail na serwerze Exchange przy użyciu Aspose.Email dla .NET. Ten przewodnik obejmuje inicjalizację, wyświetlanie wiadomości i zapisywanie wiadomości e-mail w strumieniach pamięci."
 "title": "Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email for .NET: Podręcznik dotyczący operacji klienta SMTP"

@@ -204,7 +204,7 @@ MailMessage eml = msg.toMailMessage(op);
 ## دروس ذات صلة
 - [تحويل EML إلى MHT/MHTML باستخدام Aspose.Email للغة Java: دليل شامل](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [كيفية تحميل وحفظ رسائل البريد كملفات MHTML باستخدام Aspose.Email للغة Java: دليل شامل](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [إدارة جهات اتصال خادم Exchange باستخدام Aspose.Email للغة Java: دليل كامل](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- إدارة جهات اتصال خادم Exchange باستخدام Aspose.Email للغة Java: دليل كامل
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

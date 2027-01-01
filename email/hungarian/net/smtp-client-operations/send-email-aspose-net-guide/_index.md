@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tanulja meg, hogyan küldhet programozottan e-maileket az Aspose.Email for .NET segítségével. Ez az útmutató az e-mailek létrehozását, az SMTP-kliensek konfigurálását és a kivételek hatékony kezelését ismerteti."
 "title": "E-mailek programozott küldése .NET-ben az Aspose.Email használatával – Átfogó útmutató"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du laddar och hanterar MAPI-meddelanden med Aspose.Email för .NET. Den här omfattande guiden behandlar hur du laddar MAPI-meddelanden, skapar anteckningar och hanterar PST-filer."
 "title": "Ladda och hantera MAPI-meddelanden med Aspose.Email för .NET – en omfattande guide"

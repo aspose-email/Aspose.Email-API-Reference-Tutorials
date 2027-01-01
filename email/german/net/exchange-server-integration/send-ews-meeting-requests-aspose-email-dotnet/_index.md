@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie Besprechungsanfragen mit Aspose.Email für .NET und EWS automatisieren. Optimieren Sie die Terminplanung, definieren Sie Wiederholungsmuster und optimieren Sie die Leistung."
 "title": "Senden Sie EWS-Besprechungsanfragen mit Aspose.Email .NET – Ein vollständiger Leitfaden zur Exchange Server-Integration"

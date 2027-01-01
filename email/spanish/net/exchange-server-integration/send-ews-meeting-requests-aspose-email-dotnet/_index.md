@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a automatizar las solicitudes de reunión con Aspose.Email para .NET y EWS. Optimice la programación, defina patrones de recurrencia y optimice el rendimiento."
 "title": "Enviar solicitudes de reunión de EWS mediante Aspose.Email .NET: una guía completa para la integración de Exchange Server"

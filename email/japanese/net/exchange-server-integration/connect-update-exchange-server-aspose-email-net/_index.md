@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aspose.Email for .NET を使用して Microsoft Exchange Server に接続し、ユーザー構成を更新して、アプリケーションの電子メール管理機能を強化する方法を学習します。"
 "title": "Aspose.Email for .NET を使用して Exchange Server 構成に接続および更新する方法 包括的なガイド"

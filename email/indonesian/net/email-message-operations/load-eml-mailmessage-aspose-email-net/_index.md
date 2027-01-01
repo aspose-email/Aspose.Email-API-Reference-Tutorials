@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara memuat file EML secara efisien ke objek MailMessage menggunakan Aspose.Email untuk .NET. Panduan ini mencakup penyiapan, implementasi, dan aplikasi praktis."
 "title": "Memuat EML ke MailMessage Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah"

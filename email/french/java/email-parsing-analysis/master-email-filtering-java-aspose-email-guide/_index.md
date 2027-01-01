@@ -350,5 +350,5 @@ R : Une licence temporaire supprime le filigrane d’évaluation et les limite
 ## Related Tutorials
 
 - [Récupérer des e‑mails depuis un serveur IMAP avec Aspose.Email pour Java : guide étape par étape](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Maîtriser l’initialisation du client IMAP en Java avec Aspose.Email : guide complet](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Maîtriser l’initialisation du client IMAP en Java avec Aspose.Email : guide complet
 - [Comment sauvegarder les e‑mails IMAP avec Aspose.Email pour Java : guide étape par étape](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

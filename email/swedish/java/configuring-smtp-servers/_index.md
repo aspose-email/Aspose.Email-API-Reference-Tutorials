@@ -175,4 +175,4 @@ A: The library imposes no inherent size limit; you must respect the maximum mess
 
 - [Skicka e‑post Java – Välj rätt SMTP‑server med Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Hur man ställer in en SMTP‑klient med Aspose.Email för Java: Steg‑för‑steg‑guide](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Behärska Aspose.Email Java: Ställ in anpassade e‑postrubriker och skicka e‑post med SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Behärska Aspose.Email Java: Ställ in anpassade e‑postrubriker och skicka e‑post med SMTP

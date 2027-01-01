@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "了解如何將 Aspose.Email 與 Microsoft Exchange 伺服器集成，以便使用 .NET 高效連接和列出電子郵件，增強應用程式的電子郵件管理功能。"
 "title": "如何使用 Aspose.Email for .NET 連線並列出來自 Exchange 伺服器的訊息"

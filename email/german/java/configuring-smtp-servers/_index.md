@@ -178,4 +178,4 @@ A: Die Bibliothek legt keine eigene Größenbeschränkung fest; Sie müssen die 
 
 - [Send Email Java – Den richtigen SMTP‑Server mit Aspose.Email wählen](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Wie man einen SMTP‑Client mit Aspose.Email für Java einrichtet: Schritt‑für‑Schritt‑Anleitung](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Meisterkurs Aspose.Email Java: Benutzerdefinierte E‑Mail‑Header setzen und E‑Mails über SMTP senden](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Meisterkurs Aspose.Email Java: Benutzerdefinierte E‑Mail‑Header setzen und E‑Mails über SMTP senden

@@ -211,5 +211,5 @@ client.send(message);
 ## دروس ذات صلة
 
 - [كيفية إضافة رؤوس في بريد Java باستخدام Aspose.Email](/email/java/customizing-email-headers/)
-- [كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java&#58; دليل شامل لعمليات عميل SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java&#58; دليل شامل لعمليات عميل SMTP
 - [إنشاء وتكوين رسالة بريد Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)

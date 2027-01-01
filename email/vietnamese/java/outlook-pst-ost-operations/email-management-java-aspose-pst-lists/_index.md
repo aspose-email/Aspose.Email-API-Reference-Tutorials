@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Tìm hiểu cách quản lý email theo chương trình trong Java bằng Aspose.Email. Hướng dẫn này bao gồm cách tạo tệp PST, thêm danh bạ và quản lý danh sách phân phối."
 "title": "Quản lý Email trong Java: Tạo Tệp PST & Danh sách Phân phối với Aspose.Email"

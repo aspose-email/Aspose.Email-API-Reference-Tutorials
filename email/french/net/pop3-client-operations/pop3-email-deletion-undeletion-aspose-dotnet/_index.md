@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Apprenez à gérer les suppressions et restaurations d'e-mails POP3 avec Aspose.Email pour .NET. Ce guide explique comment connecter, supprimer et récupérer efficacement vos e-mails."
 "title": "Comment supprimer et annuler la suppression d'e-mails POP3 avec Aspose.Email pour .NET"

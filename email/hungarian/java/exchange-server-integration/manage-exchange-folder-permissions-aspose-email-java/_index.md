@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Ismerje meg, hogyan kezelheti a mappaengedélyeket a Microsoft Exchange Serveren az Aspose.Email for Java használatával. Ez a lépésenkénti útmutató a beállítást, a mappák listázását és az engedélyek kezelését ismerteti."
 "title": "Exchange mappaengedélyek kezelése az Aspose.Email for Java segítségével – lépésről lépésre útmutató"

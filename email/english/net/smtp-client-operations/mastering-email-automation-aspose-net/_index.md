@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Mastering Email Automation with Aspose.Email for .NET: SMTP Client Operations Guide"
 description: "Learn how to automate email management on an Exchange server using Aspose.Email for .NET. This guide covers initialization, message listing, and saving emails in memory streams."
 date: "2025-05-30"

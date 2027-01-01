@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "学习如何使用 Aspose.Email for Java 设置自定义邮件头并使用 SMTP 发送电子邮件。增强您的电子邮件功能和送达率。"
 "title": "掌握 Aspose.Email Java™ 设置自定义电子邮件标头并使用 SMTP 发送电子邮件"

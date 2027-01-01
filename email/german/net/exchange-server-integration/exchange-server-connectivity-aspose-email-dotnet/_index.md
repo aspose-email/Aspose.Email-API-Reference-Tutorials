@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Erfahren Sie, wie Sie mit Aspose.Email für .NET Verbindungen herstellen, Ordner auflisten und E-Mails auf Microsoft Exchange Server verwalten. Diese Anleitung enthält Schritt-für-Schritt-Anleitungen, Codebeispiele und Best Practices."
 "title": "Exchange Server-Konnektivität mit Aspose.Email für .NET – Ein vollständiger Leitfaden"

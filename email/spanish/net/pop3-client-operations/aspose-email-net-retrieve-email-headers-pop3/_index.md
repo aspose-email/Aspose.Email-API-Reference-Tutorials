@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Aprenda a recuperar encabezados de correo electrónico con Aspose.Email mediante el protocolo POP3 en .NET. Esta guía ofrece un tutorial paso a paso para desarrolladores."
 "title": "Cómo recuperar encabezados de correo electrónico con Aspose.Email y POP3 en .NET: una guía completa"

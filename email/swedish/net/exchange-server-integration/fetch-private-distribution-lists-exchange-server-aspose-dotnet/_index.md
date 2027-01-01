@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Lär dig hur du effektivt hämtar privata distributionslistor och deras medlemmar från en Exchange-server med hjälp av Aspose.Email för .NET. Effektivisera e-posthanteringen i dina applikationer med den här steg-för-steg-guiden."
 "title": "Så här hämtar du privata distributionslistor från Exchange Server med hjälp av Aspose.Email för .NET - En omfattande guide"

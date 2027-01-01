@@ -190,4 +190,4 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 
 - [Trích xuất tệp đính kèm nội tuyến Msg Files Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Cách gửi email Java với tệp đính kèm bằng Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [Cách gửi email bằng Aspose.Email trong Java: Hướng dẫn toàn diện cho hoạt động SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- Cách gửi email bằng Aspose.Email trong Java: Hướng dẫn toàn diện cho hoạt động SMTP Client

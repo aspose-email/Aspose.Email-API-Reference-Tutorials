@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý hiệu quả các tác vụ email bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm thiết lập máy khách EWS, tạo tác vụ Exchange và tối ưu hóa quy trình làm việc."
 "title": "Cách triển khai và cấu hình EWS Client với Aspose.Email .NET for Exchange Server Integration"

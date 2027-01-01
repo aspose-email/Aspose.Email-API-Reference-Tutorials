@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Leer hoe u efficiënt e-mails rechtstreeks naar privédistributielijsten kunt verzenden met Aspose.Email voor .NET. Hierbij komen de configuratie en het instellen van beveiligde netwerkreferenties aan bod."
 "title": "E-mails verzenden naar privédistributielijsten met Aspose.Email voor .NET (SMTP-clientbewerkingen)"

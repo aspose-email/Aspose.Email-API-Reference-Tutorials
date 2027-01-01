@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for Java kullanarak Exchange sunucusu iletişim yönetimini kolaylaştırmayı öğrenin. İletişime geçin, iletişim bilgilerini alın ve silin."
 "title": "Exchange Server Kişilerini Aspose.Email for Java ile Yönetin: Eksiksiz Bir Kılavuz"

@@ -276,6 +276,6 @@ A: 實際上限受記憶體與收件伺服器政策限制，函式庫本身並�
 
 ## 相關教學
 
-- [使用 Aspose.Email 在 Java 中發送電子郵件：SMTP 客戶端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-- [精通 Aspose.Email Java：設定自訂郵件標頭並使用 SMTP 發送](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- 使用 Aspose.Email 在 Java 中發送電子郵件：SMTP 客戶端操作完整指南
+- 精通 Aspose.Email Java：設定自訂郵件標頭並使用 SMTP 發送
 - [使用 Aspose.Email for Java 從電子郵件訊息中擷取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)

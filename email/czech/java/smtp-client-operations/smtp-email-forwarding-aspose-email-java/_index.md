@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Naučte se, jak konfigurovat SMTP klienty s Aspose.Email pro Javu a efektivně přeposílat e-maily. Ideální pro vývojáře v podnikových aplikacích."
 "title": "Přesměrování e-mailů SMTP pomocí Aspose.Email pro Javu – Komplexní průvodce"

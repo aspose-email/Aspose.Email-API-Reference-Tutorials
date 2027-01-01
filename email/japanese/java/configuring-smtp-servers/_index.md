@@ -188,4 +188,4 @@ A: ライブラリ自体にサイズ制限はありませんが、SMTP プロバ
 
 - [Javaでメール送信 - Aspose.Emailで最適なSMTPサーバーを選択](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Aspose.Email for Java で SMTP クライアントを設定する方法：ステップバイステップガイド](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
-- [Aspose.Email Java のマスター：カスタムメールヘッダーの設定と SMTP を使用したメール送信](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
+- Aspose.Email Java のマスター：カスタムメールヘッダーの設定と SMTP を使用したメール送信

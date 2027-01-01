@@ -187,4 +187,4 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 
 - [提取内联附件 Msg 文件 Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [如何使用 Aspose.Email 发送带附件的 Java 邮件](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [使用 Aspose.Email 在 Java 中发送电子邮件：SMTP 客户端操作综合指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
+- 使用 Aspose.Email 在 Java 中发送电子邮件：SMTP 客户端操作综合指南

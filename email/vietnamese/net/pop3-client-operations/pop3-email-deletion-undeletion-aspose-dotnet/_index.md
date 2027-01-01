@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách quản lý việc xóa và khôi phục email POP3 bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm kết nối, xóa và khôi phục email hiệu quả."
 "title": "Cách xóa và hoàn tác việc xóa email POP3 bằng Aspose.Email cho .NET"

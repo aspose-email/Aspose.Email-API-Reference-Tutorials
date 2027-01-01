@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Pelajari cara mengelola izin folder di Microsoft Exchange Server menggunakan Aspose.Email untuk Java. Panduan langkah demi langkah ini mencakup penyiapan, pencantuman folder, dan pengelolaan izin."
 "title": "Mengelola Izin Folder Exchange dengan Aspose.Email untuk Java; Panduan Langkah demi Langkah"

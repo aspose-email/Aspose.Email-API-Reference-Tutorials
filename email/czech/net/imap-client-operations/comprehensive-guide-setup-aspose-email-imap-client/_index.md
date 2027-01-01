@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Naučte se, jak nastavit klienta Aspose.Email IMAP v jazyce C# se zvýšeným zabezpečením. Tato komplexní příručka zahrnuje inicializaci, konfiguraci a řešení problémů."
 "title": "Nastavení IMAP klienta Aspose.Email v C#: Kompletní průvodce pro .NET vývojáře"

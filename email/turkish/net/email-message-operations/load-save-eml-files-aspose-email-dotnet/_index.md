@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aspose.Email for .NET kullanarak EML dosyalarını nasıl verimli bir şekilde yükleyeceğinizi ve kaydedeceğinizi öğrenin. Bu adım adım kılavuz, kurulum, uygulama ve pratik kullanımları kapsar."
 "title": "Aspose.Email for .NET ile EML Dosyalarını Yükleme ve Kaydetmede Ustalaşın | Adım Adım Kılavuz"

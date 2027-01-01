@@ -347,5 +347,5 @@ A: 一時ライセンスは評価ウォーターマークと制限を除去し�
 ## 関連チュートリアル
 
 - [Java 用 Aspose.Email で IMAP サーバーからメールを取得する：ステップバイステップガイド](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
-- [Java 用 Aspose.Email で IMAP クライアント初期化をマスターする：包括的ガイド](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
+- Java 用 Aspose.Email で IMAP クライアント初期化をマスターする：包括的ガイド
 - [Java 用 Aspose.Email で IMAP メールをバックアップする方法：ステップバイステップガイド](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Tìm hiểu cách tạo và quản lý lịch hẹn MAPI trong tệp PST bằng Aspose.Email cho .NET. Hướng dẫn này bao gồm các mẹo thiết lập, triển khai và tối ưu hóa."
 "title": "Cách tạo lịch hẹn MAPI và thêm chúng vào tệp PST bằng Aspose.Email cho .NET"

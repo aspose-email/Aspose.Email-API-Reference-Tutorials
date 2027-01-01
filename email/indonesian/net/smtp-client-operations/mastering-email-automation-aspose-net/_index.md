@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-30"
 "description": "Pelajari cara mengotomatiskan manajemen email di server Exchange menggunakan Aspose.Email untuk .NET. Panduan ini mencakup inisialisasi, pencantuman pesan, dan penyimpanan email dalam aliran memori."
 "title": "Menguasai Otomatisasi Email dengan Aspose.Email untuk Panduan Operasi Klien SMTP .NET"

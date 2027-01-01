@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Aprenda a definir cabeçalhos de e-mail personalizados e enviar e-mails usando SMTP com o Aspose.Email para Java. Aprimore a funcionalidade e a entregabilidade do seu e-mail."
 "title": "Dominando o Aspose.Email Java - Definir cabeçalhos de e-mail personalizados e enviar e-mails usando SMTP"

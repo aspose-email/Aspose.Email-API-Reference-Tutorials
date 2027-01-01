@@ -211,7 +211,7 @@ A: 連絡先をバッチで処理し、非同期 I/O を使用し、`License` �
 ## 関連チュートリアル
 - [Aspose.Email for Java を使用した EML から MHT/MHTML への変換：包括的ガイド](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [Aspose.Email for Java を使用したメールの MHTML へのロードと保存：包括的ガイド](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
-- [Aspose.Email for Java で Exchange Server の連絡先を管理する完全ガイド](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
+- Aspose.Email for Java で Exchange Server の連絡先を管理する完全ガイド
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

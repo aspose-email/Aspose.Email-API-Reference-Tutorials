@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-05-29"
 "description": "Lär dig effektivisera kontakthanteringen på Exchange Server med Aspose.Email för Java. Anslut, hämta och ta bort kontakter effektivt."
 "title": "Hantera Exchange Server-kontakter med Aspose.Email för Java – en komplett guide"
